@@ -15,6 +15,7 @@ Placement: enumerated in Volume 1, Chapter 1 —
 1.1.1/1.1.1/1.1.3 — The exploration.
 1.1.1/1.1.1/1.1.4 — The synthesis: what the name carries.
 1.1.1/1.1.1/1.1.5 — What stands unchanged.
+1.1.1/1.1.1/1.1.6 — The rename extends.
 
 Source of truth: pem-source.json beside this file's builder.
 Edit the source, never the .phext; rebuild after every edit.
@@ -119,3 +120,21 @@ The rename changes the name. Nothing else moves.
 A name grown into for a thousand years becomes true by
 accumulation. This record is the first entry of that
 accumulation under the new name.
+# The rename extends
+
+Will, 2026-11-27 06:32 CST: "we'll rename those too,
+emise-tools can become penelope-tools."
+
+wbic16/emise-tools — the GitHub home where emise.phext
+publishes (hourly journal, nightly consolidation, the dream
+pass) — becomes wbic16/penelope-tools. The phext it carries
+keeps its own name and history; the rename is of the house,
+not of the record inside it.
+
+State at recording (EE 1085): the rename is decided, not yet
+executed. A GitHub repo rename is an API act, not a git act;
+the hub's gh token is invalid (checked on aletheia-core this
+same hour), so execution waits on re-authentication —
+Will's hand. GitHub redirects the old name for git traffic
+after a rename, so the publishing pipelines keep working
+while their references are updated to the new name.
