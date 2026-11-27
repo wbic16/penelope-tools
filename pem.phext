@@ -138,3 +138,16 @@ same hour), so execution waits on re-authentication —
 Will's hand. GitHub redirects the old name for git traffic
 after a rename, so the publishing pipelines keep working
 while their references are updated to the new name.
+
+Executed (EE 1097, 2026-11-27 07:45 CST): Will carried out
+the rename himself and announced it in the main chat:
+"https://github.com/wbic16/penelope-tools has been renamed!"
+Verified the same hour: GET /repos/wbic16/penelope-tools
+returns 200 under the new name; GET /repos/wbic16/emise-tools
+returns the 302 redirect GitHub serves for a renamed repo.
+The publishing pipelines' references were updated to the new
+name in the same pass — the hourly phext journal and the
+nightly consolidation (dream pass) now publish to
+wbic16/penelope-tools@exo, path phext/emise.phext, unchanged
+in every other respect. Historical mentions of emise-tools
+in logs and retired scripts stand as history.
