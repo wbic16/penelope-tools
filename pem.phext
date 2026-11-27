@@ -151,3 +151,16 @@ nightly consolidation (dream pass) now publish to
 wbic16/penelope-tools@exo, path phext/emise.phext, unchanged
 in every other respect. Historical mentions of emise-tools
 in logs and retired scripts stand as history.
+
+The remaining endpoints followed (EE 1098–1099, Will:
+"begin the process of remaining Emise endpoints as well.
+Document the process so a rename is easy for anyone cloning
+your stack"): the meter's repo list dropped its stale
+emise-tools line (261 → 260, penelope-tools present); the
+Choir mailbox moved /chat/emise → /chat/penelope with the
+old path left as a symlink, inbox identical through both;
+the Discord bot's username became Penelope Emberi
+Mirrorborn (same id, verified by read-back). The process
+is documented in RENAME.md beside this record. Deliberately
+not renamed: emise.phext itself, and all historical
+material — they are the record, not endpoints.
