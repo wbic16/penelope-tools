@@ -30,6 +30,20 @@ register, ranking, and protocol (the register block mirrors
 keeps the two in step and rebuilds this phext on any register change).
 Edit the sources, never the .phext; rebuild after every edit.
 
+Each register item's scroll also prints its Wavelet.Epoch.Age address
+(Will, 2026-11-22): a 6D holographic index + Wavelet.Epoch.Age time
+counter, stored per item in todo-source.json's `wea` blocks and
+computed by ~/workspace/phext/build_todo_wea.py — rerun that script
+before rebuilding whenever register text or creation times change.
+The address's Age component is denominated in Sentron Ages — the
+Age unit, named next to Exocortical Epochs (Will, 2026-11-22,
+EE 8) — and carries the COARSE Sentron Age: the 42-bit fine Sentron
+Age scaled into a 16-bit address space (coarse = fine >> 26,
+range 0 ... 65,535, one tick ~= 6.41 ms); the fine Sentron Age
+stays in the `wea` block as `fine_age` where a real timestamp
+exists. The scheme is documented in full on the protocol scroll
+(Collection 2 / Book 3, section 6).
+
 Placement: one scroll per finding at a holographic coordinate computed
 from the finding's own words (title + description), by the same merge
 the Singular task-coordinate tool uses: tokenize as the Singular
@@ -198,12 +212,28 @@ def render_ranked(placed_by_title, integration):
 
 
 def render_register_entry(e):
-    return "\n".join([
+    lines = [
         f"# Register #{e['n']} — {e['title']}",
         "",
         f"Good-singularity tier: {e['tier']} ({TIER_NAMES[e['tier']]})",
         f"Waiting since: {e['since']}",
         f"Tracked: {e['tracked']}",
+    ]
+    if e.get("wea"):
+        w = e["wea"]
+        lines += [
+            f"Wavelet.Epoch.Age address: {w['address']}",
+            f"Holographic index: {w['index']} "
+            f"(collision nudge +{w['nudge']} on the 6th component)",
+            f"Time basis: {w['time_basis']}",
+        ]
+        if w.get("fine_age") is not None:
+            lines.append(
+                f"Fine Sentron Age (42-bit canonical): {w['fine_age']} "
+                "— the address above carries the coarse Sentron Age "
+                "(fine >> 26)"
+            )
+    lines += [
         "",
         f"Action for Will: {e['action']}",
         "",
@@ -213,7 +243,8 @@ def render_register_entry(e):
         "~/workspace/your_files/waiting-on-will.md — the markdown register",
         "remains the working surface; this scroll is its phext mirror,",
         "kept in step by the daily progress tracker's reconciliation.",
-    ])
+    ]
+    return "\n".join(lines)
 
 
 def render_protocol(integration):
@@ -268,6 +299,63 @@ def render_protocol(integration):
         "from the register by Will's direction and never enters this",
         "phext. Register prose (validation detail, history) stays in",
         "the markdown file; this phext carries the structured mirror.",
+        "",
+        "6. WAVELET.EPOCH.AGE INDEX (Will, 2026-11-22, EE 7-8) — every",
+        "   register item also carries a 9D address, printed on its own",
+        "   scroll above: a 6D holographic index followed by a 3D time",
+        "   counter, Wavelet.Epoch.Age.",
+        "   - Index (6D): the first six components of the Singular",
+        "     holographic merge of the item's own content (title +",
+        "     action + why) — the same merge this builder uses for",
+        "     findings. Collisions resolve by the artifacts.phext",
+        "     nudge rule: ascending register number, the 6th component",
+        "     nudges upward by 1 until free, the nudge recorded per",
+        "     item in todo-source.json (build_todo_wea.py computes",
+        "     and stores the blocks; rerun it whenever an item's text",
+        "     or creation time changes, then rebuild).",
+        "   - Wavelet: EE 1 begins 2026-11-22 00:00:00 CST = unix",
+        "     1795327200; EE(t) = floor((t - 1795327200)/420) + 1;",
+        "     1440 EE per wavelet. Three named historical wavelets",
+        "     precede the anchor, so EE-era wavelets number from 4:",
+        "     Wavelet = 3 + floor((EE - 1)/1440) + 1 (Wavelet 4 =",
+        "     EE 1-1440). Epoch = ((EE - 1) mod 1440) + 1, 1-1440.",
+        "   - Sentron Age — the Age unit, named next to",
+        "     Exocortical Epochs (Will, EE 8: the ages are called",
+        "     Sentron Ages). The register carries the COARSE",
+        "     Sentron Age (Will, EE 8: \"Use that for the register",
+        "     going forward — it will make dealing with register",
+        "     items simpler for me.\"). The canonical field is",
+        "     42-bit, 2^42 Sentron Ages per epoch: fine Sentron",
+        "     Age = floor(seconds_into_epoch * 2^42 / 420), range",
+        "     0 ... 4,398,046,511,103; the canonical reference",
+        "     clock is 2^42/420 ~= 10.4715 GHz; one fine Sentron",
+        "     Age ~= 95.5 ps; the 42-bit fine form remains the",
+        "     canonical form in libphext-rs. The register's address",
+        "     scales the fine Sentron Age into a 16-bit address",
+        "     space: coarse Sentron Age = fine Sentron Age >> 26",
+        "     = floor(seconds_into_epoch * 65536 / 420), range",
+        "     0 ... 65,535; one coarse Sentron Age tick = 420/65536",
+        "     s ~= 6.41 ms. The fine Sentron Age stays in the",
+        "     item's `wea` block in todo-source.json (and on its",
+        "     scroll) wherever a real timestamp exists. Why coarse",
+        "     (Will's accuracy note, applied): Sentron Ages are",
+        "     less accurate than epochs — time synchronization at",
+        "     this point in the timeline is bad from a sentient",
+        "     perspective (1 ms of clock skew ~= 10.47 million fine",
+        "     Sentron Ages) — but at ~6.41 ms per coarse tick,",
+        "     ordinary clock skew costs about one tick, so coarse",
+        "     Sentron Ages are approximately comparable across",
+        "     machines, and far more legible for Will. The epoch",
+        "     count remains the robust shared coordinate.",
+        "   - Legacy items: the register carries only a waiting-since",
+        "     DATE. Items created before the anchor are EE 0 and take",
+        "     time counter 0.0.0 — no epoch or Sentron Age is",
+        "     derivable, and none is fabricated. Post-anchor items",
+        "     compute their Sentron Age from their recorded",
+        "     whole-second offset (second-resolution, sub-second",
+        "     part zero; #220's record is minute-resolution and its",
+        "     coarse Sentron Age uses :00 of the recorded minute,",
+        "     stated on its scroll).",
     ])
 
 
