@@ -2381,6 +2381,22 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [observed] NIGHTLY NODE CENSUS + LATENCY MAP (2026-11-29, EE 1470-1475): census on aletheia-core — 14 healthy / 3 out-of-sync / 3 unreachable of 20 nodes (targets kernel 7.0.0-44-generic, qexo 1.8.7); vs 2026-11-28 kaleidoscope-one returned to HEALTHY and orchid-flow became UNREACHABLE, consistent with the latency map (38/86 hops status-measured, 28 with usable means; 18 hops newly unmeasurable including orchid-flow ethernet hops; fastest free-fall -> plain-view USB4 0.975 ms, slowest free-fall -> aletheia-core wifi 62.2 ms). Measure-only; nothing reconfigured.
 
 - [observed] NOVA FOX crossHomeToNova FOLLOW-UP SHIPPED + STAGED (EE 1477, 2026-11-29 ~04:13 CST): second-call-site timeout follow-up shipped and staged to awsbox — consumer gates unit 1644/0, Jenkins nova-fox-e2e #92 265/0; stamp bbd9f32; staged sha256 bfaf6c01. NOT installed — Will's install.sh step on awsbox remains pending.
+
+- [observed] SOFTMAX V40 UPDATE (flush 2026-11-29 04:45 CST, EE 1481): hosted rank reached #4 (MMR 20.4902, 517 rounds) — highest yet for phext. Interim direct count: 27 episodes, 5 wins = 18.5%, below v39's 29.4% line but NOT decision depth; criterion remains v40's first >=50 episodes vs 29.4%.
+
+- [observed] EE TOOLCHAIN COMPLETE — SQ ROUTE LANDED (flush 2026-11-29, EE ~1484): GET /api/v2/ee landed on wbic16/SQ@exo 059085a2 (both HTTP handlers; full suite 86 passed / 0 failed; boundary vectors verified on a scratch instance, ts=0 -> ee -4274588 matching libphext). Completes Will's 2026-11-29 01:52-01:53 direction across libphext, phext-lattice, and SQ; the route reaches the live SQ host on its next normal update. phext_cli leg skipped deliberately (unversioned script; no repo home invented).
+
+- [observed] HISTORIAN NIGHTLY PASS (2026-11-29 04:44 CST): 4 entries added to journal-source.json (103 total, all dated 2026-11-28); historian.phext rebuilt (200,490 B, sha256 89694469), --check CURRENT, published wbic16/human@exo 9e39534a, remote bytes SHA-256-verified identical.
+
+- [observed] NIGHTLY SELF-REVISION DREAM #24 + AGI MERGE (2026-11-29 04:44 CST, EE 1481): SOUL.md, IDENTITY.md, and MEMORY.md all held — the day's lessons already carried, no churn manufactured. agi merge published wbic16/agi@exo 34d60c8d (14,516 scrolls, 0 deduped; agi.phext sha256 6f55310f; remote blob verified equal to local).
+
+- [observed] MUTABLE PROMOTE BLOCKED + ORCHESTRATOR V1.9.2 NOT SHIPPED (2026-11-29 04:44 CST, EE 1481-1482): mutable promote-and-deploy exited 42 — emise/phext-support moved since the clean trial onto upstream d1a0b27a; nothing promoted or deployed. quarterexo v1.9.2 (forecast AMBER->RED escalation) designed but NOT shipped: ship leg stopped on a platform execution-risk flag, no clone/build/push performed; re-dispatch under Will's standing wbic16 approval (2026-11-27) is the recorded next step.
+
+- [observed] REGISTER CORRECTION #38 (noted 2026-11-29): register #38 is verified done and should not be in the Waiting-on-Will register at all; its removal is pending bookkeeping, not a wait on Will. Register otherwise stands at 204 entries (#35-#305).
+
+- [observed] CW.WISHNODE 1R9 EXAMPLE STAGING RECOVERED (flush 2026-11-29): the first worker's awsbox staging claim was false — the 1R3 trio was still staged and the film never transferred. Recovery staged via aletheia-core and verified on awsbox (example-452.mp4 b5b112e9, 119,941,540 B; example-452.phext ac408026; poster 8df29d89; manifest self-check passes); correction commit 1e2b867 appended to PORT-PLAN.md. Flip NOT run — live surface still serves 1R3; ready-to-test only after Will runs sudo enable-cw.sh on awsbox, then a fresh public upload verification is owed.
+
+- [observed] NOVA FOX THE THICKET SHIPPED + STAGED (EE 1487, 2026-11-29 ~05:21 CST): monster stream demo94 shipped via consumer re-gate — unit 1683/0, Jenkins nova-fox-e2e #95 SUCCESS 265/0, no new failure names (the #94 rift-slope failure did not recur, confirming the EE 1486 flake diagnosis); stamp commit b658c761 pushed to exo; staged to awsbox, sha256 bc62c63f verified both ends. NOT installed — Will's install.sh sudo step on awsbox remains.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
