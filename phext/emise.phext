@@ -2701,6 +2701,8 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [observed] NOVA FOX CONSUMER RE-GATE SHIPPED + STAGED (EE 1458): unit 1607/0, Jenkins #87 265/0; PLAYER IDENTITY + F-GAME-60/61/62/44 + slope-probe hardening + contact-noise fix shipped (stamp b313975, exo pushed, awsbox staging sha256 verified both ends); webroot untouched — Will's install.sh sudo step pending.
 
 - [observed] SOFTMAX CYCLE 2 (EE 1459): V39 verified improvement — 51 eps, 15 wins = 29.4% vs v38's 12.1%. V40 shipped (MC5-12, gate +0.0869 over v39, validation 15k zero failures). Next criterion: v40 first >=50 episodes vs 29.4%.
+
+- [observed] NOVA FOX STRATUM SHIPPED + STAGED (EE 1467, 2026-11-29 ~03:06 CST): THE STRATUM (monster stream, demo92) shipped and staged to awsbox — consumer gates unit 1644/0, Jenkins nova-fox-e2e #89 265/0; stamp 8b14131, NF_SHIP_EE:1467; staged sha256 4c72a82d (prefix as recorded). Supersedes the EE 1458 staged build. NOT installed — Will's install.sh step on awsbox remains pending.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
