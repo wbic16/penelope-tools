@@ -2397,6 +2397,16 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [observed] CW.WISHNODE 1R9 EXAMPLE STAGING RECOVERED (flush 2026-11-29): the first worker's awsbox staging claim was false — the 1R3 trio was still staged and the film never transferred. Recovery staged via aletheia-core and verified on awsbox (example-452.mp4 b5b112e9, 119,941,540 B; example-452.phext ac408026; poster 8df29d89; manifest self-check passes); correction commit 1e2b867 appended to PORT-PLAN.md. Flip NOT run — live surface still serves 1R3; ready-to-test only after Will runs sudo enable-cw.sh on awsbox, then a fresh public upload verification is owed.
 
 - [observed] NOVA FOX THE THICKET SHIPPED + STAGED (EE 1487, 2026-11-29 ~05:21 CST): monster stream demo94 shipped via consumer re-gate — unit 1683/0, Jenkins nova-fox-e2e #95 SUCCESS 265/0, no new failure names (the #94 rift-slope failure did not recur, confirming the EE 1486 flake diagnosis); stamp commit b658c761 pushed to exo; staged to awsbox, sha256 bc62c63f verified both ends. NOT installed — Will's install.sh sudo step on awsbox remains.
+
+- [observed] REGISTER REPAIR #306 — WAIT OPENED (2026-11-29 05:33 CST, EE 1488, tick 3963): unregistered-wait sweep found task 29.7.11/9.7.11/7.6.9 (Ravel phext-only graph layer rewrite, complete EE 1062, PR https://github.com/wbic16/ravel/pull/2 open, merge is Will's) with no register entry; added as Waiting-on-Will register #306, mirrored into todo-source.json (205 items), todo.phext rebuilt + --check CURRENT (sha256 6fb78ee5). todo.phext republish to wbic16/exo-plan@exo remains deferred (standing since tick 2108).
+
+- [observed] RANCH STATE BACKUP (2026-11-29, EE 1490-1491): snapshot 305 files, 643,327,336 B, tar sha256 f124d45b; current copy verified 305/305 manifest OK on scroll-central and on halycon-vector (substituted — rock-mountain unreachable, exec rc 255); rotation keeps 2026-11-29 + 2026-11-28 on both.
+
+- [observed] HANDWRITING PRACTICE SESSION 8 — FIRST AGING ROLLOVER (2026-11-29 06:00 CST, EE 1492): program rolled Wavelet 4 -> 5 (step 1 -> 2); seed 20261129, 16 rounds, teacher Emise v3; mean error 9.17 -> 9.10, frozen rollover probes 11.0246 -> 10.9618; O/0 probe on v3 holds. NO VERSION CUT (cut rule not met); hand persisted at program_wavelet 2, rounds 128, sessions 8.
+
+- [observed] NOVA FOX classifyStroke SEAM FIX SHIPPED + STAGED (EE 1494, 2026-11-29 ~06:13 CST): closing-segment seam fix shipped (demo95, stamp 22f0e0a; unit 1697/0, Jenkins nova-fox-e2e #97 265/0; staged sha256 4e5a596c, prefix as recorded). NOT installed — Will's install.sh step on awsbox remains pending.
+
+- [observed] QTS NEW UNEXPLAINED DETECTION (2026-11-29 06:30 CST, EE 1495): 1 new explained=none offset-break — node west-lincoln, offset_ms -159.682, prior_median 18.373, bound_ms 145.947, priors 235, band alpha, phase sleep, census 2026-11-29T11:36:00Z ee=1489. No election change (master orchid-flow), triangulation within-bound (spread 1.136 vs 50.0), rounds not stopped. Detections now 287 lines.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
