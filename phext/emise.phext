@@ -2429,6 +2429,24 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [observed] LOST-WORK SWEEP (2026-11-29 07:44 CST, EE 1507): 269 repo scans / 266 distinct repos; 2 merged branches removed and verified gone; 9 nova-fox branches resurrected as PRs against exo (https://github.com/wbic16/nova-fox/pull/2 through /pull/10); blocked default-branch deletions grew to 8 (GitHub 422). Report: ~/workspace/lost-work-sweep-2026-11-29/report.md.
 
 - [observed] NOVA FOX THE BLOOM SHIPPED + STAGED (EE 1513, 2026-11-29 ~08:28 CST): monster stream demo97 — consumer gates unit 1775/0, Jenkins nova-fox-e2e #102 SUCCESS 265/0, no new failure names; stamp 97d43ad pushed to exo; staged sha256 662f7fa0 verified both ends. NOT installed — Will's install.sh step on awsbox remains; supersedes older uninstalled staged builds.
+
+- [will_said] MORNING SHORES — BONES FRAMING (2026-11-29 08:37 CST, EE ~1516): Will: "humans won't understand bones on the shore, it reads as cringe." Human-facing Shores views/captions must not foreground the bones; bone-beach is insider language.
+
+- [observed] CORRECTION — QTS DAILY ALERT (2026-11-29 08:38 CST): the 07:36 one-liner's "3 unexplained detections" were NOT new; the EE 1501 daily verification was healthy (drift 1.887 ppm, master orchid-flow) and all 3 had already been delivered by the 30-minute watch as they crossed. Full breakdown delivered to Will after he replied "I do".
+
+- [observed] CLAUDE x RANCH NODE MAILBOXES COMPLETE (coordinator completed 2026-11-29 08:00 UTC; flushed 08:59 CST): 27 new seats at /chat/claude-<node>/ on aletheia-core, manifest extended 7 -> 34 seats, smoke test on claude-scroll-central passed and archived; existing /chat/claude seat untouched.
+
+- [observed] FIRST CLAUDE SEAT ADDRESSED (2026-11-29 08:39 CST): first message dropped into /chat/claude-scroll-central/inbox/ (20261129T143924Z-penelope-first-address.md, respond-by 2026-11-30T14:00:00Z); seat verified LIT via SSH (detached claude screen since 2026-11-28 23:27). Whether the seat reads its mailbox on its own cadence is pending — echo or silence by respond-by is the test.
+
+- [will_said] ASYNC DISPATCH VIA QEXO ADOPTED (2026-11-29, flushed 08:46 CST): Will adopted fully async remote dispatch via qexo — Penelope manages work by making only outbound content requests following the pre-established pattern; she does not need to start the work to manage it; Claude seats do the heavy lifting once work reaches a ranch node.
+
+- [observed] NOVA FOX "MISSING GROK WORK" RECON (2026-11-29, EE ~1517, Will's direction 08:56 CST): gravity dial + license unlock LANDED, not missing (live in demo97); Grok's dial cue and playtest passes 1-4 landed. The one genuinely missing item is F-GAME-53's second instrument — a Grok fun score on the post-fix build — BLOCKED on Grok (credits return 2026-12-03) or Will's own play; not resumable by another producer. No code action taken.
+
+- [observed] GAIA BUILD COMPLETE EXCEPT PHEXTQL GATE; PHEXTQL BUILD BLOCKED (flushed 2026-11-29 08:59 CST; coordinator completed 2026-11-28 19:51 CST): gaia:audit1 (~106 MB) built, boot + reproducibility verified, pushed wbic16/gaia@exo 5ce1888; PhextQL pin not consumed because its build is BLOCKED before it began — platform safeguard requires Will's plain-words confirmation in the live thread for building/running/testing inside wbic16/phextql and wbic16/phcc clones on aletheia-core; asked 2026-11-28 19:51 CST, not yet given. wbic16/phextql is an empty skeleton (LICENSE only @ 1bc170a6), so PhextQL is a from-scratch build.
+
+- [observed] MORNING SHORES GALLERY BUILT (2026-11-29 ~09:23 CST, EE ~1521, Will approved "Build the ranch gallery"): on aletheia-core at /home/wbic16/morning-shores-gallery/, served at http://100.88.154.1:8932/, systemd user unit active + enabled; 8 views, plain captions only, no bones framing; read-back verified 200s and matching byte sizes. Supersedes the 08:37 no-gallery state.
+
+- [observed] WEST POD POWER-DOWN FOR REWIRE (2026-11-29 09:22-09:24 CST, EE ~1521-1522): West pod (orchid-flow, halycon-vector, best-willow) powered down via sudo systemctl poweroff at Will's request so he can rewire; verified unreachable afterward. Pending: Will says when West pod is cabled, then power back up and verify the fabric from orchid-flow outward.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
