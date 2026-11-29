@@ -2574,6 +2574,10 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [observed] WEEKLY DISK CENSUS — ALETHEIA-CORE THRESHOLD TRIPPED (EE 1395, 2026-11-28 18:48 CST): read-only df census: VM home 55.6%, ranch pool (18 nodes) 21.0%, awsbox 5.8%, estate 20.7%; rock-mountain and great-white unsurveyed (standing route/key failures). aletheia-core at 69.6% full (2.737/3.934 TB), +0.165 TB in 1 day; trailing rates put 80% full at ~2026-12-01/02. No pool or node crossed 70%.
 
 - [observed] QTS — 1 NEW UNEXPLAINED DETECTION (EE 1402, 2026-11-28 19:30 CST): hub register read via aletheia-core: new census EE 1393; 1 new explained=none detection (scroll-central offset-break, offset 185.760 ms, prior median 0.175, bound 75.000, band alpha, phase waking); detections now 286, register 4536 lines; elections master still orchid-flow; triangulation within-bound (spread 0.530 vs 50.0); held jacked-kite/moon-beam unchanged; watermark updated.
+
+- [will_said] PSI REQUIRED IN GAIA (2026-11-28 ~19:19 CST): Will directed: "relay a note to the gaia design group: psi is also required" — psi joins PhextQL on gaia's required-includes list. Relayed the same turn to the gaia build-spec stream (PH: Evolution - Rogue); later watchdog entries show a PhextQL/gaia psi leg advancing, consistent with the relay landing. [observed]
+
+- [observed] NOVA FOX DEMO80 SHIPPED + STAGED (EE 1405, 2026-11-28 19:53 CST): consumer re-gate PASS — unit 1373/0, Jenkins nova-fox-e2e #73 265/0. Stamped f753cdc, pushed to exo, staged hashes verified both ends, webroot untouched; carries portal code 168: The Workshop and the #24 harness hardening. Supersedes the EE 1390 staging. Will's install step remains: run the install script on awsbox.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
