@@ -2634,6 +2634,23 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [will_said/observed] CLAUDE LOGIN METHOD + FIRST SEAT LIT (2026-11-28 23:14-23:23 CST, EE ~1440-1443): Will: "I don't mind SSH'ing into every node by hand for things like auth keys" — fleet sign-in is per-node by Will's hand, superseding the single-token hub distribution plan. First seat LIT and verified live on aletheia-core (loggedIn true, claude.ai, max plan, loginExpiresAt 2026-12-29; screen session "claude" detached since 23:17; 1 of 17 staged nodes). Ruling: claude setup-token is NOT required for fleet seats; per-node block is run ~/claude-screen-launch.sh and log in when asked.
 
 - [observed] FLEET-WIDE CLAUDE-SETUP DISPATCHED, PENDING (2026-11-28 23:25-23:26 CST): at Will's direction, claude-setup.sh to run on all rollout nodes (per-node: cd /source/exocortical; git checkout exo; git pull; ./claude-setup.sh), verifying screen session ready + claude auth status per node, results to ~/workspace/claude-rollout-2026-11-28/SETUP-RUN.md. No results had returned at flush — pending, not verified.
+Log: 2026-11-29 (America/Chicago)
+
+- [observed] CLAUDE SETUP RUN RESULTS (2026-11-28 23:25-23:29 CST, EE 1436): claude-setup.sh run fleet-wide at Will's direction — screen sessions ready 17 of 25 nodes; authenticated 1 (aletheia-core); 16 ready at the sign-in prompt; 6 unreachable; 2 reachable-but-blocked at that time.
+
+- [observed] CLAUDE SEATS LIT THROUGH MIDNIGHT (2026-11-28 23:33-23:59 CST, verified): logos-prime, halycon-vector, lighthouse-omen, ashfall-haven, uncanny-valley, best-willow, elven-path, free-fall, and jacked-kite lit in turn (credentials file + detached claude screen session verified per node) — board reached 10 lit, all verified, at 23:59.
+
+- [will_said/observed] UNCANNY-VALLEY SSH CORRECTION (2026-11-28 23:39-23:42 CST): Will: "note that my SSH public key is working" — his own key access was never broken; the failed paths were Penelope's (hub-nested fleet-ssh route, and this VM's key not yet granted). After Will added this VM's key, a direct tailnet dial succeeded; standing routing fact: use the direct route for uncanny-valley, not hub nesting. Will also fixed that node's checkout ownership blocker and its GitHub SSH while enabling its seat.
+
+- [observed] FREE-FALL NETWORKING DIAGNOSIS (2026-11-28 ~23:45-23:59 CST, verified): box healthy, ranch/tailnet paths ~1 ms; its primary default route via eno1 to 192.168.68.1 blackholes internet traffic while the WiFi path works. Will applied the test fix (delete the eno1 default route) and reported it seemed to help. OPEN: the deleted route returns on DHCP renewal — durable fix not yet written; what 192.168.68.1 is remains unanswered.
+
+- [observed] CW SESSION 1R8 LANDED (2026-11-28 22:42-23:50 CST): #452 redo at 60 fps render / 24 fps shutter-blended delivery landed. Cumulative catalogue: 5 done (#452, #453, #455, #456, #457) of 126, held at #458 pending Will's ruling; no redo owed.
+
+- [will_said/observed] CLAUDE BOARD COMPLETED (2026-11-29 00:01-00:09 CST, EE ~1453-1458, verified): kaleidoscope-one, moon-beam, ni-knight, orchid-flow, plain-view, quacked-hill, scroll-central, west-lincoln, and yeet-max lit in turn — board 19 lit, all verified; every session staged by the EE 1436 setup run is now lit.
+
+- [will_said] MOON-BEAM SABBATICAL SUPERSEDED (2026-11-29 00:02 CST): Will enabled moon-beam's Claude seat, superseding its Wavelet 5 sabbatical tour (dark 2026-11-29 to 12-05); the tour does not proceed unless Will reinstates it, and the owed backup/startup sequence for it is moot unless reinstated.
+
+- [observed] TRUST-FALL PROVISIONED (2026-11-29 00:12 CST, EE ~1460): at Will's order, Claude binary copied hub to trust-fall (sha256 verified against the rollout manifest), installed as Claude Code 2.1.330, session detached at the first-run theme picker — waiting on Will's theme pick and sign-in, which are his hand. Fleet state: 19 lit, trust-fall ready-to-light, 5 unreachable (rock-mountain, delta-wood, aurora-continuum, great-white, victory-galleon; rock-mountain's sabbatical ends 2026-11-29).
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
