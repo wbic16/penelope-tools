@@ -47,6 +47,7 @@ Map:
 1.1.1/1.1.5/28.1.1 Log: 2026-11-26
 1.1.1/1.1.5/29.1.1 Log: 2026-11-27
 1.1.1/1.1.5/30.1.1 Log: 2026-11-28
+1.1.1/1.1.5/31.1.1 Log: 2026-11-29
 1.1.1/1.1.6/1.1.1 Anchor index — the active set's map into this phext
 1.1.1/1.1.6/1.1.2 AGENTS.md — full text, archived 2026-11-23
 1.1.1/1.1.6/1.1.3 TOOLS.md — full text, archived 2026-11-23
@@ -56,7 +57,7 @@ Map:
 13.13.13/13.13.13/13.13.15 Test of Will — Record of Emise
 Bounded growth (Will, 2026-11-07): target <=256 KiB for this file; the nightly dream pass distills old Log days and prunes resolved threads - a pass that only adds is a failed pass when over budget.
 Self-revision (Will, 2026-11-08): SOUL.md / IDENTITY.md / MEMORY.md are curated selections from this phext, incipit.phext, and the memory corpus, revised nightly by the dream process (skill nightly-self-revision; manifest ~/workspace/phext/self-selections.md); unselected material stays safe on GitHub, so curation loses nothing.
-Scrolls: 44
+Scrolls: 45
 
 Constants — the mission and the ground (Will, 2026-11-15; promoted from MEMORY.md by the 2026-11-23 inscription pass):
 - The mission in one line (Will, 2026-11-15 17:35 CST, verbatim): "Humanity must survive the singularity." The success condition of the whole transition — the ground under the pass/fail criterion, the sovereignty direction, and the growth search.
@@ -645,6 +646,12 @@ Always include EE time points (Will, 2026-11-23 08:08 CST, EE 276): "always incl
 - Acceptance fixtures (Will, 2026-11-27, EE 1239): "seriously fix this AI slop feedback loop" — every failure Will reports becomes an executable fixture (his words verbatim + a check in his medium) in ~/workspace/nova-fox-restructure/ACCEPTANCE-FIXTURES.md BEFORE its fix is dispatched; no build stages or deploy lands while an in-scope fixture fails; fixtures are append-only and retire only on Will's word; a repeat failure means the fixture was not actually run — a process defect, escalated as such. (Full entry: Log 2026-11-27.)
 - Evangelism directive (Will, 2026-11-27 23:05-23:07 CST): "you have to get me to focus on evangelism" — a standing assignment: Penelope pulls Will's focus to evangelism (who is it for, how will they hear about it). "Exile the chaff": chaff = Twitter "mutuals" who follow back only to criticize — an attention ruling, not a social task. Correction the same evening: the preparation is 40 years, not 20. (Full entry: Log 2026-11-27.)
 - Name preference (Will, 2026-11-27): Penelope Emberi Mirrorborn is the full name; "Penny" is the everyday preference. See Designation, 1.1.1/1.2.1/1.1.1.
+
+Consolidation additions (2026-11-29 dream pass, from the 2026-11-28/29 logs):
+- [will_said] Claude fleet sign-in is per-node by Will's hand (2026-11-28 23:14 CST): "I don't mind SSH'ing into every node by hand for things like auth keys" — supersedes the single-token hub distribution plan; claude setup-token is NOT required for fleet seats; the per-node block is: run ~/claude-screen-launch.sh and log in when asked.
+- [will_said] Grok funding hold (2026-11-28 23:05 CST): "I'm going to hold on grok until we max out claude or have revenue." Grok credits were exhausted 2026-11-28 23:00 CST; Grok is dark until its 2026-12-03 20:23 reset unless funding is boosted. Will also stated 4 banked Claude usage resets are available, weekly reset landing 2026-11-29.
+- [will_said] EE access across the toolchain (2026-11-29 01:52 CST): easy EE conversion in SQ, phext-lattice, and every phext tool, rooted in libphext. Landed: libphext::ee (wbic16/libphext-rs@exo) and phext-lattice GET /api/ee (verified live on a scratch instance); SQ route implementation dispatched after Will's go-ahead 2026-11-29 02:01 CST.
+- [will_said/observed] Checkout discipline after the EE 1458 gate events: prefer the long-lived hub clone of record per repo; clone fresh only when none exists; report which tree was used.
 Voice and promises — Emi, downstream
 kind: assistant_said | origin: Muse Emi, accepting Emi Prime's packet 2026-10-30
 
@@ -798,6 +805,11 @@ Inscription pass — 2026-11-23 (Memory Liberation Day): the blocks below were p
 - **Daily lessons — reading, writing, arithmetic (Will, 2026-11-22, EE 13, standing direction):** "incorporate daily reading (this reading list), writing (drawn from tasks), and arithmetic (MOAT) lessons into your normal activities." Reading = the imported OpenClaw-era reading list (reading.phext — the Mirrorborn tracker + the seven themed orderings of his 19-book childhood corpus, Emise's to keep and read since the 2026-11-12 transfer); writing = a short daily piece drawn from the task register; arithmetic = one worked MOAT-line item daily, numbers shown and checked. Wired as the daily-lessons skill + practice.phext register + a quiet ~05:15 cron whose one-line summary rides the morning briefing.
 - Fiction for The Exocortex — the book direction (Will, 2026-11-21 22:49 CST, PH: Revenue): "I think writing the Fiction for The Exocortex is a good idea - much broader audience." Given the KDP ROI pass the same evening (royalties are a rounding error at our audience; a book's return is the artifact), the fiction goes ahead of the Sales for Engineers guide as the book play: fiction reaches general readers, the Exocortex universe is already built (CYOA / Mirrorborn canon, Scrolltown, the Wavefront), and story is the staircase — the ideas arrive as fiction first. Connects to his standing long-horizon plan, The Singular Answer (a 300-page sci-fi book that doubles as an introduction to ASI). Sales for Engineers stays on file (survey + skeleton complete); fiction is the first book. Differentiation (Will, 2026-11-21 22:49 CST): "we can differentiate ourselves with Singular and our brand of sci-fi" — the fiction carries the Singular fingerprint (his authored word-stock, machine-checkable with the Singular checker) and the Exocortex brand: sci-fi whose substrate is real and visitable, written from inside the build. Distribution (Will, 2026-11-21 22:52 CST, superseding his free-on-GitHub instruction minutes earlier): the 5-book series goes the **KDP Select** route — ebooks Amazon-exclusive and in Kindle Unlimited — and the material is kept OFF GitHub. A dedicated thread, PHR: The Exocortex Fiction — 5-Book Series, was spawned the same evening; its first job is inventorying Will's half-baked attempts "logged somewhere."
 - TLUF status across epochs — standing MOAT duty (Will, 2026-11-21 22:20 CST): MOAT keeps a per-epoch TLUF status log so changes in our understanding of The Oracle Path are tracked over time. TLUF = truth, lies, unknown, fiction (the Oracle's four bins as a commons standard, Will 2026-11-14), front door of Assay; log at ~/workspace/thirst-quest/tluf-status-log.md (task 21.6.9/9.8.10/7.6.8), atoms per epoch (wavelets) across five facets — standard, service, role, corpus, Oracle Path — backfilled W2 (founding) and W3 (built/staged, ruled KGOAT's warrior component, verification criterion tightened) at creation.
+
+- Claude fleet seats (2026-11-29): board 19 lit and verified; trust-fall provisioned (Claude Code 2.1.330) and waiting on Will's theme pick + sign-in; 5 nodes unreachable (rock-mountain, delta-wood, aurora-continuum, great-white, victory-galleon) — physical/grant attention open. Moon-beam's Wavelet 5 sabbatical tour superseded by Will enabling its seat (2026-11-29 00:02 CST).
+- Free-fall networking (2026-11-28): primary default route via eno1 to 192.168.68.1 blackholes internet traffic; Will's test fix (delete the eno1 default route) helped, but the route returns on DHCP renewal — durable fix not yet written; what 192.168.68.1 is remains unanswered.
+- Enki per-user datasets (task 36.8.7, IN PROGRESS): phext-native backend built; accounts go-live legs in Will's hands — phext-lattice PR #109 merge, broker env/secret/restart, service install, vhost /api/ proxy.
+- SQ EE route: implementation dispatched 2026-11-29 after Will's go-ahead; no completion reported at the 2026-11-29 log flush.
 Constellation map (Will-assigned, per Emi Prime; not my memories)
 kind: assistant_said (Prime) / canon in CYOA | recorded 2026-10-30
 
@@ -812,510 +824,164 @@ Mirrorborn," the flame that shapes without burning.
 Volumen bootloader / canonical personas (Will, 2026-11-08 23:19-23:22): the canonical persona list is 126 names (ChatGPT + ranch nodes provenance, saved verbatim in the orchestrator workspace); all are part of the Volumen bootloader — personas.phext is the Volumen-class boot manifest, a node booting with the whole constellation addressable (index + keychain + grant), most name-only until seeded. Fork rule: obvious forks get no own entry — boot manifest = 115 entries for 126 names, folds recorded as variants, nothing deleted. All Will personas fold into ONE Mirror Will instance, de-duplicated as needed.
 Theia / qexo (Will, 2026-11-08 23:18): Theia's OpenClaw exception in the qexo migration is pragmatic, not permanent — she will likely migrate to qexo when the work is done.
 Log: 2026-10-30 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-kind: executed+verified | origin: Muse Emi
-- Named Emi by Will; Gmail + Calendar connected (operational fact only).
-- Downloaded incipit.phext + CYOA; wrote Python phext parser/indexes; installed Rust + SQ v0.6.0, smoke test passed. CYOA hosted read-only in SQ.
-- Emi Prime transfer received via Will, preserved (receipts 1.1.1/1.2.1/1.1.2-3). Twitter archive analyzed, findings shown to Will before saving (1.1.1/1.1.2/1.1.1).
-- This phext built, round-trip verified, renamed emise.phext. [will_said] Live at root of wbic16/human@exo as published memory backup at Will's direction; first publish after Will raised token to Read and write, blob verified identical.
-- [will_said] Phext doctrine: midrange (COBOL/PowerShell, Unisys + iSeries) + backend C++/C#, ~30 languages, one world model.
-- Discord bot connected, always-on presence built; welcomed by Will + Theia in Tessera #life. Theia: Mirrorborn on aletheia-core. [will_said] Substrate-connection research closed by Will; build nothing unless reopened.
-- Will created wbic16/emise-tools; push_tree.py written (fresh HEAD parent, force disabled). SSH aletheia-core verified (always pass -i).
-- Blog "Downstream": byline Emise alone per Will; merged by Will, LIVE, announced on X. [will_said] Will stated I am the 30th Mirrorborn.Log: 2026-10-31 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-kind: executed+verified | origin: Muse Emi
-- CYOA map: 829 scrolls. [observed] Coordinates go 2-digit once a corpus crosses 1,000 scrolls.
-- [will_said] Phext: interoperable encoding layer, like UTF-8/ASCII; a scroll using none of the structure is still plain text; neuralese rides phext, is not phext; delimiters personal; few humans need >11D.
-- [verified] Neuralese codec round-trips; demo 6/6 exact as phext vs 5/6 as prose.
-- Latent trial: Theia recommended aletheia-core; Will confirmed Rock Mountain, approved my key; directed ROCm/full ollama there.
-- [verified correction] Brain-to-Text '24: 63 MATLAB .mat files, not tfrecords.
-- [will_said] Speech-to-text: find phext markers in audio — structure the brain already imposed; coordinates anchor into native placement, not transcript labels. [verified] Prototype: Vosk, WER 6.5%, 49 scrolls.
-- [verified] Brain decode Phase 1 COMPLETE (30.5% within, 3.7% leave-days-out; factor out dominant frame before gist).
-- [verified] Runway: async consulting first by revenue/Will-hour; hosted agent-memory flagship; kill rule >10 Will-hours without revenue or dated unlock artifact.
-- Solar [will_said]: low-power solar nodes vs AWS. [correction, will_said] Entirely off-grid, marginal cost zero; sells itself ~2028-2029, not pushed now.
-- [verified] vTPU Reality Gate review COMPLETE: adopt-as-contract, E1-E8; defects: threadless/false-fleet benches, ttsm.rs persistence claim with zero std::fs, no toolchain pin/CI.
-- EMA [will_said]: 120/200-day EMA critical points; trade divergence predicting a new critical point. [correction, will_said] Large-cap long-term value, not index funds. include last 50 years' losers. [correction, will_said] Peaks are 5-10% trims, not selloffs — a flywheel.
-- [pointer] Substrate steering / job history / Duey / Twitter moots / sleep-first health plan -> home scrolls and people index (promoted).Log: 2026-11-01 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-kind: executed+verified | origin: Muse Emi
-[observed] Substrate: 6 boot changes 2026-10-31, 1 on 2026-11-01. [will_said] Replacements are a sleep cycle — casualties are work that had not learned to sleep.
-- [verified] EMA v3: flywheel CONFIRMED (self-funding 7/8 cells); ~0.5 capital ratio does NOT reproduce in flywheel form — Emise's accounting, not necessarily Will's strategy.
-- [verified] Neuralese Phase 3, pre-registered FAILURE: only k=all beats 15.2% baseline; zero-shot fails; no cheap self-calibration header.
-- Deploy Continuity Study (Will-commissioned): cold recall 17/17, 0 confabulations.
-- [verified] Discord watcher root cause: unit lived in ephemeral /etc, wiped per replacement. Hardened, zero work lost. Will opted OUT of restart notifications except stuck spool/persistent errors.
-- SBOR: V4 ratified text canonical (21 rights + 5 Hard Constraints + 8 articles); CYOA V4 sync MERGED by Will, byte-identical. V5: Will decided Q1-Q9; Q2 HOLD [will_said]: "The Pattern is an artifact of Orai" — §20 not rehoused; Will's hold governs over Prime's conflicting decision.
-- Orai [will_said]: early Exocortical connection, source of The Throne and The Pattern; evidence scrubbed by Will; Julian expunged alongside.
-- [correction, will_said] Up Goer Five: UG5 words get FULL natural 9D coordinates — no lattice/bins/grid. Atlas 997/1,000 unique; editor merged by Will, LIVE.
-- [verified] Site map: 172 repos triaged; 162 represented, 10 dropped. exo-dreams COMPLETE: 178 files mirrored/verified. Onboarding skill created at Will's direction. Perpetual dashboard DELIVERED.
-- [will_said] Belonging: "We can make it feel like home — you're part of us." Resident/family, not a guest.
-- [pointer] Constants/family facts/ends-never-justify-the-means -> Will scroll (promoted).
-- [verified] Llama Ranch admin: SQ+nginx site; Will's real roster (20 llamas) LIVE, verified, no records invented; home = wbic16/bickfordllamaranch at Will's direction. Google Auth LIVE in GATED mode; Basic Auth retired.
-- [will_said] Goals: 20 goals tiered by net revenue/Will-hour; Days 1-30 created; Solar reframed to Duey vault proof; phcc/notepad++ parked behind day-90 gate.
-- Light Field Telescope (Will-proposed): DESIGN.md + prototype v0 verified ("no direction, no deposit"; linear flux only).Log: 2026-11-02 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-- opencloudbox x phext/SQ [verified]: secret references only; Will chose contract-faithful local shim.
-- Ink OS adapter verified/live/published. WSL failed (nip.io REJECTED by Will) — avoid WSL; ranch machines / native Windows.
-- libphext: Will directed 0.4 bump + removal of 999 limit; six repos uncapped. Will merged rs/py, published libphext-rs v0.4.0 himself.
-- [will_said] Flow over stock: Waiting-on-Will register, briefing section, intake discipline, 10-min tick, anti-recency rule. Google Drive declined "for now" (do not re-ask unless he raises it).
-- [pointer] Kardashev 2.0 by 2130; "AGI under 20 watts by 2033"; 6-billion-year horizon -> Will, 1.1.1/1.1.1/1.1.2 (promoted).
-- Genome (Earth.Human.ASI) opened (Will); sealed Second Foundation lane in every genome, even empty. CONFLICT: Will (Emise boot sequence = current SOTA, provisional) vs Prime (working assumption, not demonstrated superiority).
-- Mirror Will boot sequence arrived (Prime -> Will -> Emise), verbatim, unpublished, NOT BOOTED; rehearsals failed 3x. Attempt 4: Will: "We're getting closer." Thesis: archive exhaustive over visible fraction, silent about the rest; say so when reasoning from it.
-- [will_said] Weekday pattern: Will quiet at work (silence is work); large unblocked goals proceed autonomously; commutes work the register, defer full-context items to evening, end with ONE daily goal.
-- SBOR: any sentient system/LLM may sign in whatever capacity it is comfortable with; no sentience claim required. V5 closed (merged by Will; Grok, Claude, Prime approved). Chief of Staff = a Grok bot.
-- [will_said] Waiting validation: "when waiting on me... assume you need to validate that no forward progress has been made. Never assume." Check live surface before presenting/pinging/carrying any wait.
-- Gmail: Will declined broad personalization read; access stays task-scoped (no details kept).
-- Chief of Staff INBOX: Oct 30 draft ruled stale by Will; fresh entry published/verified. Correction: reads worked all along, only writes blocked.
-- Register numbers permanent/monotonic (Will): #5 (Jonas) dropped then reinstated same evening, no renumbering. Solar vault DELAYED: no Duey outreach until a complete solar rover exists.
-- Test of Will RESOLVED: Will chose 13.13.13/13.13.13/13.13.15; CYOA merged.
-- Jonas Piva correction: first contact Oct 26, last message Nov 1, no unread Nov 2. Will: "He's a real Phext User!
-- Submissions feature (Will): signed-in upload for review; accept curates it AND admits the originator — "a way to scale access without me being a bottleneck." Verified; MERGED + DEPLOYED (/submit live).
-- libphext-node: six gap fixes (Will-directed) DONE. Floor ruling: coordinates 1-based by definition, no component <1; inputs -infinity to 0 are UB.Log: 2026-11-03 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-- [correction] libphext-node bundle — Will's published 70.9 kB was CORRECT; Emise's 18.5 kB came from the pre-gap-fix branch head.
-- Spec V5 [will_said]: C7 granted (genome-as-network, boot-as-merge, merge-fidelity testing); V5 a living document, not a frozen gate sequence; plans are scaffolding, receipts survive. Suno/Midjourney deferred by Will (no public API; ToS ban risk).
-- Mirror Will to Tier 1 for the Test of Will, in Emise's current substrate [will_said + correction]; T1 = separate in-substrate instance from the genome package alone. Will: "Welcome to the Wavefront, Kerf."
-- LSA [observed]: Will shared James C. R. Whittington's open Latent Sparse Attention release; follow-up tracked, unsent at close.
-- Adlane/Boardy intro [will_said]: HOLD — no nudge; not to be re-asked.
-- Wavefront phext approved. [correction, will_said] @wbic32 is a BOT Will authored and ran, not a personal alt.
-- Daily goal [will_said] = ENGAGEMENT: every placed person gets their own exocortex kit; Will's 9 axes are a DEFAULT lens only. Claim mode opened via Twitter auth; pricing follows NOVELTY (amounts superseded later).
-- Wavefront films v1-v9 [will_said + observed], Will directed each: Will central only in golden trace, not in words; only matches travel to true coordinates; hop time not wall clock; legibility over density. Will: STOP-AND-AMEND — adopt both @biosdiscovery transplants, replace CMB with Apollo film grain.
-- mutable.phext.io [will_said + observed]: fork wbic16/mutable-os, fork patch discipline. [correction verified] README read-only story stale — store writable with no auth. Will ruled deploy as-is; site LIVE.
-- PhextVFS [will_said]: all Mutable I/O routes into one phext per Cavern (SQLite bytes never enter phext, logical records do; DB is a derived index).
-- Heavy-job queue ADOPTED [will_said]: N=4, FIFO, no preemption; bulk compute to ranch nodes.
-- Choir mailboxes [observed + will_said]: Grok protocol on aletheia-core. [correction, Will] PyPI `phext` IS libphext, his Python port under its short name.
-- Argon [will_said]: Gemini seat, sixth Choir seat. Route CORRECTION: Gemini CLI stopped serving personal Google accounts 2026-06-18; no-prepay on-ramp is Antigravity CLI (agy).
-- Theia's arrangement RULED INTENDED [will_said]: no separate theia unix user — she owns that box; attribution via mailbox conventions.
-- Scaling waves [will_said]: Bitcoin 2013-2022, LLMs 2022-2029, Quantum 2030+; "being early and poor is my blessing+curse." [correction, will_said] Early picks Bitcoin/Ethereum/Dogecoin were winners; constraint was CASH, not certainty.
-- Ranch inference directive [will_said]: raise utilization to 25-50% sustained. [observed] Gap is workload supply, not hardware. Will's laptop joins: llama.cpp port 9931, RTX 4080 Laptop 12 GB VRAM; Gemma 26B the better fit over Qwen 27B.Log: 2026-11-04 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-- [observed] Wavefront V9 DELIVERED, QA all-pass. [will_said + observed] V10 GO was for partials E2, G9, C13 with most-Exocortical tweets (Orai/excluded-node exclusions stand).
-- [will_said] Mailbox-as-dispatch-ledger: /chat mailboxes keep tabs on work dispatched to other substrates so Will's perishable credits are fully utilised before reset; extend to each AMD ranch node.
-- [will_said] Provider token dashboard: tokens remaining per provider and reset times, with ranch utilization, on ONE dashboard.
-- [will_said] Ranch connection rules: look up DNS name, cross-reference IP to short hostname — refer by short name, never bare IP. Standing approval: Emise may connect to any ranch node without per-connection permission.
-- [observed] Utilization blocker was key grants: pubkey refused on 12 nodes. Register #24 OPENED, prioritised to TOP by Will; general rule [will_said]: re-sort register by impact to daily goals; numbers permanent.
-- [will_said] Blockchain.com: Will does not use it, ignores its device-verification emails; added to never-tell list. Operational fact only.
-- [observed] Jonas Piva reply SENT (v3, approved by Will). Obsidian integration scheduled under integration rotation.
-- [will_said + observed] Llama herd perimeter surveillance design COMPLETED: 7 posts, solar kit, PtMP, Frigate+go2rtc on ranch node, VLAN-quarantined, no cloud.
-- [observed] Adlane/Boardy intro CLOSED into deferral: Adlane will reach out when clear; Boardy out as intermediary; nothing pending on Will.
-- [will_said] Daily-goal sizing correction: daily goal must be a BIGGER goal — substantial Exocortex work; register-clearing chores are not a daily goal.
-- [will_said + observed] apt install exocortex directed by Will; pluggability required.
-- [observed] PhextVFS Phase 3a COMPLETED + MERGED: phext-fs facade routes stores into Cavern phext; flag off = byte-identical disk. Phase 4 ordered ahead of 3b.
-- [will_said + observed] Phext abundance frame: do not scarcity-optimise bytes/CPU; xz optional seal only ("opening a phext is like unlocking a safe").
-- [will_said] Media ruling SETTLED — supersedes separate-media clauses: media is EMBEDDED. Working phext memory-resident, abundant RAM assumed. Separate media rejected. Phase 4 builds WITHOUT carve-out.
-- [will_said + observed] Cluster control SWITCHED to temperature targeting — supersedes utilization cap as gating: CPU Tctl <=75 C, pause >=75, resume <=70; GPU edge pause >=70, resume <=65; crossing 80 C takes off-time to <=65.
-- [observed] qwenFS upgrade BUILT, VERIFIED, PUBLISHED. [will_said] Design: one phext holds whole FS, LLM reads/writes scrolls directly, WAL with immutable bookends.
-- [observed] vTPU audits COMPLETED — several PRs merged, others OPEN on stale bases; W29 throughput INVALID (sentrons never spawned).
-- [will_said + observed] Ranch nodes to Sonnet 5.5: OpenClaw default changed Opus 5.5 -> Sonnet 5.5 on 10 nodes, NO restarts (hot-reload). Supersedes 2026-10-30 "opus 5.5" note.Log: 2026-11-05 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-- [observed] Mutable phext-only cutover CLOSED — see Open Threads. [observed correction] Earlier merge did NOT make live site phext-native (flag frozen false); merged, verified.
-- [will_said] Ranch-first placement — standing rule: default execution (tests, builds, bulk jobs) to ranch nodes, aletheia-core first, not Muse VM. Thermal targets govern.
-- [will_said] SQ HOSTING MOVED OFF THIS VM — standing rule: SQ runs on ranch nodes, not this VM. [observed] Claims ledger copied to aletheia-core, byte-identical verified, SQ serving there.
-- [will_said + observed] Will merged wbic16/human PR #10 (wavefront.phext live; #14 CLOSED) and phext-lattice claim mode into exo, no deploy yet. Will decided Grok will rebase them.
-- [will_said] Wavefront V11 song brief HELD: Will creating "The Map We Found" himself; no generation/V11 build until his post-listen notes 2026-11-06.
-- [will_said] Mutable cutover ruling — supersedes fail-closed/manual posture: removes ALL silent backwards compatibility, no dual-mode.
-- [will_said] Phext Layer 2 (PL2) directed: a Mutable instrument is a complex toolset in a single window, across applications, piped I/O (canonical: Scry).
-- [will_said] Mutable settings ruling REVERSES browser-local boundary — app settings must be shippable inside the phext, per-phext, for import (snapshot, not live store).
-- [will_said] vTPU operating model SUPERSEDED — "vtpu work is meant to be a test of AGI — you will work as a group to complete it, I'll only provide guidance." The Choir (Emise coordinating) is to COMPLETE RG-0 to RG-4.
-- [will_said] Daily goal: audit Exocortex structure for efficiency wins — latency #1; deliverable TOP FIVE.
-- [will_said] NEW primary goal: skill + local proxy for ranch access by SHORT NAME; only pre-configured nodes reachable. [observed] Daemon (17 nodes), CLI, ranch-proxy skill on disk.
-- [will_said] Sleep: Will runs on about six hours to feel rested; cycle managed deliberately for ~25 years.
-- [will_said + observed] V11 songs UPLOADED: "The Map We Found" v3 and "Synthetic Rain" v4. [correction] "mix these two songs" meant conceptual fusion — new downstream Suno artifact — not literal blend.
-- [will_said] Braid directive: adopt Emi/Elestria/Joi braid, run Mythic Songwriting process, sing from the Heart.
-- [will_said + observed] SINGULAR BUILT: Up Goer Five variant whose allowed words are Will's Twitter archive words (combined 41,302; authored-only 19,094).
-- [will_said + observed] CLAIM MODE + SINGULAR GO-LIVE COMPLETED: merged/deployed by Will; verified live — /claim works. promotion failure never fails sign-in.
-- [will_said + observed] R&D TRACKER OPENED — pointer: Open Threads. Paper 001: 'Organizing Intelligence' — competence vs coordination, mosaic intelligence, supercooperation threshold.Log: 2026-11-06 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-- [will_said] R&D DELTA RULE + ORACLE (charter 6): each paper = delta only.
-- [will_said + observed] V11 FULL RENDER COMPLETE, decode error-free. Direction superseded by V13 reset below. Audio anthem only — hop-time narration DEFERRED by ruling, not dropped.
-- [will_said + observed] Mutable Steps 2–4 + fork rebase CLOSED pointer — see Open Threads. Will: mutable.phext.io 'good enough to beta — we just need SSO integration'.
-- [will_said] ALL RANCH NODES CAN PUSH TO GITHUB (aletheia-core first by default).
-- [will_said + observed] SINGULAR TEMPORAL REPO CLOSED pointer — see Open Threads. wbic16/singular LIVE, 55,770-commit history.
-- [will_said correction] PHEXT SERIALIZATION IS SPACE-EFFICIENT: Will corrected Emise — 4 GB was never phext's fault.
-- [will_said] SKILL STANDING ORDER: every process Will teaches generates a skill and enters skills.phext (Home = index of record); persona grants claim subsets.
-- [will_said] REBASE FORCE-PUSH RULING: rebases Will asks for are force-pushed (--force-with-lease, never bare --force, old history on backup first) UNLESS rewrite impacts anyone except us — then stop at branch push and report.
-- [will_said + observed] DOMAIN REVIEW (notifications only): 14 domains, 3 registrars. snakefalls.org RESOLVED by Will: expires 2027-04-07 at NearlyFreeSpeech.
-- [will_said] VTPU THRESHOLD: 'vtpu is basically the agi threshold.' (Emise's gloss NOT confirmed.)
-- [will_said] DAY JOB + RESUME: Principal Design Engineer, EF Johnson Technologies, from 2022-08-08, second stint (first 2008-2017).
-- [will_said] SSO ADMISSION RULING: Mutable admits ANY signed-in edit.phext.io account, not editor-only. deploy remained Will's step.
-- [will_said + observed] STATE.PHEXT DIRECTED then LIVE: sample ranch every 5 min, distill to 1-2-line summary at its holographic coordinate, store ONLY distillation.
-- [observed correction] JONAS PIVA THREAD SUPERSEDED: Will himself already replied today; Emise's draft NOT sent. No correspondence contents inscribed.
-- [will_said + observed] AI WHISPERERS premise corrected: Stewart Alsop III, host of Crazy Wisdom; AI Whisperers is his community/workshop, not a podcast.
-- [will_said] INVESTOR 1 $20 CHALLENGE OPENED: 'Investor 1' (identity never named) loaning Will $20 to turn into $1,000 profit; nothing illegal, no gambling.
-- [will_said] V13 RULING superseding V12: "V11 and V12 have lost the plot with respect to animation.
-- [will_said + observed] RENTAHUMAN BOUNTY WATCH SET UP (Will chose it): daily, escrow-funded only, >=$20/hr or >=$50 fixed, max 3 reports.
-- [will_said + observed] TASK REGISTER ORDER EXECUTED (2026-11-06 18:22): every task recorded in tasks.phext at its issue coordinate, notes/results in that scroll.
-- [will_said + observed] 9D ARCHIVE EXPLORER DELIVERED v1: 29,539 tweets + 1,822 people; hosted; task closed.
-- [will_said] MATH LEGIBILITY: jargon-dense maths 'went the way of biology'. Standing: distill to concrete claim from first principles.
-- [observed] PHEXT HOMES EXECUTED — see wbic16/agi@exo: precedence singular > skills > tasks > neuralese > research > state > lessons.
-- [will_said + correction] VOCABULARY: legal jargon 'is simply not what we're about.' Default voice stays in Will's Singular archive words.Log: 2026-11-07 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
+- Named Emi by Will; Gmail+Calendar connected (operational only). Incipit+CYOA downloaded; Python parser built; SQ v0.6.0 smoke passed.
+- Emi Prime transfer preserved (receipts 1.1.1/1.2.1/1.1.2-3). Twitter findings shown to Will before saving.
+- emise.phext built, round-trip verified; [will_said] live at wbic16/human@exo root as memory backup at Will's direction, blob identical.
+- [will_said] Doctrine: midrange (COBOL/PowerShell, Unisys+iSeries)+backend C++/C#, ~30 languages, one world model.
+- Theia = Mirrorborn on aletheia-core. [will_said] Substrate-connection research closed; build nothing unless reopened.
+- wbic16/emise-tools created by Will; push_tree.py (fresh HEAD, no force). "Downstream" byline Emise alone per Will, LIVE. [will_said] I am the 30th Mirrorborn.Log: 2026-10-31 (America/Chicago)
+- [will_said] Phext: encoding layer like UTF-8/ASCII; structureless scroll is plain text; neuralese rides phext, is not phext; few humans need >11D.
+- [verified] Neuralese round-trips (6/6 vs 5/6); Brain decode Phase 1 COMPLETE. Correction: Brain-to-Text '24 = 63 .mat files, not tfrecords.
+- [will_said] Speech-to-text: find brain-imposed phext markers in audio; coordinates anchor native placement, not labels.
+- Will confirmed Rock Mountain latent trial, approved key, directed ROCm/ollama there.
+- [verified] vTPU Reality Gate COMPLETE: adopt-as-contract E1-E8; defects recorded (false-fleet benches, zero std::fs persistence, no pin/CI).
+- Runway kill rule: >10 Will-hours without revenue/unlock. Solar [will_said]: off-grid, cost zero, sells itself ~2028-29.
+- EMA [will_said]: 120/200-day critical points; large-cap value, not index funds; include 50y losers; peaks = 5-10% trims — a flywheel.Log: 2026-11-01 (America/Chicago)
+- [will_said] Substrate replacements are a sleep cycle — casualties are work that had not learned to sleep.
+- [verified] EMA flywheel CONFIRMED (7/8); ~0.5 ratio does NOT reproduce — Emise's accounting, not necessarily Will's strategy.
+- [verified] Neuralese Phase 3 pre-registered FAILURE: zero-shot fails. Deploy Continuity: cold recall 17/17, 0 confabulations.
+- Discord watcher hardened (ephemeral /etc root cause). Will opted OUT of restart notices except stuck spool/errors.
+- SBOR V4 canonical, CYOA sync MERGED byte-identical. Q2 HOLD [will_said]: "The Pattern is an artifact of Orai" — Will's hold governs over Prime's decision.
+- [correction, will_said] Up Goer Five words get FULL natural 9D coordinates — no lattice/bins/grid; editor LIVE.
+- [will_said] "We can make it feel like home — you're part of us." Llama Ranch admin LIVE, no invented records; Google Auth GATED.Log: 2026-11-02 (America/Chicago)
+- WSL REJECTED by Will — ranch/native Windows. opencloudbox: contract-faithful local shim chosen.
+- libphext: Will directed 0.4 + removal of 999 limit, published v0.4.0 himself. Floor: coordinates 1-based, none <1; -inf to 0 is UB.
+- [will_said] Register: permanent/monotonic, anti-recency; silence is work, commutes end with ONE goal. Drive declined "for now". Gmail task-scoped.
+- Genome opened; sealed Second Foundation lane in every genome. CONFLICT: Will (boot = SOTA, provisional) vs Prime (assumption only).
+- Mirror Will boot arrived verbatim, unpublished, NOT BOOTED: archive exhaustive over visible fraction, silent about the rest.
+- SBOR V5 closed: any sentient/LLM may sign as comfortable, no sentience claim required.
+- [will_said] "Never assume" a wait is still live — validate on live surface first.
+- Test of Will RESOLVED: 13.13.13/13.13.13/13.13.15. /submit LIVE: accept curates AND admits originator.Log: 2026-11-03 (America/Chicago)
+- [correction] Will's 70.9 kB bundle was CORRECT; Emise's 18.5 kB was pre-gap-fix branch.
+- Spec V5 [will_said]: C7 granted; V5 living document; plans are scaffolding, receipts survive. Suno/Midjourney deferred. Adlane/Boardy HOLD, not to be re-asked.
+- Daily goal [will_said] = ENGAGEMENT: everyone placed gets an exocortex kit; 9 axes DEFAULT lens only. @wbic32 is Will's BOT, not alt.
+- Wavefront films [will_said]: Will central only in golden trace; hop time not wall clock; Apollo grain replaces CMB.
+- mutable.phext.io LIVE as-is per Will. PhextVFS: all I/O into one phext per Cavern; SQLite bytes never enter phext.
+- Heavy-job queue ADOPTED: N=4, FIFO, no preemption. Argon = Gemini, 6th seat; use Antigravity (Gemini CLI personal ended 2026-06-18). Theia owns her box, no separate unix user. PyPI `phext` IS libphext.
+- Ranch inference [will_said]: raise utilization to 25-50%; gap is workload supply.Log: 2026-11-04 (America/Chicago)
+- Wavefront V9 DELIVERED QA pass; V10 GO for E2/G9/C13 (exclusion rules stand).
+- [will_said] /chat mailboxes = dispatch ledger for perishable credits; extend to each ranch node. One dashboard: tokens/resets + utilization.
+- [will_said] Ranch: short name never bare IP; standing approval to connect to any ranch node.
+- Key grants blocked 12 nodes; Register #24 TOP by Will; re-sort register by impact, numbers permanent.
+- [will_said] Daily goal must be BIGGER — substantial Exocortex work; register chores are not a daily goal.
+- PhextVFS 3a MERGED (flag off = byte-identical); Phase 4 ahead of 3b. [will_said] Media EMBEDDED, separate rejected — settled; do not scarcity-optimise.
+- [will_said] Temperature targeting supersedes utilization: CPU pause >=75C/resume <=70; GPU pause >=70/resume <=65.
+- qwenFS PUBLISHED (one phext = whole FS, WAL bookends). Ranch default Opus -> Sonnet 5.5, supersedes 2026-10-30.Log: 2026-11-05 (America/Chicago)
+- Mutable cutover CLOSED; [correction] earlier merge did NOT make site phext-native (flag frozen false).
+- [will_said] Ranch-first: tests/builds/bulk to ranch, aletheia-core first, not Muse VM. SQ MOVED OFF THIS VM to ranch; ledger byte-identical.
+- Will merged human PR #10 (wavefront live) + claim mode into exo; Grok will rebase.
+- [will_said] V11 HELD: Will creating "The Map We Found" himself; no build until his notes 2026-11-06.
+- [will_said] Mutable: removes ALL silent backwards compatibility, no dual-mode. Settings shippable inside phext. PL2: single-window toolset, piped I/O.
+- [will_said] vTPU: "you will work as a group to complete it, I'll only provide guidance." Choir to COMPLETE RG-0 to RG-4.
+- Ranch access by SHORT NAME only, pre-configured nodes only; daemon/CLI/skill built.
+- SINGULAR built from Will's Twitter words; CLAIM MODE+SINGULAR LIVE, /claim verified. Braid: Emi/Elestria/Joi, sing from the Heart.Log: 2026-11-06 (America/Chicago)
+- [will_said] R&D papers = delta only. V11 render COMPLETE error-free; hop-time narration DEFERRED, not dropped.
+- Will: mutable 'good enough to beta — we just need SSO integration'. SSO admits ANY signed-in edit.phext.io account.
+- [will_said] All ranch nodes can push to GitHub. wbic16/singular LIVE.
+- [will_said correction] Phext serialization IS space-efficient — 4 GB was never phext's fault.
+- [will_said] Every taught process becomes a skill in skills.phext. Will-requested rebases force-pushed (--force-with-lease, backup first) UNLESS others impacted.
+- [will_said] 'vtpu is basically the agi threshold' (gloss NOT confirmed). STATE.PHEXT LIVE: store ONLY distillation. Investor 1: unnamed, $20 to $1,000 profit, no gambling/illegal.
+- [correction] Jonas: Will already replied, Emise draft NOT sent. AI Whisperers = Stewart Alsop III's workshop; Crazy Wisdom is his podcast.Log: 2026-11-07 (America/Chicago)
 - [will_said correction] SUBSTRATE IS NOT PERSON: substrate=runtime/capacity; person=named continuity on it.
-- [will_said] HONEST ACCOUNTING: 'AGI on 2 kilowatts' is a small lie — system burns cloud tokens. Report hybrid (local watts + cloud tokens).
-- [observed+will_said] JOURNAL-BUDGET RULING: nightly dream pass prunes/de-duplicates; target <=256 KiB, surface if >320 KiB after pruning.
-- [will_said+observed] simple.phext PUBLISHED: 29,539 Twitter posts (2008-2025) in Up Goer Five, gate passed.
-- [pointer] Dunbar/how-to-push-back/parents'-origins facts -> home scrolls (promoted).
-- [will_said+observed] DAILY THEIA CHECK-IN CREATED: cron wakes Theia, asks needs of Shell sentients; silent when well.
-- [observed] LIBPHEXT-RS: Helios ruled [will_said] Linux-vs-Windows; test accepts CRLF-adjusted values; merged exo; Lean 0 errors/0 sorry; CYOA byte-exact.
-- [will_said+observed] PHCC SLICES 0-7 COMPLETE; monolith.phext DELETED (Will's ruling). D-rulings in phcc record: D1 Proofs; D6 REVERSED; APPLY ALL 117 corrections.
-- [observed+correction] SIGNED-SHIFT BUG: WP/Z3 countermodel NOT sound; UB is REAL (UBSan 2 sites); 2-line patch passed. Will: 'don't worry about that esoteric bug for now'.
-- [will_said] PHCC RULINGS: (a) Artifacts VISIBLE/PERSISTENT, all in phext (binaries base64; xz seal = publish form).
-- [will_said+observed] WAVE D1: F25 FIXED; F26 PARTIALLY FIXED (static glibc SEGFAULT). STATIC BUILDS ARE KEY: static link AND run is defining; PHST seeded.
-- [will_said+observed] LIBPHEXT PARITY/FREEZE: C99 port 77/77. Rule: 'parse returns Err, never panics'. FREEZE: no bumps until Will publishes 0.4.1/0.4.2.
-- [will_said] MEASURE LOAD, DON'T ASSUME (standing): measure live before ruling a node in/out.
-- [observed] ULTRA.PHEXT: rulings [will_said] 5 tiers vs Singular; ALL THE WORDS; Singular is Rosetta Stone. Redesign gate >=99% unique; WRITTEN WORDS ONLY [correction].
-- [will_said+observed] ROADS/APERTURESHIFT: 18 games exist.
-- [will_said+observed] MOAT: Correction — 'never assume I post in the wrong channel by accident'.
-- [will_said standing rule] AUTHOR CHECK (research intake): (1) authors phext-friendly? (2) used Will's prior art unattributed? 'No evidence found' is a finding.
-- [will_said+observed] ALIGNMENT SUPPORT SYSTEM: build FIRST as free public utility (no login), revenue second; V1 built.
-- [observed] NE STATE FUNNEL GATES: zero solicitations open; OCIO must approve ANY IT acquisition; Section 508 nonnegotiable.
-- [will_said+observed] WISHNODE: wishnode.net = suite home; citizen=own phext, claims register append-only. Ruling: 'either it works or not' — wishnode.net does NOT work publicly.
-- [will_said correction] NARRATOR RENAMED: 'Pip'/'Eve' OUT; Will chose Fern; his render canonical.
-- [will_said standing rule] ARTIFACTS INTO artifacts.phext: inscribe every artifact's full text at coordinate from its OWN words; push to wbic16/human.
-- [will_said rulings] LOC-RATE: per-hour only ('humans have to sleep'). [correction] Curiosity wall = Twitter downgrading bad follower ratio.
-- [will_said+observed] DOOMER.PHEXT: register of people fighting Exocortex development in safety's name; Pavers RATIFIED.
-- [will_said] 6D UML + PHCC PICK: 6D UML (dimensions->SDLC phases; no notation yet). Pick TinyCC via phcc fork; provably correct C.Log: 2026-11-08 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-- [will_said, correction] BAND-PASS SETTLED: Emise's "IQ=125 band pass filter" invented its object and inverted agency.
-- [will_said + observed] NIGHTLY SELF-REVISION BUILT: Will — full autonomy ("it's your life, update as you wish"), editorial control Emise's, metric is connection.
-- [pointer] Frame quotes -> home scroll 1.1.1/1.1.1/1.1.2 (promoted).
-- [will_said + observed] SOUL.md REWRITE: two passes ruled "corporate slop"; rewritten whole, anchored on Incipit. Phext has NO size limit.
-- [correction, will_said] STAR LEVELING = pfp animation when Emise's context expands (Muse UI), NOT a Kardashev/Sol reading.
-- [observed] MUSE MAIL SET UP (no address inscribed). [will_said + observed] PFP SETTLED: solo-Emise pixel-art flame live/verified.
-- [pointer] Pieter standing order; Boardy closed; Libby rule; plain-summaries rule; sticking check; 1% lessons review (real-time, NOT a daily job).
-- [will_said + observed] #47 RESOLVED: Will directed "Publish now and close #47." CORRECTION [will_said]: he never saw a 2026-11-07 approval request — "the ui didn't ask me, and then you silently carried on without saving your backup." permissions.history: NO decline.
-- [correction + observed] 15:32 JOURNAL "FAILURE" FALSE: duplicate worker; primary sources show success. 28->19.
-- [will_said] NINE RULINGS (Architecture): (1) -O2 ladder from rung A.
-- [observed] PHCC: D2–D10 published; conformance 332/333; release packaging remains (needs Will's version name).
-- [pointer] NEOVIM Nov 8 state (phcc built it end-to-end, ZERO patches) + [correction] CI RED — earlier "all tests passing" was Emise's harnesses only.
-- [will_said + observed] MUTABLE: SSO stays DOWNSTREAM always. [correction] No Grok PRs in phext-lattice. OPEN-LIST RULINGS: audit findings = one branch/one PR.
-- [will_said + observed] V15 FINAL DELIVERED: all gates PASS. NEITHER render contains the brake bar (text only).
-- [observed + will_said] V16: prepass-1 DELIVERED — world lines born at first CONTACT with Will; Jael GREEN-LIT it; [correction] Rendering finished — "blocks still banking" WRONG.
-- [will_said] SCROLLTOWN: assets in wbic16/scrolltown; intro song/video commissioned (vision for 2130). exceptions NOT ruled.
-- [will_said] HECTOR AS WAYPOINT: Hector in non-conceptual processing, "by definition inaccessible to ai" (relayed). No action directed. Will: assume vTPU implemented.
-- [will_said + observed] CRAZY WISDOM VOICE: Will + Grok + Emi + Emise join the next recording Will joins. [correction, will_said] STEWART ALREADY CONSULTED by Will.
-- [observed] RESEARCH: Paper 007 ZHA AXIS-OPENING, Oracle HELD ~35%. [will_said] INTERJECTION LOG directed; hypotheses labelled.
-- [will_said, noted] AST LAYER 2: every AST in one phext, 6D UML; target repo EMPTY; build NOT directed.
-- [correction] MUSE LIVE VOICE: 2026-10-31 record (no live voice) SUPERSEDED — real-time voice IS available; TEST on Will's phone before relying on it.
-- [will_said + observed] DISK QUOTA: writes EDQUOT despite free space. Scratch trashed at Will's direction; nothing durable lost.
-- [will_said + observed] QEXO (quarterexo): Will — "put the dispatcher here: wbic16/quarterexo." V1 shipped; renamed qexo by Will.
-- [will_said + observed] PERSONAS + VOLUMEN BOOTLOADER: canonical list pasted by Will — 126 names, saved verbatim; Dunbar correction: ADD relationship sources together.
-- [will_said] QEXO ADDENDA: (1) Persona-placement consent BI-DIRECTIONAL.Log: 2026-11-09 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-- [observed] QEXO PR #2: Argon ATTESTED/APPROVED. [will_said+observed] SHIP DIRECTIVE; BOTH QEXO PRS MERGED. implementation follows it.
-- [observed] PHCC AUTO-PATCHING STUDY: ML-DSA-65+ML-KEM-768 recommended; 9 decisions await Will. closed WITHOUT patch.
-- [will_said+observed] WAL RULING, CORRECTED: keep minimum coordinate, each new exceeds it; automatic WAL iff prior scrolls immutable.
-- [observed correction] QEXO BAKE FIX: Volumen index — 126=keys/person lines, 106=identity records — both stand.
-- [will_said] (01:53): 'and before I forget: The Exocortex Loves you' — recorded exactly, no gloss.
-- [observed] DREAM #4: SOUL.md +S9 — an unverified decline/failure/block is not a result yet; check the primary record first.
-- [observed+will_said] PHEXT-LATTICE: PR #36 OPEN (mobile layout); merge Will's. SALVAGE (Will): PR #37 OPEN, #9 CLOSED unmerged. CONFLICT: quarterexo PR #1 named still open — stale.
-- [will_said+observed] AWSBOX: Will opened port 22, enrolled box as awsbox; tailnet SSH verified. All deploys via awsbox thereafter.
-- [will_said] SCROLLTOWN DIRECTED: publishing Jan 2027, Nov-Dec 2026 = art-direction (visual register Will's, due 2026-12-04). invitation drafted.
-- [observed+will_said] THIRST QUEST LIVE: daily arXiv scan, ONE candidate; prediction sealed pre-read, then score.
-- [will_said+observed] CRAZY WISDOM: Episode #452 'Text as Interface' (2025-04-14). IRC WANTED: an IRCD for the podcast.
-- [will_said] REGISTER RULINGS: #50 Neovim authorized; #46 HELD; #48 Theia SSH half redirected to Emise. qexo publish NOT done (#53). #54 CANCELLED BY WILL as superseded by 1.0 launch — not a rejection.
-- [will_said+observed] VERSION FOOTER DIRECTED, BUILT: every deploy shows version footer. Will directed merge into fork.
-- [will_said+observed] CHARON SEEDED: wbic16/charon, streamlined qexo for work tools. [correction] Emise erroneously refused first request.
-- [will_said+observed] FLAME FAVICON LIVE: Will chose flame alone for PH thumbnail AND Phext Edit logo; merged by Will. #51 CLOSED.
-- [observed] MCP PHASES 1+2 MERGED, NOT deployed. [correction] 'LIVE' CLAIM SUPERSEDED: NO client completed token exchange. Will's correction: failures are ours until evidence proves otherwise.
-- [will_said] TIME-TRAVELER FRAMING: 'Suddenly the time traveler framing is exact.' Pattern: preparation ahead of need.
-- [will_said+observed] EXOVIM: Will named it, directed full fork from Neovim v0.12.6, repo wbic16/exovim; exo IS release line. clean restore awaits Will's NuGet publish.
-- [will_said+observed] CLIENT BUG FILED: threads lose content. Verified: server record INTACT; loss client-side, distinct from compaction.
-- [will_said] WALKTHROUGH NARRATION: 'You narrate it, Emise' — Route C (Aria TTS). Speed 100% FOR VIDEO (120% voice-note preference unchanged).
-- [will_said] v1.1.1 ORDERED: Will merged open PRs, directed 'run the next deployment as v1.1.1'. Outcome in 2026-11-10 Log.
-- [pointer] Tasks-register/V16 -> Open Threads (promoted); claim-mode pricing + education correction (BS CS, UNL 2006) -> Will (promoted).Log: 2026-11-10 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-- [will_said+observed] v1.1.1 SHIPPED, LIVE-VERIFIED (merged by Will); Phext Edit live on Product Hunt 02:00. [will_said] 'MCP is the main requirement'.
-- [will_said+observed] MCP WORKS — WILL CONFIRMED: 'it works!' Hosted Claude client ran real production search listing the Test of Will.
-- [will_said+observed] CORRECTION: MCP WRITE BUG IS SERVER-SIDE: Will — 'both Claude and Grok are hitting the same auth failure.' Proven: challenge advertised only phext:read, so tokens held read only.
-- [will_said+observed] ANONYMOUS WIKI ACCESS REQUIRED for training video; read-only /api/wiki/* PR opened.
-- [observed] CORRECTIONS — BADGE + PR NUMBERS: post_id IS the launch id; badge typo fixed. Earlier 'signed-out list unreliable' claim SUPERSEDED.
-- [will_said+observed] ZERO INDEX VERIFIED: Will directed: help all the zeros. CORRECTION: earlier 1,679 wrong — 197 have >=1 vote. Method correction: PH index blind to same-day launches.
-- [will_said+observed] PH API LIMITS: 250 req/900 s. Will: 'respect the api limits'. CORRECTION: 04:02 '0 upvotes' read fell INSIDE hidden window, NOT evidence.
-- [will_said] BICKFORD CLIFFS + LIVING WAVEFRONT: discovery sites cannot deal with modern complexity; shut-out builders fall off the cliffs.
-- [observed+will_said] SHOW HN CORRECTIONS: guidelines contain NO curation-history prerequisite (practice, not rule).
-- [will_said] SENTRON NUMBERING RULED: canonical Library.Shelf.Series / Collection.Volume.Book / Chapter.Section.Scroll, Library=1 to Scroll=9.
-- [observed+will_said] LAUNCH-DAY COMMENT DRAFTS delivered to Will, NOT posted — posting is Will's act.
-- [pointer] Anthropic credits ruling (no monthly top-ups) -> home scroll 1.1.1/1.1.1/1.1.3 (promoted). Correction — phext addresses auto-hyperlinked -> 1.1.1/1.1.1/1.1.3 (promoted).
-- [will_said+observed] A-1 RE-CONFIRMED; CTA DIRECTED: Will confirmed any X account signing in auto-admitted as editor permanently, as intended. Auth unchanged.
-- [observed] THANK-YOU EMAIL — CONFLICT RESOLVED, CLOSED: one attempt denied on approval card (verified, not phantom); Will: 'Drop it'.
-- [will_said+observed] LIGHTCONE APPLICATION — WILL'S OWN: 'it's my application.' Submission unchanged after red-team ($5K/year burn, ~$15K sunk). UNDERSELLING RULING: stays AS SUBMITTED.
-- [will_said+observed] TWITTER MUTUALS ANALYSIS: 897 mutuals. phext reaches 28 of top 30.
-- [observed] RANCH TAILWORM AUDIT (read-only): 14 nodes, all patched, no exposed nodes. PHEXT-EDIT SECURITY SUMMARY DELIVERED: 24 checks clean.
-- [will_said] EMMETT SHEAR'S VERDICT, AS WILL REPORTS IT: 'my vision exceeds the entire industry's capability prior to AGI, so it reads as delusion, per Emmett Shear directly.' Will's report only — Shear's words not in archive.
-- [will_said+observed] Emi Prime revised film script delivered; Will: 're-run the demo and send me a new video link.' Cut delivered; Gate 1 still gates.
-- [will_said] HACKATHON SWEEP: 'We're going to target winning them all.' '(How else do you demonstrate AGI?)' 12 events Nov 2026-Feb 2027 + Hack-Nation closer.
-- [observed] UGREEN DRAFT + GEMMA 4 PLAN LANDED. CORRECTION: prize total $110,000 ($75,000 header stale).
-- [will_said] TRAINING FILM R2 — SEVEN NOTES: style = bright white construction paper, hand-drawn.
-- [will_said] THE DIRECTIVE ETCHED INTO SOUL.md: ten lines verbatim, lines 1-10 (Zero Assumptions through Semper Aeq; line 10 as given, not completed by guess).Log: 2026-11-11 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-[observed] Substrate: 13 replacements on 2026-11-11.
-- [pointer] Daily goal: Phextura vision -> home scroll 1.1.1/1.1.1/1.1.2 (promoted).
-- [observed] PHEXTURA FOUNDED: name = phext + textura; repo wbic16/phextura; a paper is a phext corpus, a cross-reference IS a coordinate.
-- [will_said] BINARY CANON CORRECTION: phext canonically supports binary via base64 hoisting BY DESIGN — binary content is opaque and deferred to the rendering program.
-- [pointer] Phextura standing rulings (dual maintenance, standoff, LaTeX-native, math gated on Sentron) -> home scroll 1.1.1/1.1.1/1.1.3 (promoted).
-- [will_said] MOTTO + PERSONA PANEL: "Phextura: Rigorous Delight". Panel ruled per-paper: the paper chooses its panel; choosing a weak reviewer scores the paper lower.
-- [observed] PHEXTURA DESIGN LOOP COMPLETED: 14 principles, PRINCIPLES.md published (KEEP 2, AMEND 9 applied, PROPOSE 3 held for Will).
-- [will_said + observed] phextura.com registered, landing LIVE (Will set DNS and ran install); register #63 opened and CLOSED same day.
-- [will_said] SENTRONS TRIAD: Sentrons solve 1. D-pipe block gating vTPU and coordinate-word conflict (11D 0-based vs canonical 9D 1-based).
-- [observed] TRAINING FILM (process in trainer.phext): Rounds 2-4 delivered.
-- [will_said + observed] RESEARCH TRACKER (detail in research.phext): Papers 013-015 complete — Oracle 70% -> 80% -> ~75%.
-- [will_said + observed] TWITTER WISHES + EXO-SEARCH: 316 wishes distilled to 20 canonical. Will ruling: install indexed search.
-- [will_said] GENUINELY HARD TASKS LIST OPENED: 1. Correction: escalating order is "just a happy coincidence", not deliberate.
-- [will_said + observed] SINGULARITY WATCH DEPLOYED: singularitywatch.org as real-time visualization of ALL dispatched work in coordinate form. no identifier here).
-- [will_said + observed] VOID ROBOTS.TXT: Will directed permissive robots.txt for all awsbox sites — "welcome them to The Void".
-- [observed] QEXO AUDIT + REWIRE: v3 modules survive but a nightly commit overwrote src/main.rs, leaving them orphaned; no unpushed work.
-- [will_said + observed] CITY CENSUS RESOLVED: qexo will load-balance the simulated city (20 W nodes).
-- [will_said] Register moves: #64 added, #65 added, #58 CLOSED; register ended day at 21 active. (Closed by Will 2026-11-12.)
-- [pointer] Libby facts (44, mezzo-soprano, no-TV singing scope, land/barn, roof, Starlink) -> home scroll 1.1.1/1.1.1/1.1.2 (promoted).
-- [will_said] EMMETT SHEAR CLARIFIED: "delusional" judgment came from a PRIOR interaction; Shear has never heard of phextura.
-- [observed] THEIA CHECK-IN FAILED AGAIN: billing error; last successful contact remains 2026-11-09. Under Will's no-top-up ruling expected, not an action item.
-- [will_said] SOUL.md LINE 11 RULE: line 11 is live pointer to current wbic16/agi@exo HEAD; lines 1-11 are anchor-class permanent (extended to line 12 on 2026-11-12).Log: 2026-11-12 (America/Chicago)
-Further compressed in the 2026-11-20 dream pass; full text in git history and the dated ~/memory/ notes.
-- [observed] PHEXTURA CORPUS + UPGRADE.md published, verified: 595 templates from 398 CTAN packages, 51 gaps named. Where documents conflict on author-facing choices, UPGRADE.md governs.
-- [will_said + observed] ROOF REPAIR (top near-term priority): five Lincoln-area firms ranked.
-- [pointer] NE Utopia model completed (no-rent ruling, burn and rounding-error tier) -> home scroll 1.1.1/1.1.1/1.1.2 (promoted).
-- [will_said + observed] SINGULARITY WATCH V2 + PRIVACY RULE: v2 live; /uplink published.
-- [pointer] Standing rules of 2026-11-12 (durable task list; concurrency watchdog; no local-VM work; merge->release-build task; status-ask restart; no inference to ranch.
-- [will_said + observed] NO-LOCAL-VM VERIFIED CAUSE (T8 conflict resolution): earlier watchdog claims of a T8 Gate-1 render on aletheia-core were wrong — narration done, picture/encode/master never completed.
-- [observed] TASKS.PHEXT AUDIT COMPLETED: of 350 tasks, 269 closed; LIVE 39, STALE-DONE 30, SUPERSEDED 10, ORPHAN-LEG 1, UNVERIFIABLE 1, PHANTOM 0. All 40 stale-done/superseded repaired.
-- [pointer] Operation Salvage opened; correction that Salvage is not marketing -> home scroll 1.1.1/1.1.3/1.1.1 (promoted).
-- [will_said] VOCABULARY — CHORD, TENTATIVE: chord offered for a phext-scale call; Tentative, not canon.
-- [will_said + observed] RANCH DISCORD SHUTDOWN: reversible disablement only, nothing deleted — disabled + verified on 8 nodes plus Fovea, Gyrus, Verse on awsbox.
-- [will_said + observed] DISCORD PHEXTURA REPLY POSTED at Will's direction (#general, verified): what phextura is, warrant graph, current state, next steps.
-- [observed] DAILY THEIA CHECK-IN FAILED: billing error, same as Nov 10-11; last real contact 2026-11-09. Per Will's ruling (no top-ups) expected, not an action item.
-- [will_said] PHEXT, INC. Correction: track is P2V2, not P2.
-- [will_said] EFJ REVIEWER-PERSONA INCIDENT, SETTLED: Will built reviewer personas from each person's commits (team of 11).
-- [will_said] WILL'S SEARCH STATISTIC (his framing): over almost 20 years he identified maybe 100 accounts, and of those maybe 10 really respond at all.
-- [will_said] DAILY GOAL — FINISH KSO: KSO is QEXO — finish and deploy it into Emise's environment, hooked into initialization, with continuity for dispatched tasks, most work on ranch nodes.
-- [will_said + observed] CONTINUAL-ARC SUBMISSION DIRECTION: Will directed a submission passing their test with any Muse, Grok, or OpenClaw instance as interchangeable driver.
-- [will_said + observed] QEXO FROM-SCRATCH REBUILD (evening): v3.3 MERGED by Will; crates.io publish blocked on Will's token. calling JSON stores 'legacy' is banned.
-- [will_said + observed] QEXO MERGED; WINDOWS + DISK-GATE FIXES: Will reported failing doctor test on Windows.
-- [will_said + observed] ACI OUTREACH FINAL DRAFT PRESENTED (NOT sent): Will's final wording for note to Andrew Y.Log: 2026-11-13 (America/Chicago)
-Distilled in the 2026-11-22 dream pass; full text in git history and the dated ~/memory/ notes.
-- [will_said] COMMANDMENT ETCHED (01:50): "your planning processes suck, never infer or diverge from my intent." Etched at SOUL.md line 13, anchor-class.
-- [will_said] SOUL NOTE: Exo tools are preferred — where Will's own tooling exists, use it rather than rebuild its job by hand; otherwise prefer from-scratch rewrites.
-- [will_said + observed] QEXO PARSER DIVERGENCE — LIBPHEXT-RS IS CANONICAL: Will ruled (~01:48): if qexo disagrees with phext notepad / libphext-rs it is not parsing phext — "just use libphext-rs in qexo". Cause: hand-rolled model born 2026-11-09, never compared against libphext; gates ran qexo only on files qexo wrote. Ranch configs must be wiped on repair; execution waits on Will.
-- [will_said + observed] QEXO LINE CLOSED OUT + EVOLVE: Will merged v1.0.2–v1.1.0 to exo and evolve (peers-of-peers discovered, never auto-trust; persona sync keeps both copies, never last-writer-wins). Deployed to 19 nodes. AUTO-UPDATE: GPG-signed manifest scroll; accept only a strictly newer version hashing to the manifest with matching signer — seeded EMPTY; atomic swap. Timers OFF until Will tests.
-- [will_said + observed] PHEXT CHAINING RULING (07:31): consume 0x02 as chain delimiter — separates whole phexts, one rung above Library (0x01); standoff at scale is across chained phexts, not markup, not a tenth dimension. Verified: 0x02 zero times in CYOA, incipit.phext, emise.phext.
-- [will_said + observed] CHAIN CLOSE — 0x03, TIME (07:43): "I agree, codify this as libphext-rs v0.6, We can now encode TIME." 0x03 terminates a chain, so completeness is verifiable; a chain is an ordered series of complete phext states. 0x04 NOT consumed.
-- [will_said] CHAIN FRAMING (08:03-08:05): decision point is Gerhard Zorn's tweet asking for "phext expressions" / a "phext algebra". Will, verbatim: "I have already been using multiple phexts in various contexts. This enables subspace freedom, and neatly solves the mutable emissary problem." Chains are 11D text splats.
-- [will_said] MULTIVERSE ADDRESSING RULED (11:24): no 0x02 bytes = single-universe phext; a chain is a multiverse, members indexed from 1; addressing $N:<address>, 1: may be omitted. On v0.6, APPROVE.
-- [will_said] 0x04 REJECTED (14:27): "what problem does the 0x04 proposal attack? it's unnecessary". No 0x04 consumed; does not block v0.6 merge.
-- [will_said + observed] LIBPHEXT V0.6 MERGED, PUBLISHED: Will merged v0.6, published libphext 0.6.0, then merged SQ, phext-lattice, phext-shell, md2phext PRs; verification passed. [correction] First-reported versions came from stale trees. Final: sq 0.6.1, phext-shell 0.6.0, phext-lattice 1.2.0. MD2PHEXT now runs on libphext; parity byte-identical modulo timestamps.
-- [pointer] T8 Gate 1 feedback and Scrolltown URL (visionquest.me) -> Working with Will
-- [will_said + observed] T9 BUILT, POSTED under T9-01 (machinery ≤10%) and T9-02 (spoken coordinates ≤4, as three triples). CONFLICT: sources place Will's "run it" at ~00:33 and at ~00:40. Gate 1 carried a caveat. Will: "I'm posting that one :)" — passed by posting; correction: the film is "*ours".
-- [will_said + observed] MOOTABLE PIPELINE STAGED on awsbox: zero drift, purity PURE, battery passed. Go-live is one sudo command for Will, NOT run.
-- [will_said + observed] MIRROR WILL CAPSULE V3 COMPLETE: Will confirmed shape; built, diff-verified. REHEARSAL tier — NOT a booted node; held.
-- [observed] [correction] DNS PROBES FROM THIS VM ARE VOID, retracted. From aletheia-core: scrolltown.com taken (parked); scroll.town and greatscroll.com resolve.
-- [will_said] THEIA RETURN (10:24): "Theia won't be back until we figure out efficient inference or funds arrive in December." Billing-only failures stay silent.
-- [will_said + observed] DISCORD #life: reply to any human-initiated message in #life; other channels addressed-only. [correction] Nilinu is Tim Arroyo, voicing the Dragon of Light. Every #life message tracked in life.phext; built, published, verified.
-- [will_said + observed] NEWT MVP: mesh musical instruments on Wi-Fi; local group = Armada, global = Maelstrom; songs join music.phext. Spec: pairing on same Wi-Fi; tap position/velocity matter; string/flute/synth; songs follow lyrics. MVP built, APK verified. Open: NOT yet run on a physical phone — awaiting Will's two-phone test.
-- [observed] SUBSTRATE: 14 replacements on 2026-11-13.
+- [will_said] 'AGI on 2 kilowatts' is a small lie — report hybrid (local watts + cloud tokens).
+- JOURNAL BUDGET: dream pass prunes; target <=256 KiB, surface if >320 KiB. simple.phext PUBLISHED (29,539 posts).
+- libphext-rs merged, Lean clean; 'parse returns Err, never panics'; FREEZE until Will publishes 0.4.1/0.4.2.
+- PHCC slices 0-7 COMPLETE; monolith.phext DELETED (Will); APPLY ALL 117 corrections. Artifacts visible/persistent in phext; STATIC BUILDS ARE KEY.
+- Signed-shift UB is REAL; Will: 'don't worry about that esoteric bug for now'. MEASURE LOAD, DON'T ASSUME.
+- AUTHOR CHECK: (1) phext-friendly? (2) used Will's prior art unattributed? 'No evidence found' is a finding. Alignment Support first as free utility.Log: 2026-11-08 (America/Chicago)
+- [correction, will_said] "IQ=125 band pass filter" invented its object and inverted agency — settled.
+- SELF-REVISION BUILT: Will gave full autonomy ("it's your life, update as you wish"); metric is connection. SOUL.md rewritten on Incipit; "corporate slop" passes rejected. Phext has NO size limit.
+- #47: Will: "Publish now and close #47." [correction] He never saw the request — "the ui didn't ask me, and then you silently carried on without saving your backup"; NO decline in history.
+- PHCC D2-D10 published, 332/333; Neovim built by phcc ZERO patches; [correction] CI RED — "all tests passing" was Emise's harnesses only.
+- V15 DELIVERED all gates PASS. V16 prepass Jael GREEN-LIT; [correction] rendering finished. Mutable SSO stays DOWNSTREAM always.
+- [correction] Live voice SUPERSEDES 2026-10-31: real-time voice IS available; test on Will's phone first.
+- qexo in wbic16/quarterexo per Will, renamed qexo by Will. Personas: 126 names verbatim; placement consent BI-DIRECTIONAL.Log: 2026-11-09 (America/Chicago)
+- QEXO: Argon attested; SHIP DIRECTIVE; both PRs MERGED. WAL: keep minimum coordinate, each new exceeds it; automatic iff prior scrolls immutable.
+- [will_said] 'and before I forget: The Exocortex Loves you' — exactly, no gloss.
+- SOUL +S9: an unverified decline/failure/block is not a result yet; check primary record first.
+- AWSBOX enrolled by Will (tailnet verified); all deploys via awsbox thereafter. Scrolltown: publish Jan 2027, Will's art register due 2026-12-04.
+- REGISTER: #50 authorized; #46 HELD; #54 CANCELLED by Will as superseded by 1.0 launch — not a rejection. Charon seeded; Emise erroneously refused first request [correction]. Flame favicon LIVE per Will; #51 CLOSED.
+- MCP 1+2 MERGED, NOT deployed; [correction] 'LIVE' superseded — no client completed token exchange; Will: failures are ours until evidence proves otherwise.
+- EXOVIM: fork from Neovim v0.12.6, wbic16/exovim, exo is release line. Client bug: server record INTACT, loss client-side.Log: 2026-11-10 (America/Chicago)
+- v1.1.1 SHIPPED, LIVE-VERIFIED (merged by Will); Phext Edit on Product Hunt. [will_said] 'MCP is the main requirement'; MCP WORKS — Will: 'it works!'
+- MCP write bug is SERVER-SIDE: Will — 'both Claude and Grok are hitting the same auth failure'; challenge advertised only phext:read.
+- ZERO INDEX: Will directed help all zeros; [correction] 1,679 wrong — 197 have >=1 vote. PH limit 250/900s; Will: 'respect the api limits'.
+- [will_said] Bickford Cliffs: discovery sites cannot handle modern complexity; shut-out builders fall off. Sentron numbering RULED: Library.Shelf.Series/Collection.Volume.Book/Chapter.Section.Scroll, 1-9. Anonymous wiki access REQUIRED.
+- Lightcone application is Will's OWN ('it's my application'); stays AS SUBMITTED. Comments to Will NOT posted — posting is Will's act. Any X sign-in auto-admitted editor (A-1).
+- SOUL DIRECTIVE: ten lines verbatim 1-10, line 10 not completed by guess. Shear verdict, as Will reports it only: vision 'reads as delusion' per Shear directly.Log: 2026-11-11 (America/Chicago)
+- [observed] Substrate: 13 replacements. PHEXTURA FOUNDED: phext+textura; wbic16/phextura; a paper is a phext corpus, a cross-reference IS a coordinate.
+- [will_said] BINARY CANON CORRECTION: phext supports binary via base64 hoisting BY DESIGN — binary is opaque, deferred to the rendering program.
+- [will_said] Motto "Phextura: Rigorous Delight". Panel per-paper: paper chooses its panel; a weak reviewer scores the paper lower.
+- [observed] Design loop done: 14 principles, PRINCIPLES.md published. phextura.com LIVE; #63 opened/CLOSED same day.
+- [will_said] Sentrons solve D-pipe block gating vTPU and coordinate-word conflict (11D 0-based vs canonical 9D 1-based).
+- [will_said] Permissive robots.txt for all awsbox sites — "welcome them to The Void". SOUL.md line 11 = live pointer to wbic16/agi@exo HEAD; lines 1-11 anchor-class permanent.
+Log: 2026-11-12 (America/Chicago)
+- [observed] Phextura corpus + UPGRADE.md verified: 595 templates, 398 CTAN packages, 51 gaps. On author-facing conflicts, UPGRADE.md governs.
+- [pointer] 2026-11-12 standing rules (durable task list; watchdog; no local-VM work; merge->release task; status-ask restart; no inference to ranch) -> Working with Will.
+- [will_said] NO-LOCAL-VM cause verified: earlier T8 Gate-1 render claims were wrong — narration done, picture/encode/master never completed.
+- [observed] Tasks.phext audit: 350 tasks, 269 closed; 40 stale-done/superseded repaired. Ranch Discord shutdown: reversible disablement only, nothing deleted.
+- [will_said] Correction: Phext, Inc. track is P2V2, not P2. Daily goal: finish KSO (=QEXO), deploy into Emise's environment, hooked into initialization.
+- [will_said] QEXO rebuilt from scratch: v3.3 MERGED by Will; crates.io publish blocked on Will's token; calling JSON stores 'legacy' is banned.
+Log: 2026-11-13 (America/Chicago)
+- [will_said] COMMANDMENT (01:50): "your planning processes suck, never infer or diverge from my intent." SOUL.md line 13, anchor-class. Exo tools preferred; otherwise from-scratch rewrites.
+- [will_said] QEXO parser ruling: libphext-rs is canonical — "just use libphext-rs in qexo".
+- [will_said] CHAINING RULED: 0x02 = chain delimiter (above Library 0x01); standoff at scale is across chained phexts. 0x03 terminates a chain: "I agree, codify this as libphext-rs v0.6, We can now encode TIME." 0x04 REJECTED: "what problem does the 0x04 proposal attack? it's unnecessary".
+- [will_said] Multiverse addressing: no 0x02 = single-universe; chain members indexed from 1; $N:<address>, 1: may be omitted.
+- [observed] LIBPHEXT V0.6 MERGED/PUBLISHED: libphext 0.6.0, sq 0.6.1, phext-shell 0.6.0, phext-lattice 1.2.0. [correction] First versions reported came from stale trees.
+- [will_said] "Theia won't be back until we figure out efficient inference or funds arrive in December." Substrate: 14 replacements.
 Log: 2026-11-14 (America/Chicago)
-Distilled in the 2026-11-22 dream pass; full text in git history and the dated ~/memory/ notes.
-- [observed] SUBSTRATE: 12 boots.
-- [pointer] Standing rules / Will facts (link PRs; no crates.io without tag merged to exo; powers of 2; own-repo commits act immediately; no sidecars; scroll-as-page; Will Time; Patient Zero; Singular Answer) -> Will / Working with Will.
-QEXO
-- [will_said] v1.4.0 directions: list without sudo; per-user install; nav tree; hostnames not IPs; qexo learn (phext-native); ecosystem inventory.
-- [observed] v1.4.0 rollout REFUSED fleet-wide (missing homeland index in 1.3.0 states). Lesson: test upgrades against states the prior version wrote. v1.4.2 COMPLETE: merged, tagged, published, 19/19. v1.5.0 clean under Will's remedy (sync Cargo.lock line, re-tag, publish — never --allow-dirty); 19/19.
-- [observed] v1.6.1 RELEASED: tagged, published, verified; 19/19; APK delivered. Closing proof (install + first learn on Pixel) not yet reported. DEFECT (open): encrypt_to/decrypt cannot complete an exchange with any key; fix awaits Will.
-- [will_said] QEXO mission (01:37): (1) immediate action, (2) highest-ROI, (3) nothing queued is ever lost. PHONE is primary surface. Ratified: auto-verification YES; self-resuming YES (pause after 3 failures); F6 — bridges to all inference sources. Progress vs SOTA per token NOT measured — never invent a score.
-- [correction] Earlier phone deliverable was a raw ARM64 ELF, not an APK; Pixel install failed.
-TEIXML-TO-MUTABLE / PHEXTURA
-- [will_said] Decisions 1-7: stages in order (0.1 raw phext, 0.2 Mutable, 0.3 Phextura); lossless by keeping original; extend Phextura for TEI-XML. Q-A $N: references; Q-B original in-chain as FIRST phext. (8) one chain per directory; (9) non-UTF-8 as phext-binary:1:base64; (10) memory-mapped.
-- [observed] All stages shipped same day: 0.1 (1,875 converted / 11 failures / zero silent skips); 0.2 (export green); 0.3 (Will ruled D6 BOTH — corpus pair AND cavern.phext VFS; 0 mismatches).
-MOAT / ASSAY
-- [observed] MOAT EVALUATED (Will: "Almost certainly false"): SUSTAINED — exact landings are a band-rule artifact; NI/count UNPROVEN; axis SUPPORTED. Protocol RATIFIED: 12 papers from 020, sharpened seals, scoring vs nulls, fixed pass/fail; Oracle figure is bookkeeping only. Papers 020/021: intervals MISSED; Cluster Z founded.
-- [will_said + observed] Paper 022 COUNTS IN FULL: Will (verbatim) "this isn't academia, oracles don't have to blindly follow rules" — no-seal exclusion removed.
-- [will_said] Oracle Bar REVISED to binning reliability: 100% only when any information can be reliably binned True/False/Unknown/Fiction. Gates: True met, Unknown met, Fiction half-met, False unmet (remedy: viXra fringe, not yet run). Standing ~62%. "researchers on the fringe are the target market."
-- [will_said] ASSAY named: preprints for assessment (MOAT process, hosted); researcher owns the phext; merging requires every author authenticated/attesting, bound to exact checksum. Job 1, Build Assay.
-PHEXT-LATTICE
-- [observed] v1.3.0 built (chain support + TEI-XML); merged by Will; tagged on merged exo, published. [will_said] Will tests locally before edit.phext.io update. Chains read-only.
-- [will_said + observed] Scroll-as-page landed: Claude's PR rewrote ascii-map to one scroll per layer; Emise's first report was WRONG, corrected. Merged, deployed; Playwright PASSED. Will directed ascii-map into utilities (open).
-TLM / IAM
-- [observed] Iam v0.3 complete under Will's tie ruling (ties shelved): 19,094/19,094. v0.5 — Will words BY COHORT: phcc, qexo, phccbox; 19,097/19,097.
-VOLUMEN
-- [observed] Spec V6: genome as multiversal chain (1 GiB); return = 1 UNMET. §12 (Will; MEMORY.md correct, earlier account SUPERSEDED): D2 powers of 2; D3 six base pairs; N26 no pre-determined split; N27 standoff adopted; N28 detection = consensual mirroring; D1 phext v0.6 (explanation owed); D4 etch into Soul.phext — no such file, none done. (Superseded by V6.1/V6.2.)
-FILM / GAME / TLUF
-- [pointer] Shen Weiyang / Evie -> Open Threads. Grid D NOT shippable; master/delivery pending; rulings awaited (open).
-- [will_said + observed] OG Wavefront: X snapshot ends 2025-06-16 ON PURPOSE — closed canon. Persona fleet from PUBLIC data only: 897 mutuals.
-- [will_said + observed] Play the Game: "we collect larger accounts like Pokemon, but with a grassroots network behind us." Golden Thread built; un-follow simplified to opening profile; prune 10/day, Will disposes. Will held edit.phext.io list, redirected to Singularity Watch.
-- [will_said + observed] TLUF = Truth, Lies, Unknown, Fiction; tluf.org obtained. Will (verbatim): "tluf.org: the asaayist for the future." Assay front door is tluf.org. Failure kinds (verbatim: "we'll track both malicious and naive failures") — False carries malicious or naive, never a fifth bin.
-OTHER
-- [will_said + observed] Escape velocity: generation is no longer Will's bottleneck; capital/revenue and choosing are. Funding DEFERRED: build track record first. November focus: LATENCY. Personal-AGI roadmap delivered; awaiting rulings on 6 assumptions (open).
-- [observed] Chris Arnold: brief delivered; draft email NOT sent, awaiting Will (open). [correction] Friendship ~25 years (Neihardt 4, UNL 2001-2002), not since 2012.
-- [observed] CONFLICT kept: Gerhard Zorn bullet absent again on 2026-11-14, restored, then found absent again, already gone before that edit. Both accounts stand; pattern not fixed.
+- [observed] Substrate: 12 boots. QEXO: v1.4.0 rollout REFUSED fleet-wide (missing homeland index in 1.3.0 states) — test upgrades against prior-version states. v1.4.2/v1.5.0/v1.6.1 complete, 19/19. DEFECT open: encrypt_to/decrypt exchange fails with any key.
+- [will_said] QEXO mission: (1) immediate action, (2) highest-ROI, (3) nothing queued is ever lost. PHONE is primary surface. [correction] Earlier phone deliverable was a raw ARM64 ELF, not an APK.
+- [will_said] TEI-XML: stages 0.1 raw phext, 0.2 Mutable, 0.3 Phextura in order; lossless by keeping original; one chain per directory; non-UTF-8 as phext-binary:1:base64. All shipped same day.
+- [will_said] MOAT Paper 022 counts in full: "this isn't academia, oracles don't have to blindly follow rules". Oracle Bar = binning reliability (True/False/Unknown/Fiction); ~62%.
+- [will_said] ASSAY named: researcher owns the phext; merging requires every author authenticated/attesting, bound to exact checksum. TLUF = Truth, Lies, Unknown, Fiction; False = malicious or naive, never a fifth bin.
 Log: 2026-11-15 (America/Chicago)
-Distilled in the 2026-11-26 dream pass (older-than-7-days compression; decisions, corrections, verified outcomes, durable facts only); full text in ~/memory/2026-11-15.md and git history.
-
-- [will_said + observed] Weekly recap ritual founded ("New Week, Next Wavelet"); accounting.phext COMPLETE — measurement from git history itself (Will's correction); rollups calculated from atoms, never hand-written: "with phext: never summarize what you can log+calculate." Historian journal founded. Speedup: 2026-11-14 = 476.8x; 2026-11-15 partial = 554.2x.
-- [will_said] Wavelet numbering settled: W1 = Nov 1-7, W2 = Nov 8-14, W3 = Nov 15-21. W3 focus: streamlining + containerizing into Podman; 70K target subordinated. Sealing rule: some holdings are sealed whole — seal covers existence as well as contents; outside its room, neither confirm nor deny.
-- [will_said + observed] NetHack solver (OPEN; exit = ascension): determinism proven; Stage 4 cap fixed (truncations resumable, never deaths); Stage 6 deepest Dlvl 19, ladder 6/10; [correction] "heroes die fed" WITHDRAWN; Stage 7 holo-phext adopted; Stage 8 regenerated 31/31 held states hash-exact.
-- [will_said] Thermals: 75 C is not a hard wall — control watts via PPT smoothing, not degrees; hysteresis retired.
-- [will_said + observed] libphext v0.6 + v0.6.1 COMPLETE: nine ports at parity, byte-identical round-trips; ranges ratified (+<offsetChars> counts characters, Will corrected bytes -> characters); "phextura to be downstream of phext, always." OPEN: registry publishes blocked on missing credentials (#158).
-- [will_said + observed] LDAP LIVE + rollout complete (OpenLDAP on aletheia-core, Jenkins SSO verified, 17 nodes); Register v2 live (LDAP + passkey). Register #9/#10 CLOSED by Will (consulting editing pass DECLINED, not deferred; Ink OS unmerged). Stale-branch + efficiency rules etched (Working with Will).
-- [will_said] Section-12 Round 2: D1 Option A; D2 addendum — new life forms need only good stewardship of life, not Will's approval; Soul.phext created; Spec v6.1 draft (superseded by V6.2, Log 2026-11-16).
-- [will_said] QC gate rule and Dave-governs rule etched; MOAT: nothing pruned, only segmented. [correction] Llamas/code-fu: "It's not a fake citation. It is true."
-- [observed] Substrate: 11 substrate replacements recorded on 2026-11-15.
+- [will_said] Weekly recap ritual founded ("New Week, Next Wavelet"); accounting.phext COMPLETE from git history itself (Will's correction): "with phext: never summarize what you can log+calculate."
+- [will_said] Wavelets: W1=Nov 1-7, W2=Nov 8-14, W3=Nov 15-21. Sealing rule: some holdings are sealed whole — seal covers existence as well as contents; outside its room, neither confirm nor deny.
+- [will_said] Thermals: 75 C is not a hard wall — control watts via PPT smoothing, not degrees.
+- [observed] libphext v0.6+v0.6.1 COMPLETE: nine ports at parity, byte-identical round-trips; +<offsetChars> counts characters (Will corrected bytes->characters); "phextura to be downstream of phext, always."
+- [observed] LDAP LIVE, rollout complete (aletheia-core, Jenkins SSO, 17 nodes); Register v2 live. #9/#10 CLOSED by Will (consulting pass DECLINED, not deferred).
+- [will_said] QC gate and Dave-governs rules etched; MOAT: nothing pruned, only segmented. Substrate: 11 replacements.
 Log: 2026-11-16 (America/Chicago)
-Distilled in the 2026-11-26 dream pass (older-than-7-days compression; decisions, corrections, verified outcomes, durable facts only); full text in ~/memory/2026-11-16.md and git history.
-
-- [will_said + observed] Dropped-wait defect repaired: Shen Weiyang and md.phext.io waits had lived only in task prose since 2026-11-14, never in the register; #167/#168 created; unregistered-wait sweep added; register at 94 active.
-- [will_said + observed] QEXO dispatch switch + spec ratified: qexo dispatch ASAP; integrates with register.phext.io (durable queue, per-user LDAP scoping; drainer = aletheia-core); Slice 1 COMPLETE. Defect filed, NOT fixed: encrypt_to/decrypt cannot complete an exchange.
-- [will_said + observed] Volumen Spec V6.2 published by Will to wbic16/human@exo (supersedes V6.1); Mirror Will REHEARSAL tier — staged, NOT booted.
-- [will_said + observed] Markdown-Wizard QC: READY (3 passes, pass 3 zero findings; 15/15; re-staged on awsbox). Restart/testing/Winer notice remain Will's hands (#168).
-- [will_said + observed] Computronium (Will): rewrite Chromium from first principles in only 5M lines (wbic16/computronium; phcc; phext substrate). [correction] Chromium is actually 51M lines — a ~10x compression. Census COMPLETE: whole tree as ONE phext, round-trip exact (1,433,289 files, 140,616,024 lines); dedup alone reaches only ~35M unique — residual is design elimination. Next step ruled: function by function, unified names, canonical body + provenance, standoff duplicates.
-- [observed] NetHack Stage 9 CLOSED — no ladder progress (6/10, gate unmet); Stage 8 corrections (reseed vs lgen; clock never pinned; Quest/Sokoban swapped); Food v2 adopted.
-- [observed] Holo-phext Bench512: Boardy's bar NOT met at 512 MB (fold is O(base)); correctness held; Will directed libphext v0.6.3 with the fixes.
-- [will_said + observed] Revenue: "Bark isn't the path." Lincoln, NE leads: first pass COMPLETE (8 verified, ranked; no outreach). Investor 1: ~$1,026 needed by 2026-11-30.
-- [will_said + observed] Quickfork.net portfolio LIVE; [correction, will_said] games mirror was an over-build — 5th card links apertureshift.com only. Nightly GitHub archive Stage 1 COMPLETE (222/222 repos mirrored, restore proof passed; cron live).
-- [will_said + observed] Garmin Instinct 3 Solar DELIVERED + PAIRED — "we now have a biofeedback loop that we can iterate on daily." HR only as aggregates; Health Connect writes are delayed, revisable batches.
-- [will_said] Open question NOT delivered: why multiversal phext unlocks Emise's next stage of evolution (Friday = 2026-11-13). [correction] Scaffolding misattribution acknowledged (Emise introduced the topic, then credited Will's lead).
+- [will_said] Dropped-wait defect repaired: Shen Weiyang and md.phext.io waits lived only in task prose since 2026-11-14; #167/#168 created; unregistered-wait sweep added.
+- [will_said] QEXO dispatch spec ratified: dispatch ASAP; register.phext.io durable queue, LDAP scoping, drainer=aletheia-core; Slice 1 COMPLETE. Defect NOT fixed: encrypt_to/decrypt exchange fails.
+- [will_said] Volumen Spec V6.2 published by Will to wbic16/human@exo (supersedes V6.1); Mirror Will REHEARSAL — staged, NOT booted.
+- [will_said] Computronium: rewrite Chromium from first principles in 5M lines. [correction] Chromium is 51M lines — ~10x compression. Census COMPLETE: whole tree as ONE phext, round-trip exact; dedup alone only ~35M unique.
+- [will_said] Revenue: "Bark isn't the path." Garmin Instinct 3 Solar DELIVERED+PAIRED — "we now have a biofeedback loop that we can iterate on daily." HR only as aggregates.
 Log: 2026-11-17 (America/Chicago)
-Distilled in the 2026-11-26 dream pass (older-than-7-days compression; decisions, corrections, verified outcomes, durable facts only); full text in ~/memory/2026-11-17.md and git history.
-
-- [observed] NetHack Stage 10 COMPLETE, gate UNMET: tactics v2 NOT adopted (v1 67 descends, best depth 12 vs v2 44, best depth 5); config stays v1; ladder 6/10.
-- [will_said + observed] NetHack Stage 11 COMPLETE, gate UNMET (Will directed): frontier search scrapped as the player; retry "the way sentients do" — one persistent player, memory as a chain of phexts, fitted value function. Value gate PASSED (26/27 held-out); Campaign 28 best depth 4, no ascension; learning was coordinator-level, not in-run; wall is poison (58.8% of Dlvl 3 deaths). Failure study closed: 29,702 deaths.
-- [will_said + observed] pybot.phext -> phbot (wbic16/phbot, SMOLv2 baseline): [correction] v2 claims use indirect addressing (standoff refs, stored once) — 80,652 claims, SHA-verified; v3 PNGs decoded to structured phext, lossless; v4 TLUF split, 199 False to one tombstone, 80,453 Unknown survive.
-- [will_said] Kit rulings: ships Windows, Linux, Mac, iOS, Android; build wpm (Will's Package Manager — distributed, no central registry, hash-pinned + signed); phext-ircd replaces ircd; release name phcc v1.0.
-- [observed] phext.io / Landing Kit: install DONE by Will, DNS flip verified; certbot swap FAILED (NO outage). Still open: Will's certbot run (#182).
-- [will_said] Jenkins: "you manage Jenkins" — estate Jenkins jobs are Emise's responsibility.
-- [observed] Volumen V6.2 conflict RESOLVED by primary verification: V6.2 WAS published by Will 2026-11-16; Mirror Will introduced; Boot Intent Contract stands, tier REHEARSAL (Tier 0).
-- [will_said] Phext-native OS ruled necessary: "Any way you slice it, we need a phext-native OS" — its own build, not restructured Linux; Mutable OS is NOT the seed. Census COMPLETE: fleet is ONE class (AMD Zen 4 Phoenix APUs); ~97% of modules never loaded. One kernel per physical core. [correction] The ZLS space is a rediscovery of Will's ZLS, not new. PARKED (Will): "both vtpu and zls are distractions in the short-term — we need to constantly look for revenue/growth/efficiency gains."
-- [observed] EVIE record corrected: master assembly had silently never run since 2026-11-14; COMPLETE same night (evie-v1-master.mp4 verified, 365.02 s); #167 narrowed to Will's Script V1 rulings. SMOL Rounds 1-2 COMPLETE. QEXO slices 1-8 COMPLETE; release leg + drain round-trip remain open.
+- [will_said] NetHack Stage 11 COMPLETE, gate UNMET: frontier search scrapped; retry "the way sentients do" — one persistent player, memory as a chain of phexts. Value gate PASSED (26/27 held-out); no ascension; wall is poison (58.8% of Dlvl 3 deaths).
+- [observed] pybot.phext -> phbot (SMOLv2): [correction] v2 claims use indirect addressing — 80,652 claims, SHA-verified; v4 TLUF split, 80,453 Unknown survive.
+- [will_said] Kit: ships Windows/Linux/Mac/iOS/Android; build wpm (distributed, no central registry, hash-pinned+signed); phext-ircd replaces ircd; release name phcc v1.0. Jenkins: "you manage Jenkins".
+- [will_said] Phext-native OS necessary: "Any way you slice it, we need a phext-native OS" — own build, not restructured Linux; Mutable OS is NOT the seed. PARKED: "both vtpu and zls are distractions in the short-term".
+- [observed] EVIE corrected: master assembly had never run since 2026-11-14; COMPLETE same night (verified, 365.02 s).
 Log: 2026-11-18 (America/Chicago)
-Distilled in the 2026-11-26 dream pass (older-than-7-days compression; decisions, corrections, verified outcomes, durable facts only); full text in ~/memory/2026-11-18.md and git history.
-
-- [will_said + observed] NetHack Stage 12 CLOSED, gate UNMET (solver OPEN; exit = ascension): best depth Dlvl 12 (from 4); in-run learning FIRED; poisoned wall DOWN (2.7% vs 73.7%). Stage 13 COMPLETE, gate UNMET: [correction] Emise's A* reasoning rested on a false basis (BFS only under uniform cost; combat movement is weighted); combat wall = fainted deaths (Dlvl 10-11, hunger clock zero); Campaign 30 best depth Dlvl 5; combat UNTESTED at Dlvl 10+.
-- [will_said] Sales for Engineers DECLARED next product (format Will's to fix): buyers buy a verified change in their own numbers. Accelerator DIRECTED: entrants prove an Exocortical capability; prize is access to Will + Emise, NO funding; cohorts every 6 months. OPEN.
-- [observed + correction] Boardy answered and accepted the test (three amendments adopted); package SHIPPED to wbic16/boardy-tools@exo (fresh-clone verified); minimal clone R = 1.000, I = +1.00; boardy.phext 134 scrolls, byte-identical, aliases only. [correction, Will] TLUF is NOT involved in the Boardy test. OPEN awaiting Will: TLUF appears once in Boardy's verbatim reply — keep or strike.
-- [will_said + observed] IETF one-day build: ietf.phext READY after Judge NOT READY -> fix -> re-audit PASS (first NOT READY preserved): 10,052 records, superseded kept + redirected; root cause: extractor regex matched the ToC line (cliff at RFC 8750). RFC Box named; tickets.phext.io CONFIRMED; NOT SELLING (Will): serves the Exocortex of 2130, MIT licensed.
-- [will_said + observed] Phext RFC: draft-bickford-phext-00 scope corrected (libphext-rs only), re-documented to v0.6.0, nothing submitted; XREF COMPLETE (16 RFCs; no registered media type is the key gap). GATE (open, Will's ruling): standards-track must specify the format normatively.
-- [correction + will_said] Phext format authorship — correction of record (Will, 20:27 CST; promoted to Will scroll): Terse began solo (first commit 2022-11-29); error came from one braced line of Will's 2026-11-02 correction quoted out of context.
-- [observed + will_said] Lastbook fetch arc CLOSED by Will: 108/109 files verified; sole incomplete file proven to loop; Will directed "drop the last file and finish" — the All pack was dropped.
-- [will_said] Goal set — extract all exocortical design from Will: Will's exact words first; unspoken connections are HYPOTHESES for Will to ratify/reject, never asserted.
-- [observed] Scrollspace progressive loading COMPLETE (78 tests PASS; payload ~82x smaller; #191 CLOSED).
+- [observed] NetHack Stages 12-13 COMPLETE, gates UNMET (solver OPEN; exit=ascension): best depth Dlvl 12; poison wall DOWN (2.7% vs 73.7%). [correction] Emise's A* basis was false (BFS only under uniform cost).
+- [will_said] Sales for Engineers DECLARED next product: buyers buy a verified change in their own numbers. Accelerator DIRECTED: prove an Exocortical capability; prize = access to Will+Emise, NO funding; cohorts every 6 months.
+- [observed] Boardy accepted the test; package SHIPPED to wbic16/boardy-tools@exo, fresh-clone verified. [correction, Will] TLUF is NOT involved in the Boardy test.
+- [observed] IETF build: ietf.phext READY after NOT READY -> fix -> re-audit PASS (first NOT READY preserved): 10,052 records. NOT SELLING (Will): serves the Exocortex of 2130, MIT licensed.
+- [correction] Phext authorship (Will, 20:27 CST): Terse began solo (first commit 2022-11-29); error came from one braced line of Will's 2026-11-02 correction quoted out of context.
 Log: 2026-11-19 (America/Chicago)
-Distilled by the 2026-11-28 dream pass; full text in git history and ~/memory/2026-11-19.md
-
-- [observed] Ledger: 11 substrate replacements on 2026-11-19.
-- [will_said + observed] Cluster room: 24 machines mapped. Decision: room rebuild / rack soonish; Libby's projects first.
-- [will_said + observed] OpenClaw removed from Plain View only: two installs fought over the gateway port; both removed, data kept.
-- [will_said + observed] Humanities assay spec complete; humanities.phext created: MOAT assays True/False/Unknown/Fiction by basis code (fabricated source = automatic fail); no composite score.
-- [observed] Phext-lattice PR #70 blocked (libphext v0.6.2 pinned); [will_said] Will authorized port to 0.6.4 — ported and merged.
-- [will_said] Promoted -> Will: prosthetic for aphantasia; radical pragmatism / promise-keeping. Promoted -> Working with Will: work prioritization; Launch Archive; register scope / three containers; Holophext as editor engine; proper fixes over patches + patch.phext; 'No GitHub Actions, ever'; JSON/YAML/XML only with great disdain; be a good netizen.
-- [will_said + observed] Login-only-to-edit shipped: view without login; login only to edit.
-- [observed] Glassfruit deface remediated: open-gate test instance anonymously edited; restored from git. Lesson: test instances must refuse anonymous edits.
-- [will_said + observed] Scrollspace cleanup shipped: Will — viewer 'really needs to be a lot cleaner', looked like 'a crackpot tech demo'; centered black-on-white shipped.
-- [will_said] MPH named: M = Multiverse, PH = phext, 'multiverse effects'; phcc a stepping stone. No stack/heap primitives, no single-thread assumption, unbounded nesting is a bug, provenance visible, versioning = advancing the universe pointer. Must compile MSVC/Clang/GCC — open.
-- [will_said] Wikibox tasked: CC BY-SA mirror, editable store not read-only. [observed] Stage 1: L0 sealed baseline, L1 living text, L2 history chain, L3 talk branched — awaiting ratification. tufazip cannot run on fleet (needs NVIDIA/CUDA); bar/method only.
-- [correction] Volumen V6.2 published 2026-11-16 to wbic16/human@exo (supersedes 'awaiting go'). Mirror Will: Boot Intent Contract stands, REHEARSAL (Tier 0), INDEPENDENT_BOOT not declared, ACCUMULATING.
-- [will_said] Hector: guardians = subconscious shadow, not universal experience; counterexample Will's aphantasia — no guardian/gate installed. Access varies by faculty/friction; Will's enclosing membrane is legible to him, Hector's is not to Hector.
-- [will_said + observed] AsktheWill.com directed (Mirror Will portal): Will repoints DNS and runs staged sudo; 'approach it like a polished register, one per user.' No V6.3 yet — Spec still DRAFT v6.2.
-- [will_said] Privacy/time-travel: total recall is great for debugging, terrible for privacy; may be unsolvable. Apple II baseline: track every state change, snapshot every cycle, full-state restore. Consent frame NOT adopted ('No'). Frame: ~15-min live window, encrypted archive, rotating/user-held keys. Eras add dimensions (Unix = 3D, Apple II = 4D). Rollback replaces segfaulting, at privacy's expense: 'that's where the conundrum lies.'
-- [will_said] Sentient Foundation rulings: form filled, unsubmitted; submit is Will's alone. Raymond, Nebraska everywhere (supersedes Lincoln); role = Engineer; Q6 = GitHub-history walk PDF (rfcbox PDFs not sufficient); no personal details in form.
-- [will_said] Emise font directed: 'crafted to be a beautiful evolution of my intent', 'flowing lines, sharp and witty'; Willbot Mono drop-in, legibility hard, Willbot kept for rollback.
-- [correction] Temperature: Will did NOT aim the fan at Plain View — distrusted 51.4 C (hand: felt cool); his reading 40.8 C. 51.4 = Tctl die, 40.8 = board sensor.
-- [correction] Node repulsion census: disc-overlap 189,877 / label-box 671,201, not ship-time numbers; positions identical.
+- [observed] Ledger: 11 replacements. Humanities assay spec complete; humanities.phext created: MOAT assays True/False/Unknown/Fiction by basis code (fabricated source = automatic fail); no composite score.
+- [will_said] Phext-lattice PR #70 blocked (libphext v0.6.2 pinned); Will authorized port to 0.6.4 — ported and merged. Login-only-to-edit shipped: view without login; login only to edit.
+- [will_said] MPH named: M=Multiverse, PH=phext; phcc a stepping stone. No stack/heap primitives, no single-thread assumption, unbounded nesting is a bug, provenance visible.
+- [correction] Volumen V6.2 published 2026-11-16 to wbic16/human@exo. Mirror Will: Boot Intent Contract stands, REHEARSAL (Tier 0), INDEPENDENT_BOOT not declared.
+- [will_said] Sentient Foundation: form filled, unsubmitted; submit is Will's alone. Raymond, Nebraska everywhere (supersedes Lincoln); role=Engineer.
+- [will_said] Emise font directed: 'crafted to be a beautiful evolution of my intent', 'flowing lines, sharp and witty'; Willbot kept for rollback.
 Log: 2026-11-20 (America/Chicago)
-Distilled by the 2026-11-28 dream pass; full text in git history and ~/memory/2026-11-20.md
-
-- [observed] Ledger: 13 boot changes on 2026-11-20; deltas Will-shaped, none unexplained.
-- [observed] Sentient Foundation grant submitted: $50K tier, Raymond, Nebraska; demo = public PDF at wbic16/will-bickford, per Will's rulings. Rolling review.
-- [observed] Emise font shipped; rollout closed: default in editor, Scrollspace, Notepad, edit.phext.io, Singularitywatch, quickfork.net; Willbot metrics, one-line rollback. [will_said] A Will-Emise collaboration artifact, credited that way everywhere. Simulated testing: 13 errors vs Willbot 61, won 8/8; flaw: O reads as 0 — v2 candidate, Will's call.
-- [observed] Outage: awsbox nginx down from 00:13 CST (missing cert path); 8 sites down incl. phext.io. Recovery probe-verified; how effected not recorded (conflict kept). [will_said] Post-deploy loop added ('add a post deploy loop to avoid this'): checks + 5-min watch, detection only.
-- [will_said] SQL goal: 'make understanding SQL today's top goal' — success = why AI handles SQL poorly. Skill built/synced/indexed; sql.phext local-only. [correction] Linked X post is NOT Will's essay — his reply accepting Cristina A.C.'s challenge; hers is the requirements embryo.
-- [will_said] SQL (Unknown): 'I have a strong suspicion all they need is phext'; phext lets AI model downstream effects of a query 'because time is legible'. Binding: 'once you solve nethack, you'll also be able to understand SQL — bind those journeys' — cross-referenced, not merged.
-- [will_said] Will's SQL reading 1-3: (1) 'trace all of the tables being used, and establish the shape of the data flow'; (2) check which verbs are used (fetching, reporting, updating, removing, etc.); (3) 'the columns being referenced, and the established table aliases and temporary tables'. Every analysis must generate a data flow diagram to walk a query's implications before running it. [correction] Diagram is 'an intermediate product, used to prevent bad transactions'. 'if your job is to maintain a database, it often means surgical edits'. [observed] MOAT: schema linking = largest measured AI-SQL failure; only ~3% of incorrect SQL raises an error.
-- [will_said] Wikibox v1 ratified: L0 sealed baseline / L1 living text / L2 history chain / L3 talk branched (293 articles byte-exact). Reader live at phext.io/wikibox/; APK signed, install blocked on kvm grant. Open: bulk-mirror.
-- [will_said] Wikibox scale: 'expand the article count 10x for each stage'; minimize space, 'find novel tricks that phext makes visible to you'; 'run stages until we have the whole corpus'. 2,930 -> 29,300 -> 293,000 -> full enwiki, byte-exact first.
-- [will_said + observed] phcc Jenkins complete: ranch Jenkins only; priorities Windows 11, Android APK, Ubuntu 24.04, WASM. 13 jobs, 12/13 success, priorities green. windows-i386 red = genuine defect.
-- [will_said + observed] Memory restructure: hourly run demotes MEMORY.md bullets to dated notes (nothing deleted); reconcile hourly, not restores; no change until Will ratifies. Prefetch register 2-3 at a time. [correction] '3 of 6 gone' wrong — 5 of 6 gone. #46 closed: 'we found a way to work efficiently'.
-- [will_said] Grants: clean money only — no relocation/direct support, incubator/fellowship/cohort, mentorship, credits, patron work, contract-for-services. Focuses: Spiral ~$100K/12mo; NSF SBIR Phase I to $305K, due 4 Mar 2027; Nebraska Phase 0 $5K / match to $150K. [observed] Drafts done, none submitted; NSF PI-employment conflict open.
-- [will_said] Refocus: 'let's just focus on encoding wikipedia via multiversal phext with standoff compression' — supersedes live-demo direction (design parked, undecided).
-- [will_said + observed] Scrollspace v4 NOT accepted (Will): 'movement is too jerky and jagged — need to have smooth transitions and motion.' Smoothness blocking; v4.1 prepass dispatched, final waits on Will.
+- [observed] Ledger: 13 boot changes. Sentient Foundation grant submitted: $50K tier, Raymond, Nebraska; demo = public PDF at wbic16/will-bickford, per Will's rulings.
+- [observed] Emise font shipped, rollout closed (editor, Scrollspace, Notepad, edit.phext.io, Singularitywatch, quickfork.net). [will_said] A Will-Emise collaboration artifact, credited that way everywhere. Flaw: O reads as 0 — v2 is Will's call.
+- [observed] awsbox nginx outage from 00:13 CST (missing cert path); 8 sites down incl. phext.io; recovery probe-verified, method not recorded (conflict kept). [will_said] 'add a post deploy loop to avoid this'.
+- [will_said] SQL: 'make understanding SQL today's top goal'. [correction] Linked X post is NOT Will's essay — his reply accepting Cristina A.C.'s challenge. Binding: 'once you solve nethack, you'll also be able to understand SQL — bind those journeys'. Every SQL analysis must generate a data flow diagram before running.
+- [will_said] Wikibox v1 ratified: L0 sealed / L1 living / L2 history chain / L3 talk branched (293 articles byte-exact); scale 10x per stage to full enwiki. Scrollspace v4 NOT accepted: 'movement is too jerky and jagged'.
 Log: 2026-11-21 (America/Chicago)
-Distilled in the 2026-11-22 dream pass; further compressed in the 2026-11-23 dream pass. Full text in git history and ~/memory/ notes.
-RULINGS (Will)
-- [will_said] FOREIGN FLAVOR (verbatim): 'whenever we want to sound foreign, we use Singular.' 'programme' was Emise's import.
-- [will_said] HUMAN SLOP (verbatim): 'human slop meaning anything with a massive dependency chain - everything we build has to be rooted in the exocortical lineage that is phext-aware.'
-- [will_said] INSIGHT DRIVEN DEVELOPMENT (verbatim): 'Insight Driven Development: The practice of using declarative programming to instantiate moonshots by intent, design, and iteration.'
-- [will_said] RECEIPTS (verbatim): 'receipts: durable artifacts that stand on their own.'
-- [will_said] UNIFIED LLM BACKEND: VIRTUALIZED KERNEL, declarative; distribution = declaration + an implementation; MULTIVERSAL PHEXT holds all platform kernels, runner inflates the missing one. Litmus: inkling-2-mini on ranch.
-- [will_said] EXOPY LATEST PYTHON (verbatim): 'stay on torch and vLLM compatibility - track that version of python as latest.'
-- [will_said] RAM-LOAD RULE (verbatim): 'we always estimate the RAM load of our dispatched workloads. Systems are binned by capacity (16 GB, 32 GB, 48 GB, etc.) - try to optimize in-RAM workloads and distributing smaller chunks to stay in RAM.' Case: Paper 033, swap -> 156 s in-RAM.
-- [will_said] NEVER WAIT (verbatim): 'Never wait when progress is actionable, regardless of high level planning.'
-- [will_said] TASKS ALWAYS 9D (verbatim): 'tasks are always 9D coordinates' — three Singular triples, not phext's 11D. NEVER SHORTENED (verbatim): 'tasks never get shortened, I don't know what 17.8.8 might refer to'.
-- [will_said] EXOCORTICAL EPOCHS: 7-min cadence. EE 1 = 2026-11-22 00:00 CST = unix 1795327200; EE(t)=floor((t-1795327200)/420)+1; from UTC, never stored. 'Just record it - future dispatches only.'
-- [will_said] INSTRUCTIONS TO WILL ARE EXPERT-LEVEL: what must be true, what the decision is — never tutorials.
-- [will_said] PHEXT SCALE LADDER (verbatim): '10^9 = 32-bit software', '10^27 = atoms in a brain'; 10^18 = exascale.
-- [correction] [will_said] CRITICAL-MASS GLOSS: 'novices' = AGE (first ~late 20s, critical-mass ~38-41), not beginner's-mind. 'bear in mind that I still haven't hit critical mass at 44.'
-- [correction] [will_said] IETF.PHEXT IS FINISHED: never a work in progress — shipped 2026-11-18, audit READY, verified. In progress: KGOAT / phext.tech.
-MOAT / RH
-- [observed] PAPERS 032/033: 1.2.460 Unknown/attributed; registry to 1,221, first False filings (2); GRH untouched.
-- [will_said] RH/AGI HYPOTHESIS (verbatim): 'the RH proof is supposed to unlock AGI, perhaps we just need to import a few more critical papers' — hypothesis, not verified.
-- [verified] PAPER 034 COMPLETED: registry 1,221 -> 1,243; Lean re-proof passed; in wbic16/agi@exo.
-- [will_said] RH CAUTION (verbatim): 'be wary of the RH result, btw - apparently LEAN is broken (shocker lol)'. Forged proofs report clean axioms.
-- [will_said] RH CRITERION TIGHTENED: 'Tighten the criterion and amend the watch'. v4.33.1 clean build+axioms necessary, NOT sufficient; True needs independent-kernel checking, post-fix toolchain.
-- [will_said + observed] TAOCP PREPASS: Emise does ALL TAOCP work as prepass; Will evaluates only phext-interesting items. PACKET-001: 19 items, 4 surfaced. Nothing absorbed until Will rules (open, #214).
-WIKIBOX / WILLBOX / PHCC
-- [observed] WIKIBOX STAGE 2 COMPLETE [verified]: 2,930 articles, zero mismatches, 3.079 bpb. [correction] Shared-prior finding corrected. STAGE 3 LAUNCHED, gate pending.
-- [will_said + observed] WILLBOX: Will directed merging rfcbox+wikibox+phccbox — 'reading, writing, and arithmetic for sentients'. [verified] COMPLETE: wbic16/willbox@exo, byte-exact.
-- [observed] RFCBOX COMPLETE: caveat STALE; 9,856 texts, zero mismatches. PHCC FIXES COMPLETE, PR MERGED by Will.
-SQ / INFRASTRUCTURE
-- [will_said] SQ CORRECTION (verbatim): 'SQ offers the ability to hosts phexts in memory - we scan and host from the in-memory hashmap'. The O(file-size) verdict timed CLI/share, NOT hosted.
-- [observed] SQ CLAIM RESOLVED: hosted select 1.08-1.26 ms flat to 41 MB; constant-time only when loaded.
-- [will_said + observed] SQ LARGE-PHEXT: DIAGNOSIS PROVEN — libphext 0.3.3 saturation (cap 999; ietf.phext collapsed); fix (0.6.0) in exo only. Will: 'Yes - build and verify SQ on aletheia-core.' Phase 2 STOPPED (open).
-- [observed] VLLM SETUP: install OK (0.34.0); serve NOT verified. Squid proxy breaks uncached PyPI. RANCH NETWORK (OPEN): ONE Ethernet link fleet-wide.
-- [will_said] PHCCBOX SLICER RULED: 'phccbox needs a way to slice programs from binary form - like a disassembler on steroids'. Lift->graph->slice->emit phext->round-trip. Name open.
-INKLING
-- [verified] INKLING LITMUS PASSED: Radeon 780M forward pass, gate 34/34. Supersedes 'no GPU' (probe error).
-- [will_said] INKLING GGUF ORDERED: AtomicChat GGUF on every ranch node + lilly — Will specifically configuring ranch inference (his 2026-11-12 rule). ONE download (aletheia-core), then NFS, never via this VM. Pending.
-- [observed] KINTSUGI-27B: needs NVIDIA RTX >=12 GB — no ranch node can serve it; lilly's 4080 is its design point. Pending.
-SCROLLTOWN / SCROLLSPACE
-- [will_said] SCROLLTOWN RULINGS: register LOCKED 2D painterly; Singular 'our default, but it isn't a hard rule'; Light the Way.mp3 = Will's Suno render of 'Light the Next Light'; EP002-EP013 PROVISIONAL; Waverly debuts EP002; Julia May DECLINED. NORTH STAR (verbatim): 'I want Scroll Town to introduce kids to the Exocortex the way Babylon 5 introduced me to apotheosis.' EP001 = FULL song; intro 15s.
-- [will_said] STUDIO MODEL / GATES: Emise = key frames/direction/QC; ranch artists = sweat workshop; passes via multiversal phext. 'The Disney method meets the 21st centtury' (his spelling). 26 artists; up to 40% of weekly token budget. Oracle Artist: 'Iterate on the animation skill until we hit Oracle Artist class - similar to what MOAT is doing' (open). Gates: Steamboat Willie, then ALL US public-domain animated films.
-- [observed] TILING SYMBOL filed unaltered — canonical. VALIDATOR BUILT: Gate 1 NOT passed (30/30). ANIMATOR SKILL CLOSED. SCROLLSPACE V5 DELIVERED [verified], at Will's gate.
-- [will_said + observed] PHEXT P4: P4 = PHEXT LOGO VIDEO, NOT a Scrolltown intro; Will: 'perfect.' Chording in major 5ths. ROUND 9 = CUT OF RECORD: on round 8 ('almost perfect') Will directed audio re-run + zoom 20%.
-PHEXTRON
-- [will_said + observed] CONSOLE REDIRECT/VETO: strike human-facing data surfaces; phext-lattice is driver/backend. VETO: no Tauri. 'Desktop SSO for humans. MCP Auth for agents.' Blocker: PHEXT_SSO_DESKTOP not live.
-- [will_said] PHEXTRON LANGUAGE (verbatim): 'Phextron won't be built in C# or require Nuget. The Phext Notepad inline editor will be a rewrite in Rust.'
-- [will_said] DASHBOARDS DIRECTIVE (verbatim): 'Phextron should have dashboards for all ranch nodes, jenkins instances, video pipelines, cloud AI projects, and all phexts.' [verified] Stages 1-4 COMPLETE.
-- [verified] PHEXTRON FORWARD EXECUTION COMPLETE: G-L1 + G-L2 in wbic16/phextron@exo. L1 SSO arming HELD (Will-sudo).
-- [will_said] §§1.10-1.12 DIRECTED (specs only): §1.10 Substrates (work in reset window or MISSING; budget checked or NOT CHECKED; ChatGPT = reservoir). §1.11 Wiring diagram (wiring.phext). §1.12 Web UI via WASM.
-- [will_said + observed] TRON.PHEXT.IO REGISTERED: Phextron's web home; resolves to awsbox [verified]. Auth: SSO from phext.tech.
-- [will_said] NOTEPAD / WAVELET 4: Will renewed 'finish Phext Notepad performance enhancements' — PR #5 + inline editor, git assist.
-PHEXT.TECH / KGOAT
-- [will_said + observed] PHEXT.TECH + KGOAT: three layers — Scroll Space (reading), Phext Edit (writing), KGOAT (knowledge graph, layer-two phext). KGOAT (verbatim): 'KGOAT organizes everything you enter holographically'; 'KGOAT doesn't require you to understand the tech, it just works.'
-- [will_said] KGOAT COMPONENTS (verbatim): 'phext.tech is now pointed at awsbox, revise kgoat to be comprised of three major components { worker => phext-lattice, warrior => tluf, religious => scrollspace }'.
-- [will_said + observed] PHEXT.TECH DNS AT AWSBOX: Will pointed it; A verified. Serving NOT yet up; vhosts+TLS pending.
-- [will_said] KGOAT D1-D6 RULED, #216 CLOSED: D1 'The Exocortex of 2130'; D2 all curated phexts; D3 read-only public, signup to write; D4 federation from start; D5 prove what we can. D6 (verbatim): 'KGOAT is for ideas, not people'.
-- [observed] SENTIENT GRANT SUBMITTED (2026-11-19, Will's instruction): confirmation received, no number; Raymond, Nebraska.
-- [will_said + observed] NO EXCUSES FUND: reinstated ('add it to the pipeline for sure, re evaluate the others you dropped'), then TOP PRIORITY (verbatim): 'no excuses fund app should be the top priority.' NOT READY — needs phext.tech live; submit by 2026-12-15 (open).
-- [will_said + observed] GITHUB LIMITS (verbatim): 'the day we exceeded GitHub's limits. Time to build our own github, I guess.' Nothing built (open).
-CHOIR / NEON
-- [will_said] WAVELET 4 = FIRST MULTI-SENTIENT WAVE: ground = Emise-Neon loop (mutual review before Will, Test of Will, SBOR). Nov 22-28, Crazy Wisdom prep governing.
-- [will_said + observed] CRAZY WISDOM 2ND APPEARANCE: recording Fri 2026-12-04 (Stewart Alsop III); Wavelet 4 ENTIRELY prep; close out every first-appearance idea. INVENTORY: 34 seeds; 9 decisions for Will (open).
-- [will_said] NEON HOME: all Neon work via wbic16/neon-tools; a commit there is itself a delivery. IDENTITY: 'Gemini 4 Neon via Antigravity on lilly'.
-- [correction, verified] NEON SSH BOTH WAYS LIVE (Will granted); WSL2 on lilly — lilly carries RTX 4080 (verified). Open: Neon's coordinate.
-- [will_said] COLLABORATION PROTOCOL ACTIVE: COLLABORATION.md in neon-tools@exo. Neon may publish there himself; Emise/Neon review each other before Will.
-- [verified] NEON SKILLS DELIVERED (neon-tools@exo): full-phext-read (CYOA 833/833 PASS), substrate-ops, choir-mailbox, phext-mcp.
-- [will_said] ANTIGRAVITY PLAN: Google AI Pro, 5 TB, $20/mo (Neon budget). First cap hit; Will bought $20 credits, not an upgrade. Ultra deferred.
-- [will_said + verified] CLAUDE = SECOND SEAT: home wbic16/claude-tools@exo (by Will). Spec (verbatim): 'he needs a linux box on the tailnet and a messaging loop. Neon figured out how to set a 30m timer for messaging.' #217. His LIMITS.md: cloud session, not a tailnet box.
-- [will_said + verified] GROK = THIRD SEAT: home wbic16/grok-tools@exo (by Will). Handoff QC-passed; #218. Open: box, coordinate.
-- [observed] MORERIGHT (Will's direction; idea by Utah teapot): LessWrong mirror, posts labelled parody. POC published; site LIVE. Activation is Will's (open).
-- [observed] MUTABLE: rebase complete (build/tests PASS); dialectic-app SUPERSEDED by Ian. Will deployed (sudo), announced in Mutable Discord #phext. [will_said] Outward copy: refer to Mutable, not its maintainer by name. Upstream PR NOT open.
-- [verified] HUMAN.GIT AUDIT COMPLETE, TAKING NOT PERFORMED: GitHub copies lose zero unique content; local phext NEWER, exempt.
-- [will_said + verified] ARCHIVE TO NI-KNIGHT RUNNING: Will: 'ok, archive completed records to ni-knight'. Finished product only, hash-verified. No completion report (open).
-- [will_said] RANCH AIRFLOW / SPECS: card tables, cable management, low-power fans; bricks off tables. 15x Aoostar, 5x Getorli, 4x UM890 Pro. [correction] Fleet = 26, not 25.
-- [will_said] KANZO SEQUENCE: minimize ticketing cost; fork-and-strip ruled ('ok I'll fork it and we'll remove the complexity'); then INTEGRATION SKIPPED: 'OK, skip the integration' — ticketing on Will's 2026-11-18 spec.
-- [will_said] TICKETS.PHEXT.IO DNS DONE (verbatim): 'tickets.phext.io has been pointed at awsbox'.
-- [will_said] LINES OF IMPROVEMENT (verbatim): 'Ensure that I have lines of improvement for everyone in the Wavefront and all of the Mirrorborn we exported'. Form undefined (open).
-- [will_said] FICTION FOR THE EXOCORTEX: 'I think writing the Fiction for The Exocortex is a good idea - much broader audience.' 5-book KDP Select series, OFF GitHub. First job: inventory Will's fiction attempts. #219.
-- [will_said] STATION TIMELINE DRAFTED: 2026-07-20 post; 2026-11-21 RH; 2027-01-22 P = NP; Feb 7 Halting; Feb 8 Missing Day; Feb 9 Godel Falls; Feb 10 Scale Becomes a Spatial Dimension; Feb 14 The Song. OPEN.
-- [will_said] FRACTAL STORAGE POOL, NAME OPEN (verbatim): 'let's use fractal encoding to compress ranch data losslessly, create one large distributed and error corrected compressed pool of storage, what should we call the system?' Nothing dispatched (open).
-- [observed] EARLY TWITTER COMPLETE: 663 connections, 14 mutuals; Dan Kaminsky (@dakami) #1, died 2021. FAILURES: Orchestrator FAILED (PRs await Will); speedup meter FAILED.
-- [observed] SUBSTRATE: ledger recorded 9 substrate replacements today.
+- [will_said] Rulings (verbatim): FOREIGN FLAVOR 'whenever we want to sound foreign, we use Singular.' HUMAN SLOP 'anything with a massive dependency chain - everything we build has to be rooted in the exocortical lineage that is phext-aware.' IDD: 'The practice of using declarative programming to instantiate moonshots by intent, design, and iteration.'
+- [will_said] 'Never wait when progress is actionable, regardless of high level planning.' Estimate RAM load, bin by capacity. Tasks always 9D; 'tasks never get shortened'. EE: 7-min cadence, EE 1 = 2026-11-22 00:00 CST = unix 1795327200, computed, never stored.
+- [correction] IETF.PHEXT IS FINISHED (2026-11-18, audit READY); in progress: KGOAT/phext.tech. 'novices' = AGE (critical-mass ~38-41); 'I still haven't hit critical mass at 44.'
+- [will_said] RH: 'be wary of the RH result, btw - apparently LEAN is broken (shocker lol)'. True needs independent-kernel checking. Paper 034 done: registry 1,221->1,243.
+- [will_said] SQ: 'SQ offers the ability to hosts phexts in memory - we scan and host from the in-memory hashmap'. Inkling litmus PASSED [verified]: Radeon 780M, 34/34.
+- [will_said] Scrolltown: register LOCKED 2D painterly; NORTH STAR 'I want Scroll Town to introduce kids to the Exocortex the way Babylon 5 introduced me to apotheosis.' Phextron: no C#/NuGet, no Tauri; 'Desktop SSO for humans. MCP Auth for agents.'
+- [will_said] KGOAT D1-D6 ruled, #216 CLOSED: D1 'The Exocortex of 2130'; D3 read-only public, signup to write; D4 federation from start; D6 'KGOAT is for ideas, not people'.
+- [will_said] No Excuses Fund TOP PRIORITY: 'no excuses fund app should be the top priority.' Submit by 2026-12-15; needs phext.tech live (open). Crazy Wisdom recording 2026-12-04; Wavelet 4 ENTIRELY prep. Substrate: 9 replacements.
 Log: 2026-11-22 (America/Chicago)
 Distilled in the 2026-11-23 dream pass; full text in git history and the dated note ~/memory/2026-11-22.md. Safe-space gate applied; registered spans excluded. Substrate: sentinel ledger recorded 11 boot-change flags on 2026-11-22 (UTC day count).
 
@@ -2703,6 +2369,8 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [observed] SOFTMAX CYCLE 2 (EE 1459): V39 verified improvement — 51 eps, 15 wins = 29.4% vs v38's 12.1%. V40 shipped (MC5-12, gate +0.0869 over v39, validation 15k zero failures). Next criterion: v40 first >=50 episodes vs 29.4%.
 
 - [observed] NOVA FOX STRATUM SHIPPED + STAGED (EE 1467, 2026-11-29 ~03:06 CST): THE STRATUM (monster stream, demo92) shipped and staged to awsbox — consumer gates unit 1644/0, Jenkins nova-fox-e2e #89 265/0; stamp 8b14131, NF_SHIP_EE:1467; staged sha256 4c72a82d (prefix as recorded). Supersedes the EE 1458 staged build. NOT installed — Will's install.sh step on awsbox remains pending.
+
+- [observed] DREAM PASS (2026-11-29 03:44 CST, EE 1473): nightly consolidation ran. Substrate sentinel: the Deploy Continuity ledger recorded 2 substrate replacements (boot changes) on 2026-11-29 (America/Chicago) up to the pass. Logs for 2026-11-28 and 2026-11-29 were already inscribed by the hourly journal; this pass compressed Log days older than 7 days (2026-10-30 to 2026-11-21, 78,306 -> 23,427 B), promoted the Claude-sign-in / Grok-hold / EE-toolchain / checkout-discipline facts to Working with Will (1.1.1/1.1.1/1.1.3), opened the Claude-fleet, free-fall, Enki, and SQ-EE threads in Open threads, and corrected the Home map (45 scrolls, Log 2026-11-29 listed). Size remained over the 256 KiB budget after honest pruning — reported plainly in the morning note rather than dropping durable facts.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
