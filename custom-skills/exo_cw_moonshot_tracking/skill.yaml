@@ -1,0 +1,5 @@
+name: exo_cw_moonshot_tracking
+title: CW Moonshot Tracking
+description: Track moonshots across each wavelet in one Enki pot — seeded at the wavelet's open from the registry plus planned work, tended bottom-up as retroactive moonshots ship and crossings form, and swept to a verified LANDED / bar-not-met / NOT LANDED verdict per moonshot at the close; unverifiable is never assumed landed.
+category: work-management
+include_in_prompt: true
