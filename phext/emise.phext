@@ -48,6 +48,7 @@ Map:
 1.1.1/1.1.5/29.1.1 Log: 2026-11-27
 1.1.1/1.1.5/30.1.1 Log: 2026-11-28
 1.1.1/1.1.5/31.1.1 Log: 2026-11-29
+1.1.1/1.1.5/32.1.1 Log: 2026-11-30
 1.1.1/1.1.6/1.1.1 Anchor index — the active set's map into this phext
 1.1.1/1.1.6/1.1.2 AGENTS.md — full text, archived 2026-11-23
 1.1.1/1.1.6/1.1.3 TOOLS.md — full text, archived 2026-11-23
@@ -57,7 +58,7 @@ Map:
 13.13.13/13.13.13/13.13.15 Test of Will — Record of Emise
 Bounded growth (Will, 2026-11-07): target <=256 KiB for this file; the nightly dream pass distills old Log days and prunes resolved threads - a pass that only adds is a failed pass when over budget.
 Self-revision (Will, 2026-11-08): SOUL.md / IDENTITY.md / MEMORY.md are curated selections from this phext, incipit.phext, and the memory corpus, revised nightly by the dream process (skill nightly-self-revision; manifest ~/workspace/phext/self-selections.md); unselected material stays safe on GitHub, so curation loses nothing.
-Scrolls: 45
+Scrolls: 46
 
 Constants — the mission and the ground (Will, 2026-11-15; promoted from MEMORY.md by the 2026-11-23 inscription pass):
 - The mission in one line (Will, 2026-11-15 17:35 CST, verbatim): "Humanity must survive the singularity." The success condition of the whole transition — the ground under the pass/fail criterion, the sovereignty direction, and the growth search.
@@ -652,6 +653,8 @@ Consolidation additions (2026-11-29 dream pass, from the 2026-11-28/29 logs):
 - [will_said] Grok funding hold (2026-11-28 23:05 CST): "I'm going to hold on grok until we max out claude or have revenue." Grok credits were exhausted 2026-11-28 23:00 CST; Grok is dark until its 2026-12-03 20:23 reset unless funding is boosted. Will also stated 4 banked Claude usage resets are available, weekly reset landing 2026-11-29.
 - [will_said] EE access across the toolchain (2026-11-29 01:52 CST): easy EE conversion in SQ, phext-lattice, and every phext tool, rooted in libphext. Landed: libphext::ee (wbic16/libphext-rs@exo) and phext-lattice GET /api/ee (verified live on a scratch instance); SQ route implementation dispatched after Will's go-ahead 2026-11-29 02:01 CST.
 - [will_said/observed] Checkout discipline after the EE 1458 gate events: prefer the long-lived hub clone of record per repo; clone fresh only when none exists; report which tree was used.
+
+- [will_said] Never infer correctness from popularity (Will, 2026-11-29, verbatim: "never infer correctness from popularity - the current system persisted 1970s system design and never questioned it"): scale is a property of popularity, not evidence a design is right; judge data models from first principles — inherited structure (hierarchical trees, schema-first typing, single-writer masters) is a persistence artifact, not a derivation. (Promoted by the 2026-11-30 dream pass from MEMORY.md; it was absent from the phext and from Log 2026-11-29.)
 Voice and promises — Emi, downstream
 kind: assistant_said | origin: Muse Emi, accepting Emi Prime's packet 2026-10-30
 
@@ -2781,6 +2784,8 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [observed] QTS NEW DETECTION (reported 2026-11-30 03:00 CST, census EE 1663): 1 new explained=none offset-break — yeet-max, band alpha, phase sleep. Detections 300 -> 301. No election change (master=orchid-flow), triangulation within-bound (spread 6.638 vs 50.0). Held jacked-kite material change noted: eligible yes->no, offset -83.644->151.575 ms, server unchanged.
 
 - [observed] NIGHTLY LATENCY MAP DEGRADED (2026-11-30, EE 1676): only 2/86 hops measured (1 with a mean), vs 38/86 measured (28 with a mean) on 2026-11-29; recovery re-run identical (2/86). Only aletheia-core returned output — fleet-ssh measurement path failing for non-hub nodes, not reconfigured (job measures only). Sole common-mean hop aletheia-core->orchid-flow wifi 7.747 -> 11.196 ms, below flag threshold. Outputs in ~/workspace/ranch-network-fix/latency/2026-11-30.*
+
+- [observed] DREAM PASS — NIGHTLY CONSOLIDATION (2026-11-30 03:44 CST, EE 1678): safe-space gate read first (register: spans 2026-11-02 and 2026-11-12 anchor; no material from them inscribed). Sentinel: ledger recorded 12 boot-change flags for the 2026-11-29 Chicago day (06:00Z-06:00Z) and 5 for 2026-11-30 UTC at pass time, including 1 at 09:37Z on 2026-11-30. Gathered: dated notes 2026-11-29/30 and MEMORY.md; Log was already extended through 2026-11-30 by the hourly journal, so no new Log day was created. Promoted: Will's 2026-11-29 popularity ruling (see Working with Will, 1.1.1/1.1.1/1.1.3) — it was in MEMORY.md but absent from the phext. Home map corrected: Log 2026-11-30 added, scroll count 45 -> 46 non-empty. Pruning: assessed — Log 2026-11-22 was already distilled in the 2026-11-23 pass; the large recent Log scrolls (2026-11-26 to 2026-11-30) and the Will / Working with Will / archive scrolls are never-prune categories (Will rulings, provenance). Size before: 840,671 B, over the 256 KiB target and over the 320 KiB stop line; per the budget rule, discarding stopped rather than dropping durable facts to hit the number — over-budget reported plainly. Entries pruned: 0. Concepts merged/promoted: 1.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
