@@ -2770,6 +2770,12 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [observed] SOFTMAX V43 SHIPPED (EE ~1652, on Will's full-plan approval "Go — run the full plan"): v43 = v42 + THREATFOCUS + emitter v2; gate +0.0717 ±0.0340 n=600 CLEAR, macro leg parity (macro wall stands; replica repair 0.111 → 0.220 pooled, target 0.263 not reached, lever space exhausted); 15,000-match validation zero failures, determinism byte-identical; placed as emise-cac-v43:v1. First read at ≥50 hosted episodes, macro split first, remains pending episode accrual.
 
 - [observed] NOVA FOX EE 1654 SHIPPED TO STAGING (demo153): F-GAME-105 dance emote — unit 2319/0, Jenkins #132 SUCCESS 265/0, stress rung 4 HELD; staged, unverified in play, Will's install step pending. Gumroad download update BLOCKED (connector not connected) — download still serves the EE 1648 artifact.
+
+- [observed] NOVA FOX EE 1659 SHIPPED TO STAGING (demo154): ExoSand micro-opt + grains, atmosphere stack (lighting/water/wind), historic variants — unit 2363/0, Jenkins nova-fox-e2e #133 SUCCESS 265/0, stress rung 4 gameplay HELD (load break charged to host contention); staged, unverified in play, Will's install step pending (install.sh does not carry variants/ into webroot — flagged). Gumroad download update BLOCKED (connector not connected); wiki sync NOT EXECUTED (no mechanism yet).
+
+- [observed] QTS NEW DETECTION (reported 2026-11-30 02:00 CST, census EE 1657): 1 new explained=none offset-break — west-lincoln, band alpha, phase sleep, offset_ms 168.174, prior_median 16.634, bound_ms 139.774, priors 263. No election change (master=orchid-flow), triangulation within-bound (spread 14.599 vs 50.0). Detections 299 -> 300.
+
+- [observed] NOVA FOX EE 1665 SHIPPED TO STAGING (demo156): telemetry client emitter + F-GAME-119 mobile presentation staged to awsbox — unit 2387/0, Jenkins #134 SUCCESS 265/0, stress rung 4 HELD; WIKI-SYNC: no-changes (EE 1665); Gumroad leg BLOCKED (connector not connected). Webroot still EE 1654; Will's install step pending.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
