@@ -2794,6 +2794,22 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [observed] FLEET TRANSCRIPTION WAVES IN FLIGHT (flushed 2026-11-30 04:17 CST): spool-native driver live on the hub (~/cw-gallery/fleet-transcribe/fleet_wave_driver.py, checkpointed, survives VM replacement; gallery driver never revived). Waves 1-3 COMPLETE: 18 of 132 episodes done, 0 failed; wave 6 in flight at the 01:24 CST report; steady-state wave wall ~2,224s, catalogue ETA early-to-mid afternoon Mon 2026-11-30. Incident: an 8-way parallel ticket-publish experiment stalled the hub NFS path — reverted to serial publishing, do not re-try.
 
 - [observed] NIGHTLY NODE CENSUS DEGRADED (2026-11-30 04:01 CST, EE 1681): healthy 0 / out-of-sync 1 / unreachable 19, vs 2026-11-29's 14 / 3 / 3 — 16 nodes became UNREACHABLE (incl. ashfall-haven, elven-path, halycon-vector, ni-knight, scroll-central, west-lincoln, yeet-max); aletheia-core remains OUT-OF-SYNC. Record: ~/workspace/ranch-network-fix/census/census-2026-11-30.md. Pairs with the EE 1676 latency-map degradation (fleet-ssh measurement path failing for non-hub nodes).
+
+- [observed] NOVA FOX EE 1685 SHIPPED TO STAGING (demo158): historic-variants registry regeneration for pin 1659 — unit 2387/0, Jenkins nova-fox-e2e #136 SUCCESS 265/0, stress rung 4 HELD; staged sha256 9868f4c2…, unverified in play, Will's install step pending. WIKI-SYNC: no-changes (EE 1685); Gumroad BLOCKED (connector not connected).
+
+- [observed] AGI MERGE FAILED, NOTHING PUBLISHED (2026-11-30 04:44 CST): builder round-trip OK (14,542 scrolls, sha256 5262bc09…) but independent verification mismatched — parse_phext counted 14,528 non-empty vs builder 14,542; investigation traced the 14 to whitespace-only scrolls originating in research.phext (counting-method difference), but per MERGE-RULES R6 any mismatch is a FAILED run, so nothing was published to wbic16/agi@exo.
+
+- [observed] NIGHTLY ORCHESTRATOR — v1.9.2 NOT SHIPPED, SECOND CONSECUTIVE NIGHT (EE 1687): the ship-route scripts failed an execution-risk check, barring the clone/build/push route without Will's approval, unavailable in a detached run. Open ask: approval to run the standard ranch clone/build/push route for wbic16/quarterexo. Full evaluation: ~/workspace/goals/quarterexo-nightly-orchestrator-qexo/hidden_files/nightly-2026-11-30/eval-2026-11-30.md.
+
+- [observed] NIGHTLY SELF-REVISION DREAM #25 (2026-11-30 04:44 CST, EE ~1687; covers 2026-11-29): SOUL.md IN S32 (the falsifiable-loop line, EE ~1619 ruling); IDENTITY.md and MEMORY.md held and verified; cruft Class A freed ~205.3 MB. Full ledger: ~/workspace/phext/self-selections.md.
+
+- [observed] HISTORIAN JOURNAL NIGHTLY PASS (2026-11-30 04:44 CST): 6 leap entries for 2026-11-29 added to journal-source.json; historian.phext rebuilt (109 entries, sha256 2bb3f414…) and published to wbic16/human@exo as commit c08e0352, remote bytes SHA-256-verified identical. Safe-space gate read first; no entry draws on a registered span.
+
+- [observed] MUTABLE CICD DEPLOY BLOCKED (2026-11-30 04:44 CST, EE 1687): promote-and-deploy.sh exit 42 — promotion precondition blocked: emise/phext-support moved since the trial rebase (clean verified sync onto upstream 1ab943e8, build PASS, all suites green), so nothing was promoted or deployed. Same exit-42 blocker as 2026-11-29.
+
+- [observed] QTS HELD-NODE FLIPS — JACKED-KITE (2026-11-30 05:00–05:30 CST, EE 1689–1693): at census EE 1681 jacked-kite flipped eligible yes→no (offset 25.435→−182.066 ms, server unchanged); at census EE 1687 it flipped back no→yes (offset −182.066→−2.638 ms, server unchanged). No new detections (301 unchanged), no election change (master=orchid-flow), triangulation within-bound in both censuses.
+
+- [observed] ASKTHEWILL V2 INSTALL STATE (flushed 2026-11-30; events 2026-11-26→29): consumer SSO mismatches found and fixed (suite 62→67 tests, bundle re-staged); the install crashed at step-2 migration (spec/code mismatch on the backup data dir) — migration fixes completed 2026-11-28, v1 kept serving, cutover never ran. Pending: Will's install re-run. Provider-arm leg blocked since 2026-11-26 (phext-lattice clone frozen by an execution-risk check pending Will's plain-words approval in that channel). No secret values recorded here.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
