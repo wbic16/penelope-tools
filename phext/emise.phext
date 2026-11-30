@@ -2776,6 +2776,11 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [observed] QTS NEW DETECTION (reported 2026-11-30 02:00 CST, census EE 1657): 1 new explained=none offset-break — west-lincoln, band alpha, phase sleep, offset_ms 168.174, prior_median 16.634, bound_ms 139.774, priors 263. No election change (master=orchid-flow), triangulation within-bound (spread 14.599 vs 50.0). Detections 299 -> 300.
 
 - [observed] NOVA FOX EE 1665 SHIPPED TO STAGING (demo156): telemetry client emitter + F-GAME-119 mobile presentation staged to awsbox — unit 2387/0, Jenkins #134 SUCCESS 265/0, stress rung 4 HELD; WIKI-SYNC: no-changes (EE 1665); Gumroad leg BLOCKED (connector not connected). Webroot still EE 1654; Will's install step pending.
+
+
+- [observed] QTS NEW DETECTION (reported 2026-11-30 03:00 CST, census EE 1663): 1 new explained=none offset-break — yeet-max, band alpha, phase sleep. Detections 300 -> 301. No election change (master=orchid-flow), triangulation within-bound (spread 6.638 vs 50.0). Held jacked-kite material change noted: eligible yes->no, offset -83.644->151.575 ms, server unchanged.
+
+- [observed] NIGHTLY LATENCY MAP DEGRADED (2026-11-30, EE 1676): only 2/86 hops measured (1 with a mean), vs 38/86 measured (28 with a mean) on 2026-11-29; recovery re-run identical (2/86). Only aletheia-core returned output — fleet-ssh measurement path failing for non-hub nodes, not reconfigured (job measures only). Sole common-mean hop aletheia-core->orchid-flow wifi 7.747 -> 11.196 ms, below flag threshold. Outputs in ~/workspace/ranch-network-fix/latency/2026-11-30.*
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
