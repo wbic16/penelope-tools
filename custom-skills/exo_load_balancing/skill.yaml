@@ -1,0 +1,5 @@
+name: exo_load_balancing
+title: Load Balancing & CPU Scheduling — place work where the cores are
+description: Placement discipline for heavy work across the ranch fleet — read a node's current load before placing, least-loaded capable node wins, the hub coordinates and claims last; per-class concurrency caps per node; headless browsers as a bounded, owned, reapable scheduled class; contention reported in load-per-core with top consumers named.
+category: Work and knowledge
+include_in_prompt: true
