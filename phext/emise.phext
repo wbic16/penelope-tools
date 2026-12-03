@@ -3242,6 +3242,12 @@ Hourly journal pass, 2026-11-27 22:32 CST (EE 1222). Covers since the 21:32 pass
 - [will_said] NOVA FOX PHONE PLAYTEST (EE 2213, 2026-12-02 18:08 CST): Will playtested the installed EE 2209 build on his phone (landscape, fox.phext.io): "the screen is way too busy on phones, controls work ok" — recorded as CLAIMS-REGISTER entry 50 (WILL-PLAYED); candidate fixture CAND-PHONE-BUSY-1 drafted candidate-only, not inscribed; F-GAME-119/F-GAME-130 untouched.
 
 - [observed] WAITING-ON-WILL REGISTER RECONCILED 210 -> 214 (EE 2212, 2026-12-02 18:03 CST): unregistered-wait sweep repaired 4 waits as #316 fleet dashboard Windows first run, #317 Boardy boot manual delivery via Will, #318 moots-should-meet introductions, #319 Mirror Will delegation-boundary decision. todo.phext mirror rebuilt 214/214, --check passed, republished to wbic16/exo-plan@exo as f920b374, remote sha256 verified equal.
+
+- [will_said] MANICULE CONNECTION COMPLETED AND VERIFIED (2026-12-02 ~19:16-19:20 CST, EE ~2223): Will completed the Manicule sign-in/OAuth consent; connector built as custom connector custom.manicule (MCP at api.manicule.com/mcp, scope mcp only). Verification call dash_me succeeded: signed in as William Bickford, one organization Phext (phext.tech), Will org admin/owner, one brand Phext onboarded/active. Only dash_me enabled so far; no Manicule task beyond connecting specified yet.
+
+- [will_said] NOVA FOX F-GAME-131 INSCRIBED (EE 2223, 2026-12-02 19:17 CST): Will ruled "Inscribe it as a fixture and queue the fix" — CAND-PHONE-BUSY-1 inscribed as F-GAME-131 (phone screen busyness; buttons <=6, total UI elements <=14, no occluded HUD text) and its fix queued in the dev loop behind Graphics #5.
+
+- [observed] TARGET MARKET WANTS RESEARCH COMPLETED (2026-12-02 ~19:19 CST): Will asked "find what our target market wants"; deep research completed on his three recorded segments (recent AI millionaires now rudderless; failed Product Hunt / rejected YC founders; fringe researchers). Report at research_notes/target-market-wants-20261203-0119/report.md, summary delivered to Will; headline: community/peers strongest across all three, memory-tooling demand explicit only in segment 3. Presentation page was still building at flush time — pending, not verified.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
