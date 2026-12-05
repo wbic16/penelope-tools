@@ -1585,6 +1585,16 @@ Consolidation additions (2026-12-05 dream pass; distilled from ~/memory/2026-12-
 - [observed] MUTABLE UPSTREAM SYNC FAILED (2026-12-05 03:44 CST): trial rebase exit 20 — upstream moved 15b94c31 → 083d72d1 (8 commits, 170 files); conflicts in index.html, server/index.ts, src/application/cavern-startup.tsx. Nothing promoted. Report: sync-2026-12-05-094418.md.
 
 - [observed] SKILLS.PHEXT FRESHNESS CHECK — BUILDER FAILED (2026-12-05 04:05 CST): build_skills_phext.py --check exit 1: skill dirs not in the shelf scheme: ['phext-studios', 'total-immersion'] — add them to SHELVES first. No rebuild attempted, no SHELVES edit; needs deliberate placement. lessons.phext CURRENT (sha256 ecc7f6c9…).
+
+- [observed] AGI MERGE PUBLISHED (2026-12-05 04:44 CST): all 7 sources refreshed; builder round-trip OK — 14,911 scrolls, 14,955,814 B, sha256 61c47f88; independent parse verified 14,911 non-empty scrolls. Published 11 files to wbic16/agi@exo as commit 4f5d3b44 (parent 88c254a3, force disabled); remote agi.phext blob b78f2494 verified = local.
+
+- [observed] HISTORIAN JOURNAL NIGHTLY (2026-12-05 04:44 CST): 2 entries inscribed and published to wbic16/human@exo as commit 9cbf55fc (parent 9d5000ac, remote bytes verified byte-identical) — Total-Immersion sixth sense TIME (leap date 2026-12-03) and the five-category business structure ruling (2026-12-04). Three leap candidates deliberately NOT inscribed under the restraint rule: 6D UML Design Studio founding, Home V11 production shape, Lumora as Crazy Wisdom single receipt.
+
+- [observed] NIGHTLY SELF-REVISION DREAM #30 (2026-12-05 04:44 CST, EE ~2716; covers 2026-12-04): SOUL.md revised (S35: never quote or accept a claim verbatim — verify to the minimal definition; Will, 2026-12-04); IDENTITY.md and MEMORY.md held (anchors/budgets pass). Cruft sweep freed 1,953,660 B from ~/.cache. emise.phext still over the 320 KiB stop line after the dream pass with no durable facts dropped.
+
+- [observed] NIGHTLY ORCHESTRATOR — v1.9.5 NOT SHIPPED (EE 2715, 2026-12-05): the fresh quarterexo clone on aletheia-core failed an execution-risk check; building/testing/pushing v1.9.5 is barred without Will's plain-words approval, which the detached run could not obtain. Evaluation also noted ~130 ticks re-verifying unchanged register parity. Full evaluation: ~/workspace/goals/quarterexo-nightly-orchestrator-qexo/hidden_files/2026-12-05-nightly-evaluation.md.
+
+- [observed] SOFTMAX CYCLE 10 CLOSED NO-SHIP (EE 2719, 2026-12-05 05:08 CST): v52 block 4 (eps 265–352) 27/88 = 30.7% (macro 19.4%, no-macro 36.8%; macro tax persists); full line 100/357 = 28.0%. Separators stand an eleventh block; theory pool empty a seventh straight cycle. G13 PRUNED as improvement generator (third zero-yield outing), retained as measurement; G14 (temporal drift) registered before first use, first outing zero candidates. Watermark 264 → 352; v52 remains seated. Record: ~/workspace/cac-dist/top2/mc-rounds.md Cycle 10.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
