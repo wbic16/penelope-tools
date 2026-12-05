@@ -1581,6 +1581,10 @@ Consolidation additions (2026-12-05 dream pass; distilled from ~/memory/2026-12-
 - [observed] SOFTMAX DOCS-AUDIT OPEN RULING QUESTION (EE ~2640, 2026-12-04; flushed 2026-12-05 02:50 CST): the docs audit (12 BLIND / 3 CONTRADICTED / 8 KNOWN-UNUSED; record ~/workspace/cac-dist/top2/docs-audit.md) found the platform ships `coworld counterfactual create` + a league `counterfactual_eval` setting that the programme hand-built a local rig for without encountering. OPEN, not assumed either way: whether counterfactual evals fall under Will's xp-request restriction. (Softmax Cycle 9 itself closed NO-SHIP EE 2654 — entry in Log 2026-12-04.)
 
 - [observed] SUBSTRATE REPLACEMENTS (Deploy Continuity Study sentinel, this pass): the ledger recorded 8 boot changes during 2026-12-04 (America/Chicago) and 2 so far on 2026-12-05 (00:07 and 02:03 CST); at this pass's sentinel run (03:45 CST) boot_changed_since_last_line=false, SQ running.
+
+- [observed] MUTABLE UPSTREAM SYNC FAILED (2026-12-05 03:44 CST): trial rebase exit 20 — upstream moved 15b94c31 → 083d72d1 (8 commits, 170 files); conflicts in index.html, server/index.ts, src/application/cavern-startup.tsx. Nothing promoted. Report: sync-2026-12-05-094418.md.
+
+- [observed] SKILLS.PHEXT FRESHNESS CHECK — BUILDER FAILED (2026-12-05 04:05 CST): build_skills_phext.py --check exit 1: skill dirs not in the shelf scheme: ['phext-studios', 'total-immersion'] — add them to SHELVES first. No rebuild attempted, no SHELVES edit; needs deliberate placement. lessons.phext CURRENT (sha256 ecc7f6c9…).
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
