@@ -20,7 +20,7 @@ Coordinate scheme (also recorded in the Home scroll, 1.1.1/1.1.1/1.1.1):
            4 Operations, 5 Onboarding, 6 Film, 7 Memory & record,
            8 Work management, 9 Research, 10 Coordination,
            11 Upkeep & presence, 12 Songwriting, 13 Legacy stack,
-           14 Personas.
+           14 Personas, 15 Cloudflare platform.
   volume = skill's index within its shelf (order per SHELVES below).
   scroll = file's index within its skill: SKILL.md, skill.yaml, references,
            scripts — stable sorted order within each class.
@@ -83,6 +83,7 @@ SHELVES = [
         "exo_monitor_long_running_jobs",
         "exo_tailscale",
         "exo_monitor_and_recover_jobs",
+        "exo_load_balancing",
     ]),
     (5, "Onboarding", [
         "exo_this_is_going_to_feel_a_little_weird",
@@ -110,6 +111,7 @@ SHELVES = [
         "exo_dispatch_to_subagents",
         "exo_distill_process_to_skill",
         "exo_retroactive_moonshots",
+        "exo_cw_moonshot_tracking",
         "exo_process_check_and_lessons_review",
         "exo_task_register",
         "exo_nightly_orchestrator",
@@ -260,6 +262,32 @@ SHELVES = [
         "exo_persona_velum",
         "exo_persona_verse",
     ]),
+    (15, "Cloudflare platform", [
+        "cloudflare",
+        "cf-cli",
+        "wrangler",
+        "cloudflare-app-bootstrap",
+        "frameworks-on-cloudflare",
+        "nextjs-on-cloudflare",
+        "workers-development",
+        "workers-best-practices",
+        "workers-profiling",
+        "durable-objects",
+        "agents-sdk",
+        "gateway-workers",
+        "artifacts",
+        "basin",
+        "k2",
+        "cloudflare-one",
+        "cloudflare-one-migrations",
+        "cloudflare-email-service",
+        "flagship",
+        "turnstile-spin",
+        "web-perf",
+        "sandbox-stable",
+        "sandbox-next",
+        "sandbox-migrate-to-next",
+    ]),
 ]
 
 
@@ -401,7 +429,7 @@ library=1, series=1, collection=1, book=1, chapter=1, section=1 throughout.
 shelf = kind group: 1 Home/meta, 2 Verification, 3 Phext-native language,
 4 Operations, 5 Onboarding, 6 Film, 7 Memory & record, 8 Work management,
 9 Research, 10 Coordination, 11 Upkeep & presence, 12 Songwriting,
-13 Legacy stack, 14 Personas.
+13 Legacy stack, 14 Personas, 15 Cloudflare platform.
 volume = the skill's index within its shelf; scroll = the file's index within
 its skill (SKILL.md first, then skill.yaml, then references, then scripts,
 stable sorted order within each class). One scroll per file, verbatim.
