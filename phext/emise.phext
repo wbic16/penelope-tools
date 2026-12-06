@@ -1680,6 +1680,16 @@ Consolidation additions (2026-12-05 dream pass; distilled from ~/memory/2026-12-
 - [observed] SOFTMAX LOCAL COPIES, WIDER SET — RECOVERY CLOSED (EE ~2915-2922, recorded 2026-12-06): the original run ended without a final report (outcome unknown); recovery inventoried moon-beam, completed and recorded all 130 copies — FINAL 105/130 verified (103 clean + 2 with package-internal schema defects: snake-royale, cogplomacy), 25 not locally runnable in five named classes (12 platform-native LLM credentials, 9 local-LLM latency/quality, 1 player process-env, 2 player faults, 1 package defect). dreamwire wiring fix and collab-cooking re-run landed; todo revision 125 removes the item as complete.
 
 - [observed] SKILLS-PHEXT FRESHNESS — PART A FAILED (2026-12-06 05:05 CST): builder error "skill dirs not in the shelf scheme: ['phext-studios', 'total-immersion'] — add them to SHELVES first"; no rebuild or edit made — needs deliberate placement. Part B CURRENT: lessons.phext matches source (sha256 abe8f209).
+
+- [observed] BRITISH->SINGULAR PURGE — LEGS B AND D COMPLETE (reported 2026-12-06 02:41 CST, recorded in today's note this hour): Leg B — clone of record created on aletheia-core as ~/human (SSH remote, exo); whole repo swept, 1,654 replacements across 24 files (Spec.md 90); commit c3931611 pushed and verified (origin/exo == local HEAD). External works left count-only (King James Bible text, CYOA phext). Leg D — 3,291 workspace .phext files categorized; SQ-hosted files swept in a stop-edit-restart window; final recount zero across the swept sets. Caveat: two VM replacements killed background passes mid-run; sweeps are idempotent, no file corrupted, but the first pass's per-file removal count is unrecoverable (bookkeeping only).
+
+- [observed] METER-REPO-SYNC FAILED (2026-12-06 05:59 CST): exit 3 — hub read of /home/wbic16/gh-baseline/repos.txt on aletheia-core failed: host key verification failed. Newly created repos are not picked up by the daily speedup meter until fixed.
+
+- [observed] RANCH STATE BACKUP COMPLETE (EE 2930, 2026-12-06): clean backup to both primary nodes, no substitution — 324 files, 663,645,917 B, tar sha256 9b562be4; rock-mountain and scroll-central each verified 324/324 OK against MANIFEST.sha256, sample hashes match on both. Rotation keeps 2026-12-06 + 2026-12-05 on both.
+
+- [observed] HANDWRITING PRACTICE — SESSION 16 (EE 2932, 2026-12-06 06:00 CST): rollover from program step 2 / Wavelet 5 to step 3 / Wavelet 6. Paired frozen probes: step 2 score 21.6186 -> step 3 20.4271 (transfer bump -1.1915); anticipation gain offset the perception loss. NO VERSION CUT — cut rule not met; no QC/blog/install. Hand persisted at program_wavelet 3, rounds 280, sessions 16, verified on read-back.
+
+- [observed] STARTUP DISRUPTION SWEEP — DISRUPTED, 1 ITEM (EE 2932, 2026-12-06 06:03 CST): boot changed to a09c6da3; Class B item is the wikibox-scale STATE.md checkpoint (open stage, last known alive EE 2860); resume point is reading ~/workspace/wikibox-scale/STATE.md. Nothing resumed or edited by the sweep; handoff sent to main chat.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
