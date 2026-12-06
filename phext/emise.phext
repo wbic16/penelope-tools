@@ -1818,6 +1818,16 @@ Consolidation additions (2026-12-05 dream pass; distilled from ~/memory/2026-12-
 - [observed] REGISTER #332 OPENED — TICK 4949 (EE 2898, 2026-12-06 02:03 CST): task 20.7.8/7.6.10/5.7.12 (Scrolltown ex07 "The Giving" — open micro-choice for Will: found ending vs trimmed scripted ending) had no register entry; added as #332 (since 2026-11-22, T3) in the register and todo.phext mirror. todo.phext rebuilt --check CURRENT (sha256 700060c7) and republished as commit 8659d57, remote SHA verified equal. Register total 220.
 
 - [observed] NOVA FOX SHIP 4/11 — L1 SUN-TRUE SHIPPED (EE 2899, recorded 2026-12-06 02:28 CST): L1 sun-true (demo309) shipped and deployed live — unit 3737/0, Jenkins e2e #249 328/0/0, stress HELD at rung 4, SMOKE PASS, artifact sha256 6b33e29a; Gumroad SUCCESS (DRAFT, $7.99), WIKI-SYNC: no-changes; branch ee2826-l1-suntrue retired. Provisional shipping tracked.
+
+- [observed] NOVA FOX SHIP 5/11 — M3 SCENT-ATLAS DEPLOYED LIVE (EE 2902, noted 2026-12-06 03:08 CST): M3 scent-atlas (demo310) deployed live — deploy.sh SMOKE PASS, webroot stamp verified, full-file sha 057c48d7 matches staged slot. Provisional shipping tracked. Gumroad / wiki-sync / branch-retire legs still pending; consumer pass continues to ships 6-11.
+
+- [observed] REGISTER #297 NARROWED TO DEPLOY-ONLY (EE 2904, tick 4953, 2026-12-06 02:43 CST): wbic16/phext-lattice PR #47 verified closed and merged via GitHub API (merge-check 204); merge leg done, only the edit.phext.io deploy leg still waits on Will. Mirror verified_ee advanced 2872 -> 2904.
+
+- [observed] REGISTER #315 CLOSED (EE 2905, tick 4954, 2026-12-06 02:53 CST): wbic16/phext-lattice PR #34 verified merged via GitHub connector (PR state closed, merge endpoint empty 204-style body); merge was its only action. Removed from register, todo.phext mirror, and ping state. Register 220 -> 219. todo.phext republished to wbic16/exo-plan@exo as commit 3d72b91, remote SHA-256 verified equal.
+
+- [observed] SOFTMAX CYCLE 13 — NO-SHIP (EE 2907, 2026-12-06 03:03 CST): v52 episodes 529-616 harvested exact (621/621, wins 180=180); block 29/88 = 33.0%, the second-strongest v52 block. Pool empty for the 10th straight cycle; no carried falsifier met (C1-T1 Cycle 12 verdict stands). G15 first outing: 231-pair scan, no candidates, 2 near misses. No build, no gate, no ship. Watermark 528 -> 616.
+
+- [observed] REGISTER #301 CLOSED; #311 NARROWED TO DEPLOY-ONLY (EE 2907-2908, ticks 4955-4956): #301 (phext-lattice Lexicon, PR #98) verified closed + merged via GitHub API at EE 2907 — sole action was the merge; removed from register, mirror, and ping state (register 219 -> 218; todo.phext republished as commit 6aeace5, remote SHA verified equal). #311 (Zero Index, phext-lattice PR #57) verified closed/merged at EE 2908; deploy leg still waits on Will, verified_ee set to 2908.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
