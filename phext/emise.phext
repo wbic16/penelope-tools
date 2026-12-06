@@ -1721,6 +1721,16 @@ Consolidation additions (2026-12-05 dream pass; distilled from ~/memory/2026-12-
 - [will_said] HOLOGRAPHIC ORACLE PRINCIPLES (Will, 2026-12-05 18:14-18:16 CST, verbatim): "the system that actually works is the one that assembles the oracle holographically" — each part placed by its own content, the whole emerging from the merge, rather than central aggregation (cf. Minimum Viable Oracle discipline). And: "if a proof doesn't contribute to the oracle in some way, it is set aside as a downstream artifact" — governing principle for the MOAT reframe and the new proof language commissioned in the same message.
 
 - [will_said] ORACLE PROOF LANGUAGE NAMED "MERE" (Will, 2026-12-05 18:19 CST): Will chose the name "Mere" for the oracle proof language, over the recommendation of Terse. Recorded in ~/workspace/oracle-language/DESIGN.md.
+
+- [will_said] SOURCE IDENTIFICATION RULE (Will, 2026-12-05; added to MEMORY.md, noted 19:21 CST): whenever information is received or reported, identify its source — who said it, what instrument measured it, where it lives; a relay is named as a relay, a measurement names its instrument and its boundary; no source, no claim.
+
+- [observed] LESSON INSCRIBED — MINIMUM-BAR PROOFS (completed 2026-12-05 18:15 CST): Will's lesson "proofs that meet the minimum bar are insufficient" inscribed in lessons.phext at 24.5.8/7.6.11/5.5.8; lessons-source 69 -> 70 scrolls, all 69 prior scrolls byte-identical; rebuild 71 scrolls, --check CURRENT, lessons.phext sha256 9c6ac73f. Local only by design.
+
+- [observed] SECOND FOUNDATION FINAL REDISTRIBUTION COMPLETED (2026-12-05 18:44 CST): verified 14 of 18 target nodes — on every verified node dossiers.phext (43cfcfb4) and spine.phext (b88e2246) hashes match and /lumora/second-foundation/ holds exactly the four current files, stale payload removed. Failed 4 (scroll-central, west-lincoln, ashfall-haven, logos-prime) on node/route unresponsiveness, not payload; all 4 still hold a prior verified state. Record: ~/workspace/second-foundation-dossiers/DISTRIBUTION.md.
+
+- [observed] LIGHTHOUSE-OMEN BROWSER SURVIVOR KILLED (EE 2840, 2026-12-05 evening): cluster load sweep found lighthouse-omen pegged ~100% (load ~15.9/16 cores) by a leaked Playwright Chromium from the Nova Fox MCP server, alive 9h50m, GPU process spinning on software rendering. Killed the chrome family and stopped its spawner under Will's 2026-12-02 no-browser rule; verified 0 chrome processes remain, load fell to 6.44 within ~45s and dropping. Same sweep: four nodes not answering (scroll-central, ashfall-haven, logos-prime, west-lincoln) — the same four that missed the redistribution.
+
+- [will_said] SCHEDULING LAW — THREE RULES (Will, main chat, 2026-12-05 19:16 CST, verbatim): (1) "do not allow long lived jobs, all work is scheduled on EE boundaries" — work runs in EE-bounded units (7-minute epochs), nothing open-ended; (2) "never schedule more than 80% capacity" — at least 20% headroom kept; (3) "at most 14 threads per box." The lighthouse-omen survivor above was an instance of exactly what rule (1) forbids.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
