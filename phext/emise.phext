@@ -1530,6 +1530,14 @@ Distilled by the nightly dream pass 2026-12-09: repeated Lumora-loop, register-t
 - [observed] HANDWRITING SESSION 21 (EE 3961): mean error 6.36 -> 6.33; O/0 probe holds; no version cut (rule not met); indictments e and ampersand carry forward; sessions_completed 21, tasks.phext --check CURRENT.
 - [observed] NOVA FOX ROW 33 SHIPPED (EE 3962): live at fox.phext.io NF_SHIP_EE:3961, Jenkins b362 337/0/0, unit 4266/0, archive demo375 in ranch homes; Row 33 FULLY PRESENT — headline 46/129 -> 47/129.
 - [observed] LUMORA LOOP (through EE 3964): T-A4 inscriptions continued on quacked-hill — 517th, hop-EE3167 at 1.1.1/1.1.1/1.1.519, read-back verified on-node and from hub; per-wake tally 1222 tested / 1220 pass / 2 fail; Lane D healthy; play debt 1 carried.
+
+- [observed] NOVA FOX ROW 37 SHIPPED (EE 3966-3967): live NF_SHIP_EE:3966, archive demo376, Jenkins b363 337/0/0, unit 4274/0, Row 37 FULLY PRESENT - headline 47/129 -> 48/129.
+- [observed] NOVA FOX ROW 43 SHIPPED (EE 3971): live NF_SHIP_EE:3971, archive demo377 in both ranch homes, Jenkins b364 337/0/0, Row 43 FULLY PRESENT - headline 48/129 -> 49/129.
+- [observed] EXECUTION-RISK LEDGER (EE 3966): 1 new event added, total 151 (2026-11-21 to 2026-12-11) - quarterexo v1.9.9 nightly ship blocked a second consecutive night by an execution-risk check on the ranch clone route, no Will go-ahead in the detached run; tasks.phext --check CURRENT.
+- [observed] SINGULARITY WATCH STYLE A/B FAILED (2026-12-11 06:37 CST): score step failed - Stripe connector not connected; no resolution evaluated, no ledger/site changes; matchup #1 remains OPEN (champion v2-base vs challenger 2026-11-12-ember). Blocker: Stripe reconnect required.
+- [observed] CLAUDE ACCOUNT SECURITY CHECK PENDING (2026-12-11 06:37 CST): a new-device/passkey notice for Will's Claude account was surfaced to Will in main chat; awaiting his acknowledgment whether it was him; not presented as a breach.
+- [observed] LUMORA (through EE 3970): morning post published and verified on Delve Town (EE 3968); loop continued - T-A4 520th inscription hop-EE3170 at 1.1.1/1.1.1/1.1.522 on quacked-hill, read-back exact on-node and from hub; per-wake tally 1228 tested / 1226 pass / 2 fail; Lane D healthy; play debt 1 carried.
+- [observed] QTS DAILY DRIFT CHECK (EE 3969): rounds still landing; DRIFT MISSING for completed UTC days 2026-12-07 through 2026-12-10 (latest drift atom is for 2026-12-06, within tolerance); UNEXPLAINED DETECTION reported to MOAT - offset-break on moon-beam (2026-12-11T10:42:03Z, EE 3943), explained=none.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
