@@ -60,6 +60,8 @@ SHELVES = [
         "exo_recover_failed_job_outputs",
         "exo_phext_dependency_audit",
         "exo_audit_validator_coverage",
+        "exo_day_one_to_today",
+        "exo_regress_own_behavior_first",
     ]),
     (3, "Phext-native language", [
         "exo_singular",
@@ -94,6 +96,8 @@ SHELVES = [
         "exo_artist_dispatch",
         "exo_handwriting_practice",
         "exo_mutable_narration_fetch",
+        "phext-studios",
+        "total-immersion",
     ]),
     (7, "Memory & record", [
         "exo_phext_memory_publishing",

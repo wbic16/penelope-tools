@@ -33,6 +33,7 @@ LEVEL_BYTES = [0x01, 0x1F, 0x1E, 0x1D, 0x1C, 0x1A, 0x19, 0x18, 0x17]  # library.
 DELIM_SET = set(LEVEL_BYTES)
 
 SRC_PATH = os.path.expanduser("~/workspace/phext/tasks-source.json")
+RISKS_PATH = os.path.expanduser("~/workspace/phext/execution-risks-source.json")
 OUT_PATH = os.path.expanduser("~/workspace/phext/tasks.phext")
 HOME_COORD = "1.1.1/1.1.1/1.1.1"
 
@@ -82,7 +83,20 @@ def render_task(t):
     return "\n".join(lines)
 
 
-def render_home(tasks):
+def load_risks():
+    """Execution-risk events for the Home register section. Data file:
+    execution-risks-source.json beside tasks-source.json — a list of
+    {date, ee, surface, flagged, outcome, source}. Missing file renders
+    an empty section (count 0) rather than failing the build."""
+    if not os.path.exists(RISKS_PATH):
+        return []
+    with open(RISKS_PATH) as f:
+        return json.load(f)["risks"]
+
+
+def render_home(tasks, risks=None):
+    if risks is None:
+        risks = load_risks()
     lines = [
         "# tasks.phext — Will's task register",
         "",
@@ -96,6 +110,23 @@ def render_home(tasks):
         "holds the request, its status, and all notes and results as",
         "they accumulate. Source of truth: tasks-source.json beside this",
         "builder (build_tasks_phext.py); never hand-edit the .phext.",
+        "",
+        "## Execution risks received",
+        "",
+    ]
+    if risks:
+        lines.append(
+            f"Execution risks recorded: {len(risks)} "
+            f"(most recent: {max(r['date'] for r in risks)})"
+        )
+        lines.append("")
+        for r in risks:
+            lines.append(
+                f"- {r['date']} — {r['surface']} — {r['flagged']} — {r['outcome']}"
+            )
+    else:
+        lines.append("Execution risks recorded: 0")
+    lines += [
         "",
         f"Tasks recorded: {len(tasks)}",
         "",
