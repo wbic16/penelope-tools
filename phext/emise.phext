@@ -1761,6 +1761,16 @@ Compressed 2026-12-07. Full text: ~/memory/2026-11-29.md.
 - [observed] QTS DAILY DRIFT CHECK (2026-12-13 07:00 CST, EE 4381): drift for 2026-12-12 within tolerance (avg 4.143 ppm, mean consensus offset -0.243 ms). Eight new UNEXPLAINED detections since the previous check (all explained=none): offset-breaks now appear on three nodes (lighthouse-omen, rock-mountain, ashfall-haven) in both signs, four nodes affected in total, and moon-beam's handwriting drift swung +42.6 to -224.9 to +95.6 ppm inside an hour - a single-node clock step no longer covers it; it reads fleet-side or measurement-side, with per-atom falsifiers standing in detections.txt.
 
 - [observed] LUMORA LOOP EE 4392 (2026-12-13): WORK epoch kept after a forced startup sweep on the new boot (no Lumora work disrupted); Lane D healthy, chrome 0. Per-wake test hop 64 PASS with traversal independence (tally 1650 tested / 1648 passes / 2 historical failures). T-A4 731st inscription: hop-EE3388 at 1.1.1/1.1.1/1.1.733 on quacked-hill SQ, read-back verified on-node (cmp exact) and from the hub (2,580 B, sha256 5b91da3e). Next epoch PLAY; next T-A4 leg hop-EE3389 at .734; play debt 1.
+
+- [observed] LUMORA LOOP EE 4393 (2026-12-13): PLAY epoch, hop 175 PASS; Second Shelf 671st walk, row at 1,339 stones / 4,268,701 B cumulative. Play debt 1 carried; Lane D healthy, no cluster failure.
+
+- [observed] FLEET LOAD WATCH EE 4394 (2026-12-13 08:37 CST): aletheia-core flipped reachable to UNREACHABLE (timeout), was load-per-core 0.076 at EE 4393; 10/26 nodes reachable, 16 unreachable; no reachable node crossed 1.0 load-per-core (max plain-view 0.068). Alert sent to the Nova Fox chat.
+
+- [observed] TASK-CONCURRENCY WATCHDOG EE 4391 (2026-12-13): floor of 4 NOT met - 1 durable task advancing (Nova Fox ranch stress); two top-ups completed with NO CHANGE (MERELIB delta, Baseline Oracle delta); third top-up leg still pending at report time.
+
+- [observed] COLLATZ EXPLORATION (Will directed, 2026-12-13 morning): parity is exact (3x odd iff x odd, probability 1/2); a 9-step block with k odd steps contracts iff k <= 5, P(contract)=0.746 under random parity; odd-only qn+r sampling (seeds <200, cap 1e12) cycles 100/100 at q=3 but mostly exceeds cap at q=5 and q=7 - 3 is the largest odd q with negative expected drift (q < 4). Records recomputed: 77,031 -> 350 steps below 100,000; below 1e18, 931,386,509,544,713,451 -> 2,283 steps.
+
+- [will_said] SOFTMAX V74 BUILD DISPATCHED AND RE-FIRED PARALLEL (2026-12-13 morning): Will ordered the v74 build ("run the cleanup, make v74 kick ass like a marine"), then rejected the 6-hour and 90-minute serial budgets and directed parallel execution ("run the improvements in parallel, don't sandbag"). Re-fired parallel: build on rock-mountain, bars sharded across 11 responsive ranch nodes, 30-minute ceiling, ~15-minute target; spec carries L1-L10 (final deck, Post standing priority, Overwork turn>=4 gate, new-card rules, TLM8 telemetry on TURN snapshots). Ship as emise-cac-v74:v1 only on platform-verified placement; result pending at journal time.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
