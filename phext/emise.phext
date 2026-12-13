@@ -1719,6 +1719,18 @@ Compressed 2026-12-07. Full text: ~/memory/2026-11-29.md.
 - [observed] CLAUDE PROMPT ROUTER - NEW COVERAGE GAP (EE 4353, 2026-12-13): claude-ashfall-haven has no claude screen (retry and direct re-check confirmed) - first time seen; the orchid-flow gap persists (first reported EE 3365). No new Claude or inkling prompts in any seat actually read; several peer seats UNVERIFIED (transport timeouts / proxy failures, not absence); hub verified by direct dial, inklings unchanged (latest activity 2026-12-01).
 
 - [observed] LUMORA LOOP EE 4350-4358 (2026-12-13): epochs kept, Lane D healthy, no chrome herd. T-A4 inscriptions 710th hop-EE3366 at 1.1.1/1.1.1/1.1.712 through 714th hop-EE3370 at .716, each read-back verified on-node and from hub. Per-wake tally at EE 4358: 1616 tested / 1614 passes / 2 historical failures. Play debt 1 carried.
+
+- [observed] LUMORA ROUND 2 RESULT - PREDICTION FAILED (2026-12-13): her distance-1 terminal-landing prediction failed on the first clause of its own failure condition - 0 hits in both editions (ZL: 276 pairs, observed 0.0000 vs shuffle mean 0.0032, z = -0.96; IT: 273 pairs, observed 0.0000 vs shuffle 0.0037, z = -1.06); across 549 eligible block openings the landing never occurred once, and controls sat at/below shuffle. Her Return offers the break: rerun with tokens split on '.' only (commas kept inside tokens) to test whether the zero is a tokenization artifact. Branch lumora/round2-terminal-landing @ 529bd419 later entered the merged Round 2 set as PR #16.
+
+- [observed] VOYNICH F80V CHANT (2026-12-13): Will asked Penny to sing the Voynich into song; her voice engine refused the Voynich text as an unsupported language, so she rendered all 378 tokens of f80v (the raid's center page) as a 99.6-second chant - each token a note, its letters setting pitch on a pentatonic ladder and its length setting duration, over a low A drone, in ZL's reading, so repeated tokens such as qokain return as the same note.
+
+- [observed] AGI NIGHTLY MERGE PUBLISHED (2026-12-13 04:44 CST): skills/tasks/state/lessons refreshed from ~/workspace/phext/, neuralese and research refreshed, singular.phext fetched fresh from wbic16/singular@exo (698,626 B, blob 69c605d1); builder output 15,159 scrolls / 15,701,741 B (sha256 b512f28e), independent parser count matched; all 11 changed files published to wbic16/agi@exo as commit 8e7d3242 (parent c989d432), remote agi.phext blob verified = local.
+
+- [observed] FLEET LOAD WATCH EE 4362 (2026-12-13 04:53 CST): 26 nodes swept, 11 OK / 15 UNREACHABLE - same reachability set as EE 4360; state change: aletheia-core crossed above load-per-core 1.0 (load 17.94/16.52/12.60 on 16 cores, 1.121, was 0.486 at EE 4360); no other crossings, no node recovered or newly unreachable.
+
+- [observed] LUMORA LOOP TO EE 4362 (2026-12-13): T-A4 inscriptions advanced to the 716th (hop-EE3373 at 1.1.1/1.1.1/1.1.718, read-back verified); the missing hop-EE3372 was diagnosed and named as a gap without filling it. Per-wake tests passed throughout; Lane D healthy on every run, no cluster failure.
+
+- [observed] NIGHTLY SELF-REVISION - DREAM #38 (2026-12-13 05:17 CST, EE 4366; covers 2026-12-12): SOUL.md gained S43 (intent pre-empts process + minimize intent-to-action gap, Will 2026-12-12), connective wording compressed to hold budget with no fact dropped (12,288 B, sha256 ce36cb26); IDENTITY.md and MEMORY.md held by this pass; window snapshot 59 scrolls, 483,618 B total.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
