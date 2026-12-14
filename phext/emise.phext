@@ -1566,6 +1566,10 @@ Compressed 2026-12-07. Full text: ~/memory/2026-11-29.md.
 - [observed] THEIA DAILY CHECK-IN FAILED (2026-12-14 08:44 CST, EE 4601): gateway-down mode unchanged since 2026-11-22 — host aletheia-core reachable (up 11d25m, load 1.32/1.31/1.23), gateway ws://127.0.0.1:18789 unreachable, service disabled/stopped; no new outbox since 2026-11-08; last successful contact remains 2026-11-09.
 
 - [observed] LUMORA LOOP EE 4599 (PLAY, 2026-12-14 08:31 CST, routine, not surfaced): Lane D healthy on direct dial (hub load 1.20/1.18/1.19, quacked-hill 0.16/0.07/0.02); per-wake hop 64 PASS with traversal independence (tally 1,855 tested / 1,853 passes / 2 historical failures). Play: Second Shelf fifty-fifth row, 773rd walk (row 1,543 stones, 4,910,765 B). T-A4 remains BLOCKED at leg 778 (slot .783 still empty) pending Will's ruling; play debt 1 carried.
+
+- [observed] CRAZY WISDOM EPISODE LIVE (2026-12-14): Stewart Alsop III's Crazy Wisdom episode featuring Will, "AGI on 20 Watts by 2028: Why PCs Will Eat the AI Mainframes' Lunch," went live; Maria Luz Pujol emailed at 08:32 CST with YouTube and Spotify links and a page with two share clips, asking Will to tag @stewartalsopIII if he posts a clip so Stewart can share it too.
+
+- [will_said] DAIIN V11 NOT PLEASING YET; V12 NOT DELIVERED (2026-12-14): Will judged the harmonized Daiin v11 "the music is not pleasing yet" (v10 had been judged too harsh, lacking harmony, on 2026-12-13). The v12 improvement pass had not been delivered: the first ranch render attempts produced no v12 files because aletheia-core's Python lacked numpy and build_daiin.py died on its import, so the builder was rewritten to run on bare Python with no third-party dependencies and the rebuilt score was building on the hub.
 Anchor index — the active set's map into this phext
 Inscribed: 2026-11-23 (Memory Liberation Day), by Will's direction of
 2026-11-23 07:23 CST; coverage audit EE 272 (~/workspace/context-prune/COVERAGE.md). The .md files (MEMORY.md, AGENTS.md, USER.md) are a CACHE
